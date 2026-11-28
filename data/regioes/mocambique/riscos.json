@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T18:58Z",
+ "atualizado": "2026-11-28T17:32Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 60,
-  "duplicados_removidos": 6,
-  "focos_risco": 32,
-  "pequenas": 26,
+  "focos": 74,
+  "duplicados_removidos": 11,
+  "focos_risco": 38,
+  "pequenas": 32,
   "grupos": [
    {
     "lon": 32.8793,
@@ -56,6 +56,17 @@
     "lugar": "Inkhundla Piggs Peak · Hhohho · Essuatíni"
    },
    {
+    "lon": 33.0169,
+    "lat": -24.7596,
+    "n": 4,
+    "frp": 20.1,
+    "ultimo": "2026-11-27T22:50Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "a 26 km de Chókwè · Moçambique"
+   },
+   {
     "lon": 32.9487,
     "lat": -25.2018,
     "n": 4,
@@ -65,6 +76,17 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "a 24 km de Macia · Moçambique"
+   },
+   {
+    "lon": 32.9828,
+    "lat": -24.726,
+    "n": 4,
+    "frp": 11.9,
+    "ultimo": "2026-11-27T23:45Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "a 22 km de Chókwè · Moçambique"
    },
    {
     "lon": 30.9148,
@@ -87,17 +109,6 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Moamba · Maputo · Moçambique"
-   },
-   {
-    "lon": 33.0096,
-    "lat": -24.77,
-    "n": 2,
-    "frp": 16.9,
-    "ultimo": "2026-11-27T12:31Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "a 27 km de Chókwè · Moçambique"
    },
    {
     "lon": 31.648,
@@ -141,6 +152,28 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
+    "lugar": "Matutuíne · Maputo · Moçambique"
+   },
+   {
+    "lon": 31.8802,
+    "lat": -26.0652,
+    "n": 2,
+    "frp": 3.1,
+    "ultimo": "2026-11-27T22:50Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Inkhundla Mhlume · Lubombo · Essuatíni"
+   },
+   {
+    "lon": 32.652,
+    "lat": -26.3936,
+    "n": 2,
+    "frp": 2.3,
+    "ultimo": "2026-11-27T22:50Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
     "lugar": "Matutuíne · Maputo · Moçambique"
    },
    {
@@ -232,6 +265,28 @@
     "lugar": "Inkhundla Mhlangatane · Hhohho · Essuatíni"
    },
    {
+    "lon": 31.6575,
+    "lat": -25.9369,
+    "n": 1,
+    "frp": 6.7,
+    "ultimo": "2026-11-27T22:50Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Inkhundla Mhlangatane · Hhohho · Essuatíni"
+   },
+   {
+    "lon": 34.8265,
+    "lat": -23.5436,
+    "n": 1,
+    "frp": 5.6,
+    "ultimo": "2026-11-28T11:17Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Morrumbene · Inhambane · Moçambique"
+   },
+   {
     "lon": 35.021,
     "lat": -24.1397,
     "n": 1,
@@ -241,50 +296,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Homoine · Inhambane · Moçambique"
-   },
-   {
-    "lon": 32.5795,
-    "lat": -23.9294,
-    "n": 1,
-    "frp": 4.8,
-    "ultimo": "2026-11-27T10:51Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 10 km de Mabalane · Moçambique"
-   },
-   {
-    "lon": 34.6551,
-    "lat": -24.2162,
-    "n": 1,
-    "frp": 4.8,
-    "ultimo": "2026-11-27T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Panda · Inhambane · Moçambique"
-   },
-   {
-    "lon": 32.5741,
-    "lat": -23.8703,
-    "n": 1,
-    "frp": 4.8,
-    "ultimo": "2026-11-27T10:51Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mabalane · Moçambique"
-   },
-   {
-    "lon": 32.9523,
-    "lat": -25.143,
-    "n": 1,
-    "frp": 4.8,
-    "ultimo": "2026-11-27T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 19 km de Macia · Moçambique"
    }
   ]
  }
