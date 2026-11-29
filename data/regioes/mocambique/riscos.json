@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T17:32Z",
+ "atualizado": "2026-11-29T17:50Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -18,9 +18,9 @@
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
   "focos": 74,
-  "duplicados_removidos": 11,
-  "focos_risco": 38,
-  "pequenas": 32,
+  "duplicados_removidos": 10,
+  "focos_risco": 30,
+  "pequenas": 40,
   "grupos": [
    {
     "lon": 32.8793,
@@ -32,17 +32,6 @@
     "categoria": "risco",
     "dois_satelites": 3,
     "lugar": "Magude · Maputo · Moçambique"
-   },
-   {
-    "lon": 31.9078,
-    "lat": -25.439,
-    "n": 7,
-    "frp": 106.9,
-    "ultimo": "2026-11-26T11:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Nkomazi · Mepumalanga · África do Sul"
    },
    {
     "lon": 31.3823,
@@ -111,17 +100,6 @@
     "lugar": "Moamba · Maputo · Moçambique"
    },
    {
-    "lon": 31.648,
-    "lat": -25.6656,
-    "n": 1,
-    "frp": 54.1,
-    "ultimo": "2026-11-26T11:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Nkomazi · Mepumalanga · África do Sul"
-   },
-   {
     "lon": 32.3537,
     "lat": -25.6615,
     "n": 1,
@@ -142,6 +120,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 32.7467,
+    "lat": -25.0811,
+    "n": 2,
+    "frp": 12.6,
+    "ultimo": "2026-11-29T10:57Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 12 km de Magude · Moçambique"
    },
    {
     "lon": 32.5224,
@@ -166,15 +155,15 @@
     "lugar": "Inkhundla Mhlume · Lubombo · Essuatíni"
    },
    {
-    "lon": 32.652,
-    "lat": -26.3936,
-    "n": 2,
-    "frp": 2.3,
-    "ultimo": "2026-11-27T22:50Z",
+    "lon": 32.2831,
+    "lat": -25.4227,
+    "n": 1,
+    "frp": 13.6,
+    "ultimo": "2026-11-29T11:53Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Matutuíne · Maputo · Moçambique"
+    "dois_satelites": 0,
+    "lugar": "Moamba · Maputo · Moçambique"
    },
    {
     "lon": 31.4684,
@@ -186,6 +175,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Ba-Phalaborwa Local Municipality · Limpopo · África do Sul"
+   },
+   {
+    "lon": 32.0698,
+    "lat": -25.6564,
+    "n": 1,
+    "frp": 11.0,
+    "ultimo": "2026-11-29T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Moamba · Maputo · Moçambique"
    },
    {
     "lon": 32.3072,
@@ -254,17 +254,6 @@
     "lugar": "Morrumbene · Inhambane · Moçambique"
    },
    {
-    "lon": 31.7372,
-    "lat": -25.9292,
-    "n": 1,
-    "frp": 7.0,
-    "ultimo": "2026-11-26T11:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Inkhundla Mhlangatane · Hhohho · Essuatíni"
-   },
-   {
     "lon": 31.6575,
     "lat": -25.9369,
     "n": 1,
@@ -276,26 +265,15 @@
     "lugar": "Inkhundla Mhlangatane · Hhohho · Essuatíni"
    },
    {
-    "lon": 34.8265,
-    "lat": -23.5436,
+    "lon": 32.7353,
+    "lat": -25.2589,
     "n": 1,
-    "frp": 5.6,
-    "ultimo": "2026-11-28T11:17Z",
+    "frp": 6.6,
+    "ultimo": "2026-11-29T11:53Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Morrumbene · Inhambane · Moçambique"
-   },
-   {
-    "lon": 35.021,
-    "lat": -24.1397,
-    "n": 1,
-    "frp": 5.6,
-    "ultimo": "2026-11-27T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Homoine · Inhambane · Moçambique"
+    "lugar": "a 17 km de Manhiça · Moçambique"
    }
   ]
  }

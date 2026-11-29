@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-27T18:58Z",
+ "atualizado": "2026-11-29T17:50Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -82,32 +82,21 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 17,
-  "duplicados_removidos": 4,
-  "focos_risco": 3,
-  "pequenas": 12,
+  "focos": 10,
+  "duplicados_removidos": 3,
+  "focos_risco": 4,
+  "pequenas": 5,
   "grupos": [
    {
-    "lon": -52.3051,
-    "lat": -30.4395,
-    "n": 3,
-    "frp": 19.4,
-    "ultimo": "2026-11-26T17:53Z",
+    "lon": -51.1768,
+    "lat": -29.8149,
+    "n": 4,
+    "frp": 6.5,
+    "ultimo": "2026-11-29T04:33Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.9249,
-    "lat": -30.5537,
-    "n": 2,
-    "frp": 10.1,
-    "ultimo": "2026-11-26T16:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "São Jerônimo · Rio Grande do Sul · Brasil"
+    "lugar": "São Leopoldo · RS"
    },
    {
     "lon": -50.2867,
@@ -121,81 +110,26 @@
     "lugar": "Palmares do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.9058,
-    "lat": -30.3409,
+    "lon": -52.1202,
+    "lat": -30.5464,
     "n": 1,
-    "frp": 5.7,
-    "ultimo": "2026-11-26T16:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "São Jerônimo · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.791,
-    "lat": -30.5537,
-    "n": 1,
-    "frp": 5.3,
-    "ultimo": "2026-11-26T17:53Z",
+    "frp": 4.4,
+    "ultimo": "2026-11-28T17:15Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -50.2582,
-    "lat": -30.2813,
+    "lon": -51.88,
+    "lat": -30.4206,
     "n": 1,
-    "frp": 4.4,
-    "ultimo": "2026-11-26T17:53Z",
+    "frp": 4.2,
+    "ultimo": "2026-11-28T17:15Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Balneário Pinhal · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.8734,
-    "lat": -30.3557,
-    "n": 1,
-    "frp": 3.3,
-    "ultimo": "2026-11-26T16:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "São Jerônimo · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.5799,
-    "lat": -29.8404,
-    "n": 1,
-    "frp": 2.8,
-    "ultimo": "2026-11-26T17:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 17 km de Triunfo · RS"
-   },
-   {
-    "lon": -51.193,
-    "lat": -29.0237,
-    "n": 1,
-    "frp": 1.9,
-    "ultimo": "2026-11-26T17:56Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 16 km de Caxias do Sul · RS"
-   },
-   {
-    "lon": -50.916,
-    "lat": -29.4159,
-    "n": 1,
-    "frp": 1.6,
-    "ultimo": "2026-11-26T17:56Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 29 km de Taquara · RS"
+    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -51.6486,
@@ -209,26 +143,15 @@
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.1754,
-    "lat": -29.8141,
+    "lon": -51.3188,
+    "lat": -30.1325,
     "n": 1,
-    "frp": 1.5,
-    "ultimo": "2026-11-26T04:33Z",
+    "frp": 1.1,
+    "ultimo": "2026-11-29T04:33Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "São Leopoldo · RS"
-   },
-   {
-    "lon": -51.1828,
-    "lat": -30.1663,
-    "n": 1,
-    "frp": 0.4,
-    "ultimo": "2026-11-26T04:33Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 15 km de Guaíba · RS"
+    "lugar": "Guaíba · RS"
    }
   ]
  }
