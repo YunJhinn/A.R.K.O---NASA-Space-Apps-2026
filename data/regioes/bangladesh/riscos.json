@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:50Z",
+ "atualizado": "2026-11-30T22:33Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,49 +11,61 @@
   },
   "max": 0.0085,
   "p90": 0.0043,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 222,
-  "duplicados_removidos": 21,
-  "focos_risco": 105,
-  "pequenas": 99,
+  "focos": 281,
+  "duplicados_removidos": 37,
+  "focos_risco": 143,
+  "pequenas": 114,
   "grupos": [
    {
-    "lon": 91.2697,
-    "lat": 24.2159,
-    "n": 32,
-    "frp": 214.1,
-    "ultimo": "2026-11-29T07:48Z",
+    "lon": 91.2666,
+    "lat": 24.2111,
+    "n": 46,
+    "frp": 352.5,
+    "ultimo": "2026-11-30T07:28Z",
     "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 8,
+    "dois_satelites": 15,
     "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
    },
    {
-    "lon": 87.9523,
-    "lat": 25.9232,
-    "n": 11,
-    "frp": 47.2,
-    "ultimo": "2026-11-29T07:48Z",
+    "lon": 91.291,
+    "lat": 24.2545,
+    "n": 19,
+    "frp": 153.6,
+    "ultimo": "2026-11-30T07:28Z",
     "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Goalpokhar - II · Bengala Ocidental · Índia"
+    "dois_satelites": 3,
+    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
    },
    {
-    "lon": 91.2749,
-    "lat": 24.1643,
-    "n": 11,
-    "frp": 35.9,
-    "ultimo": "2026-11-29T07:05Z",
+    "lon": 91.2758,
+    "lat": 24.164,
+    "n": 12,
+    "frp": 44.8,
+    "ultimo": "2026-11-30T07:28Z",
     "nivel": "Alto",
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 87.9542,
+    "lat": 25.921,
+    "n": 8,
+    "frp": 36.8,
+    "ultimo": "2026-11-29T07:48Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Karandighi · Bengala Ocidental · Índia"
    },
    {
     "lon": 89.7822,
@@ -67,15 +79,48 @@
     "lugar": "a 25 km de Tangail · Bangladesh"
    },
    {
-    "lon": 91.2939,
-    "lat": 24.2618,
+    "lon": 88.2316,
+    "lat": 25.7781,
+    "n": 6,
+    "frp": 20.7,
+    "ultimo": "2026-11-30T07:30Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Hemtabad · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.3148,
+    "lat": 24.1517,
     "n": 5,
-    "frp": 53.7,
-    "ultimo": "2026-11-29T07:48Z",
+    "frp": 32.3,
+    "ultimo": "2026-11-30T07:28Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 91.2298,
+    "lat": 24.2517,
+    "n": 4,
+    "frp": 29.3,
+    "ultimo": "2026-11-30T07:28Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 2,
-    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
+    "lugar": "লাখাই উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 88.2924,
+    "lat": 25.4077,
+    "n": 4,
+    "frp": 25.9,
+    "ultimo": "2026-11-30T07:30Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Harirampur · Bengala Ocidental · Índia"
    },
    {
     "lon": 92.3966,
@@ -89,17 +134,6 @@
     "lugar": "Khliehriat · Meghalaya · Índia"
    },
    {
-    "lon": 88.0616,
-    "lat": 25.8703,
-    "n": 4,
-    "frp": 14.6,
-    "ultimo": "2026-11-29T07:07Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Karandighi · Bengala Ocidental · Índia"
-   },
-   {
     "lon": 91.3391,
     "lat": 25.3924,
     "n": 4,
@@ -111,15 +145,15 @@
     "lugar": "Mawkyrwat · Meghalaya · Índia"
    },
    {
-    "lon": 88.6785,
-    "lat": 25.2665,
-    "n": 3,
-    "frp": 26.1,
-    "ultimo": "2026-11-29T07:05Z",
+    "lon": 90.5257,
+    "lat": 23.6887,
+    "n": 4,
+    "frp": 4.0,
+    "ultimo": "2026-11-29T19:32Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Tapan · Bengala Ocidental · Índia"
+    "lugar": "a 8 km de Narayanganj · Bangladesh"
    },
    {
     "lon": 92.2737,
@@ -133,48 +167,48 @@
     "lugar": "Khliehriat · Meghalaya · Índia"
    },
    {
-    "lon": 89.7759,
-    "lat": 24.0105,
+    "lon": 88.2331,
+    "lat": 25.3998,
     "n": 3,
-    "frp": 12.4,
-    "ultimo": "2026-11-27T07:41Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 28 km de Manikganj · Bangladesh"
-   },
-   {
-    "lon": 88.242,
-    "lat": 25.7748,
-    "n": 3,
-    "frp": 11.8,
-    "ultimo": "2026-11-29T07:07Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Hemtabad · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.0389,
-    "lat": 23.7112,
-    "n": 3,
-    "frp": 11.3,
-    "ultimo": "2026-11-29T07:05Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 17 km de Manikganj · Bangladesh"
-   },
-   {
-    "lon": 88.3016,
-    "lat": 25.4064,
-    "n": 3,
-    "frp": 9.4,
-    "ultimo": "2026-11-28T07:24Z",
+    "frp": 11.0,
+    "ultimo": "2026-11-30T06:46Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Harirampur · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 88.3112,
+    "lat": 25.3715,
+    "n": 3,
+    "frp": 10.3,
+    "ultimo": "2026-11-30T07:30Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Harirampur · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 90.5328,
+    "lat": 23.466,
+    "n": 3,
+    "frp": 10.2,
+    "ultimo": "2026-11-30T07:28Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 8 km de Munshiganj · Bangladesh"
+   },
+   {
+    "lon": 88.6822,
+    "lat": 25.2764,
+    "n": 2,
+    "frp": 23.2,
+    "ultimo": "2026-11-29T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Tapan · Bengala Ocidental · Índia"
    },
    {
     "lon": 88.1078,
@@ -199,17 +233,6 @@
     "lugar": "Mawkyrwat · Meghalaya · Índia"
    },
    {
-    "lon": 91.2314,
-    "lat": 24.251,
-    "n": 2,
-    "frp": 15.7,
-    "ultimo": "2026-11-28T06:26Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "লাখাই উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
     "lon": 91.7206,
     "lat": 25.2308,
     "n": 2,
@@ -232,26 +255,15 @@
     "lugar": "Bagribari Pt · Assam · Índia"
    },
    {
-    "lon": 90.0342,
-    "lat": 23.5974,
-    "n": 1,
-    "frp": 15.4,
-    "ultimo": "2026-11-27T06:44Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 20 km de Faridpur · Bangladesh"
-   },
-   {
-    "lon": 91.3131,
-    "lat": 24.1551,
+    "lon": 88.0215,
+    "lat": 25.9395,
     "n": 2,
-    "frp": 10.8,
-    "ultimo": "2026-11-29T07:05Z",
+    "frp": 12.5,
+    "ultimo": "2026-11-30T07:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
+    "lugar": "Goalpokhar - I · Bengala Ocidental · Índia"
    },
    {
     "lon": 88.6994,
@@ -265,22 +277,11 @@
     "lugar": "Kumarganj · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.2344,
-    "lat": 25.4006,
+    "lon": 88.085,
+    "lat": 25.7284,
     "n": 2,
-    "frp": 9.6,
-    "ultimo": "2026-11-29T07:48Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Harirampur · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.2032,
-    "lat": 25.7612,
-    "n": 2,
-    "frp": 9.6,
-    "ultimo": "2026-11-27T07:43Z",
+    "frp": 8.3,
+    "ultimo": "2026-11-30T07:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
@@ -298,26 +299,37 @@
     "lugar": "Harirampur · Bengala Ocidental · Índia"
    },
    {
-    "lon": 90.5321,
-    "lat": 23.4736,
-    "n": 2,
-    "frp": 7.7,
-    "ultimo": "2026-11-29T07:48Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Munshiganj · Bangladesh"
-   },
-   {
-    "lon": 89.8003,
-    "lat": 24.1543,
+    "lon": 90.0459,
+    "lat": 23.7055,
     "n": 2,
     "frp": 7.6,
     "ultimo": "2026-11-29T07:05Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 16 km de Tangail · Bangladesh"
+    "lugar": "a 18 km de Manikganj · Bangladesh"
+   },
+   {
+    "lon": 92.4485,
+    "lat": 25.3043,
+    "n": 2,
+    "frp": 7.5,
+    "ultimo": "2026-11-30T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Saipung · Meghalaya · Índia"
+   },
+   {
+    "lon": 87.9067,
+    "lat": 25.6977,
+    "n": 2,
+    "frp": 7.5,
+    "ultimo": "2026-11-30T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Barsoi · Bihar · Índia"
    },
    {
     "lon": 88.2599,
@@ -342,15 +354,15 @@
     "lugar": "a 23 km de Munshiganj · Bangladesh"
    },
    {
-    "lon": 88.1671,
-    "lat": 25.7753,
+    "lon": 90.0905,
+    "lat": 23.5461,
     "n": 2,
-    "frp": 6.3,
-    "ultimo": "2026-11-27T07:43Z",
+    "frp": 6.5,
+    "ultimo": "2026-11-30T06:46Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Raiganj · Bengala Ocidental · Índia"
+    "lugar": "a 27 km de Faridpur · Bangladesh"
    },
    {
     "lon": 90.8448,
@@ -386,6 +398,17 @@
     "lugar": "a 15 km de Tangail · Bangladesh"
    },
    {
+    "lon": 88.0882,
+    "lat": 25.6552,
+    "n": 2,
+    "frp": 5.3,
+    "ultimo": "2026-11-30T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Raiganj · Bengala Ocidental · Índia"
+   },
+   {
     "lon": 92.2992,
     "lat": 25.2788,
     "n": 2,
@@ -395,18 +418,10 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Khliehriat · Meghalaya · Índia"
-   },
-   {
-    "lon": 92.1323,
-    "lat": 25.3567,
-    "n": 2,
-    "frp": 4.9,
-    "ultimo": "2026-11-29T07:05Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Amlarem · Meghalaya · Índia"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }

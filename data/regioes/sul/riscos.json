@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:50Z",
+ "atualizado": "2026-11-30T22:33Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -76,38 +76,138 @@
     "nivel": "Baixo",
     "lugar": "Putinga · Rio Grande do Sul · Brasil"
    }
-  ]
+  ],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 10,
+  "focos": 31,
   "duplicados_removidos": 3,
-  "focos_risco": 4,
-  "pequenas": 5,
+  "focos_risco": 7,
+  "pequenas": 21,
   "grupos": [
    {
-    "lon": -51.1768,
+    "lon": -51.1772,
     "lat": -29.8149,
-    "n": 4,
-    "frp": 6.5,
-    "ultimo": "2026-11-29T04:33Z",
+    "n": 5,
+    "frp": 8.4,
+    "ultimo": "2026-11-30T04:16Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 0,
+    "dois_satelites": 1,
     "lugar": "São Leopoldo · RS"
    },
    {
-    "lon": -50.2867,
-    "lat": -30.2982,
+    "lon": -50.654,
+    "lat": -29.584,
+    "n": 1,
+    "frp": 34.0,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "a 14 km de Taquara · RS"
+   },
+   {
+    "lon": -51.2112,
+    "lat": -29.4521,
+    "n": 1,
+    "frp": 33.8,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 26 km de Novo Hamburgo · RS"
+   },
+   {
+    "lon": -51.9979,
+    "lat": -30.2551,
     "n": 2,
-    "frp": 8.0,
-    "ultimo": "2026-11-27T04:14Z",
+    "frp": 9.4,
+    "ultimo": "2026-11-30T17:21Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Palmares do Sul · Rio Grande do Sul · Brasil"
+    "dois_satelites": 0,
+    "lugar": "Butiá · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.5387,
+    "lat": -29.4819,
+    "n": 2,
+    "frp": 5.7,
+    "ultimo": "2026-11-30T16:39Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 24 km de Montenegro · RS"
+   },
+   {
+    "lon": -52.4167,
+    "lat": -29.7817,
+    "n": 2,
+    "frp": 5.6,
+    "ultimo": "2026-11-29T16:58Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Santa Cruz do Sul · RS"
+   },
+   {
+    "lon": -51.2656,
+    "lat": -29.5435,
+    "n": 1,
+    "frp": 8.0,
+    "ultimo": "2026-11-29T16:58Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 20 km de Novo Hamburgo · RS"
+   },
+   {
+    "lon": -53.7529,
+    "lat": -30.0794,
+    "n": 1,
+    "frp": 6.7,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "São Sepé · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.4426,
+    "lat": -29.4211,
+    "n": 1,
+    "frp": 5.8,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 30 km de Montenegro · RS"
+   },
+   {
+    "lon": -51.449,
+    "lat": -29.3745,
+    "n": 1,
+    "frp": 5.6,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Barão · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.8778,
+    "lat": -29.1019,
+    "n": 1,
+    "frp": 4.6,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -52.1202,
@@ -132,27 +232,63 @@
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.6486,
-    "lat": -29.1796,
+    "lon": -51.8449,
+    "lat": -30.3521,
     "n": 1,
-    "frp": 1.6,
-    "ultimo": "2026-11-27T04:14Z",
+    "frp": 4.0,
+    "ultimo": "2026-11-30T17:21Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.3188,
-    "lat": -30.1325,
+    "lon": -51.6854,
+    "lat": -30.0325,
     "n": 1,
-    "frp": 1.1,
-    "ultimo": "2026-11-29T04:33Z",
+    "frp": 3.8,
+    "ultimo": "2026-11-30T17:21Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Guaíba · RS"
+    "lugar": "a 8 km de Eldorado do Sul · RS"
+   },
+   {
+    "lon": -50.9916,
+    "lat": -29.5103,
+    "n": 1,
+    "frp": 3.8,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 23 km de Novo Hamburgo · RS"
+   },
+   {
+    "lon": -51.0017,
+    "lat": -29.4775,
+    "n": 1,
+    "frp": 3.2,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 26 km de Novo Hamburgo · RS"
+   },
+   {
+    "lon": -51.0406,
+    "lat": -29.2582,
+    "n": 1,
+    "frp": 3.0,
+    "ultimo": "2026-11-30T17:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 17 km de Caxias do Sul · RS"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }

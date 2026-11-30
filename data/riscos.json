@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T17:50Z",
+ "atualizado": "2026-11-30T22:33Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,83 +11,20 @@
   },
   "max": 0.0039,
   "p90": 0.0009,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 6,
+  "focos": 0,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 6,
-  "grupos": [
-   {
-    "lon": -59.5762,
-    "lat": -4.6605,
-    "n": 1,
-    "frp": 4.5,
-    "ultimo": "2026-11-27T16:45Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 30 km de Borba · AM"
-   },
-   {
-    "lon": -60.156,
-    "lat": -5.2734,
-    "n": 1,
-    "frp": 4.2,
-    "ultimo": "2026-11-27T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Amazonas · Brasil"
-   },
-   {
-    "lon": -59.5603,
-    "lat": -4.5108,
-    "n": 1,
-    "frp": 3.8,
-    "ultimo": "2026-11-27T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 14 km de Borba · AM"
-   },
-   {
-    "lon": -59.3567,
-    "lat": -4.1748,
-    "n": 1,
-    "frp": 3.7,
-    "ultimo": "2026-11-27T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Amazonas · Brasil"
-   },
-   {
-    "lon": -60.9197,
-    "lat": -5.5037,
-    "n": 1,
-    "frp": 3.6,
-    "ultimo": "2026-11-27T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Amazonas · Brasil"
-   },
-   {
-    "lon": -59.5139,
-    "lat": -4.579,
-    "n": 1,
-    "frp": 2.0,
-    "ultimo": "2026-11-27T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 23 km de Borba · AM"
-   }
-  ]
+  "pequenas": 0,
+  "grupos": []
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }
