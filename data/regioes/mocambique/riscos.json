@@ -1,38 +1,70 @@
 {
- "atualizado": "2026-11-30T22:33Z",
+ "atualizado": "2026-12-02T06:54Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-11-26",
+  "data": "2026-12-01",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.008,
-  "p90": 0.0015,
-  "areas": [],
-  "desatualizado": true
+  "max": 0.001,
+  "p90": 0.0002,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 112,
-  "duplicados_removidos": 43,
-  "focos_risco": 45,
-  "pequenas": 58,
+  "focos": 383,
+  "duplicados_removidos": 155,
+  "focos_risco": 236,
+  "pequenas": 116,
   "grupos": [
    {
-    "lon": 31.8203,
-    "lat": -26.0471,
-    "n": 9,
-    "frp": 12.3,
-    "ultimo": "2026-11-29T23:09Z",
-    "nivel": "Médio",
+    "lon": 32.3693,
+    "lat": -24.5621,
+    "n": 18,
+    "frp": 197.7,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Inkhundla Mhlume · Lubombo · Essuatíni"
+    "dois_satelites": 6,
+    "lugar": "Magude · Maputo · Moçambique"
+   },
+   {
+    "lon": 31.321,
+    "lat": -24.5231,
+    "n": 14,
+    "frp": 177.5,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 9,
+    "lugar": "Bushbuckridge · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 32.5568,
+    "lat": -25.321,
+    "n": 12,
+    "frp": 108.7,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 7,
+    "lugar": "a 27 km de Manhiça · Moçambique"
+   },
+   {
+    "lon": 32.4345,
+    "lat": -25.1456,
+    "n": 10,
+    "frp": 113.2,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 4,
+    "lugar": "a 26 km de Magude · Moçambique"
    },
    {
     "lon": 32.2235,
@@ -43,6 +75,39 @@
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 2,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 32.1151,
+    "lat": -25.2987,
+    "n": 6,
+    "frp": 49.1,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 33.0349,
+    "lat": -24.3285,
+    "n": 6,
+    "frp": 26.3,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 23 km de Chókwè · Moçambique"
+   },
+   {
+    "lon": 32.3037,
+    "lat": -24.9743,
+    "n": 6,
+    "frp": 21.9,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 4,
     "lugar": "Moamba · Maputo · Moçambique"
    },
    {
@@ -57,6 +122,171 @@
     "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
    },
    {
+    "lon": 30.6847,
+    "lat": -25.2523,
+    "n": 5,
+    "frp": 112.3,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 32.708,
+    "lat": -25.0357,
+    "n": 5,
+    "frp": 110.2,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Magude · Moçambique"
+   },
+   {
+    "lon": 30.7941,
+    "lat": -25.0039,
+    "n": 5,
+    "frp": 89.0,
+    "ultimo": "2026-12-01T11:19Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 32.5352,
+    "lat": -25.4309,
+    "n": 5,
+    "frp": 65.2,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "a 28 km de Manhiça · Moçambique"
+   },
+   {
+    "lon": 32.6799,
+    "lat": -25.3223,
+    "n": 5,
+    "frp": 46.8,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "a 16 km de Manhiça · Moçambique"
+   },
+   {
+    "lon": 32.4283,
+    "lat": -25.5177,
+    "n": 5,
+    "frp": 21.1,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 30.7918,
+    "lat": -25.2337,
+    "n": 4,
+    "frp": 652.9,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 3,
+    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 30.8612,
+    "lat": -24.6947,
+    "n": 4,
+    "frp": 126.6,
+    "ultimo": "2026-12-01T11:19Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 3,
+    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 34.924,
+    "lat": -24.0742,
+    "n": 4,
+    "frp": 41.4,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 30.9291,
+    "lat": -25.3359,
+    "n": 4,
+    "frp": 36.3,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Mbombela · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 31.0437,
+    "lat": -26.5089,
+    "n": 4,
+    "frp": 32.3,
+    "ultimo": "2026-12-01T22:31Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Inkhundla Mhlambanyatsi · Manzini · Essuatíni"
+   },
+   {
+    "lon": 34.874,
+    "lat": -24.2168,
+    "n": 4,
+    "frp": 30.4,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 32.4645,
+    "lat": -25.2392,
+    "n": 4,
+    "frp": 18.5,
+    "ultimo": "2026-12-01T11:19Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Magude · Maputo · Moçambique"
+   },
+   {
+    "lon": 31.0881,
+    "lat": -24.909,
+    "n": 4,
+    "frp": 11.7,
+    "ultimo": "2026-12-01T23:13Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Bushbuckridge · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 31.242,
+    "lat": -25.9329,
+    "n": 3,
+    "frp": 458.1,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Inkhundla Piggs Peak · Hhohho · Essuatíni"
+   },
+   {
     "lon": 34.8139,
     "lat": -24.4057,
     "n": 3,
@@ -68,114 +298,37 @@
     "lugar": "Mocumbi · Inhambane · Moçambique"
    },
    {
-    "lon": 30.7224,
-    "lat": -25.7744,
-    "n": 3,
-    "frp": 158.4,
-    "ultimo": "2026-11-30T12:21Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Albert Luthuli Local Municipality · Mepumalanga · África do Sul"
-   },
-   {
-    "lon": 30.8597,
-    "lat": -24.6943,
-    "n": 3,
-    "frp": 114.0,
-    "ultimo": "2026-11-30T10:38Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
-   },
-   {
-    "lon": 31.5572,
-    "lat": -25.6612,
-    "n": 3,
-    "frp": 95.5,
-    "ultimo": "2026-11-30T10:38Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Nkomazi · Mepumalanga · África do Sul"
-   },
-   {
-    "lon": 32.1626,
-    "lat": -25.7548,
-    "n": 3,
-    "frp": 26.2,
-    "ultimo": "2026-11-30T10:38Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Naamacha · Maputo · Moçambique"
-   },
-   {
-    "lon": 32.9998,
-    "lat": -24.5995,
-    "n": 3,
-    "frp": 6.9,
-    "ultimo": "2026-11-29T23:07Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Chókwè · Moçambique"
-   },
-   {
-    "lon": 32.604,
-    "lat": -25.2656,
+    "lon": 32.1598,
+    "lat": -24.8502,
     "n": 2,
-    "frp": 23.3,
-    "ultimo": "2026-11-30T12:21Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "a 26 km de Manhiça · Moçambique"
-   },
-   {
-    "lon": 34.8607,
-    "lat": -24.2147,
-    "n": 2,
-    "frp": 20.0,
-    "ultimo": "2026-11-30T10:38Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Panda · Inhambane · Moçambique"
-   },
-   {
-    "lon": 34.7766,
-    "lat": -24.2105,
-    "n": 2,
-    "frp": 16.6,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Panda · Inhambane · Moçambique"
-   },
-   {
-    "lon": 31.5612,
-    "lat": -25.617,
-    "n": 1,
-    "frp": 269.6,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Nkomazi · Mepumalanga · África do Sul"
-   },
-   {
-    "lon": 32.7467,
-    "lat": -25.0811,
-    "n": 2,
-    "frp": 12.6,
-    "ultimo": "2026-11-29T10:57Z",
+    "frp": 14.4,
+    "ultimo": "2026-12-01T11:19Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 12 km de Magude · Moçambique"
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 33.1301,
+    "lat": -24.7136,
+    "n": 2,
+    "frp": 13.0,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 25 km de Chókwè · Moçambique"
+   },
+   {
+    "lon": 33.0619,
+    "lat": -24.6188,
+    "n": 2,
+    "frp": 12.7,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 13 km de Chókwè · Moçambique"
    },
    {
     "lon": 34.3688,
@@ -187,6 +340,39 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 32.4619,
+    "lat": -25.6281,
+    "n": 2,
+    "frp": 11.7,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 33.7916,
+    "lat": -23.5888,
+    "n": 2,
+    "frp": 11.2,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Chigubo · Gaza · Moçambique"
+   },
+   {
+    "lon": 30.8012,
+    "lat": -24.3458,
+    "n": 2,
+    "frp": 11.1,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Maruleng Local Municipality · Limpopo · África do Sul"
    },
    {
     "lon": 31.9963,
@@ -211,6 +397,50 @@
     "lugar": "a 28 km de Maputo · Moçambique"
    },
    {
+    "lon": 32.41,
+    "lat": -24.5379,
+    "n": 2,
+    "frp": 10.4,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Magude · Maputo · Moçambique"
+   },
+   {
+    "lon": 33.1291,
+    "lat": -24.6571,
+    "n": 2,
+    "frp": 10.0,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 21 km de Chókwè · Moçambique"
+   },
+   {
+    "lon": 32.3612,
+    "lat": -26.0421,
+    "n": 2,
+    "frp": 9.6,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "a 22 km de Maputo · Moçambique"
+   },
+   {
+    "lon": 32.3312,
+    "lat": -25.3624,
+    "n": 2,
+    "frp": 9.6,
+    "ultimo": "2026-12-01T11:59Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
     "lon": 34.505,
     "lat": -24.6703,
     "n": 2,
@@ -222,118 +452,16 @@
     "lugar": "Zandamela · Inhambane · Moçambique"
    },
    {
-    "lon": 32.3875,
-    "lat": -25.5255,
+    "lon": 30.9378,
+    "lat": -25.2984,
     "n": 2,
-    "frp": 8.9,
-    "ultimo": "2026-11-30T11:36Z",
+    "frp": 9.2,
+    "ultimo": "2026-12-01T11:19Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Moamba · Maputo · Moçambique"
-   },
-   {
-    "lon": 35.2402,
-    "lat": -23.516,
-    "n": 2,
-    "frp": 7.6,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Morrumbene · Inhambane · Moçambique"
-   },
-   {
-    "lon": 32.8436,
-    "lat": -25.3799,
-    "n": 2,
-    "frp": 7.1,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Manhiça · Moçambique"
-   },
-   {
-    "lon": 35.0722,
-    "lat": -24.3199,
-    "n": 2,
-    "frp": 3.7,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Jangamo · Inhambane · Moçambique"
-   },
-   {
-    "lon": 32.2831,
-    "lat": -25.4227,
-    "n": 1,
-    "frp": 13.6,
-    "ultimo": "2026-11-29T11:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Moamba · Maputo · Moçambique"
-   },
-   {
-    "lon": 32.943,
-    "lat": -25.2488,
-    "n": 1,
-    "frp": 11.7,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 21 km de Manhiça · Moçambique"
-   },
-   {
-    "lon": 32.0698,
-    "lat": -25.6564,
-    "n": 1,
-    "frp": 11.0,
-    "ultimo": "2026-11-29T11:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Moamba · Maputo · Moçambique"
-   },
-   {
-    "lon": 32.7803,
-    "lat": -25.5267,
-    "n": 1,
-    "frp": 9.8,
-    "ultimo": "2026-11-30T12:21Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "a 14 km de Manhiça · Moçambique"
-   },
-   {
-    "lon": 32.9843,
-    "lat": -24.5072,
-    "n": 1,
-    "frp": 8.7,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Chókwè · Moçambique"
-   },
-   {
-    "lon": 31.5152,
-    "lat": -25.7665,
-    "n": 1,
-    "frp": 8.1,
-    "ultimo": "2026-11-30T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Nkomazi · Mepumalanga · África do Sul"
+    "lugar": "Thaba Chweu Local Municipality · Mepumalanga · África do Sul"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }

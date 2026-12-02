@@ -1,104 +1,27 @@
 {
- "atualizado": "2026-11-30T22:33Z",
+ "atualizado": "2026-12-02T06:54Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-11-26",
+  "data": "2026-12-01",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0701,
-  "p90": 0.017,
-  "areas": [
-   {
-    "lon": -51.5875,
-    "lat": -28.9958,
-    "p": 0.0701,
-    "km2": 20.2,
-    "nivel": "Baixo",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.5208,
-    "lat": -28.9874,
-    "p": 0.0701,
-    "km2": 7.5,
-    "nivel": "Baixo",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.3042,
-    "lat": -28.8874,
-    "p": 0.0693,
-    "km2": 6.0,
-    "nivel": "Baixo",
-    "lugar": "Fontoura Xavier · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.5458,
-    "lat": -28.9791,
-    "p": 0.0687,
-    "km2": 5.2,
-    "nivel": "Baixo",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.5042,
-    "lat": -28.8291,
-    "p": 0.0682,
-    "km2": 4.5,
-    "nivel": "Baixo",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.6458,
-    "lat": -28.9958,
-    "p": 0.0642,
-    "km2": 2.2,
-    "nivel": "Baixo",
-    "lugar": "Cotiporã · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.2292,
-    "lat": -28.9958,
-    "p": 0.0635,
-    "km2": 6.7,
-    "nivel": "Baixo",
-    "lugar": "Putinga · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.2208,
-    "lat": -28.9708,
-    "p": 0.0635,
-    "km2": 5.2,
-    "nivel": "Baixo",
-    "lugar": "Putinga · Rio Grande do Sul · Brasil"
-   }
-  ],
-  "desatualizado": true
+  "max": 0.0352,
+  "p90": 0.0079,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 31,
+  "focos": 27,
   "duplicados_removidos": 3,
-  "focos_risco": 7,
-  "pequenas": 21,
+  "focos_risco": 2,
+  "pequenas": 22,
   "grupos": [
-   {
-    "lon": -51.1772,
-    "lat": -29.8149,
-    "n": 5,
-    "frp": 8.4,
-    "ultimo": "2026-11-30T04:16Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "São Leopoldo · RS"
-   },
    {
     "lon": -50.654,
     "lat": -29.584,
@@ -144,26 +67,26 @@
     "lugar": "a 24 km de Montenegro · RS"
    },
    {
-    "lon": -52.4167,
-    "lat": -29.7817,
+    "lon": -51.1778,
+    "lat": -29.8144,
     "n": 2,
-    "frp": 5.6,
-    "ultimo": "2026-11-29T16:58Z",
+    "frp": 4.1,
+    "ultimo": "2026-12-01T04:40Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Cruz do Sul · RS"
+    "dois_satelites": 1,
+    "lugar": "São Leopoldo · RS"
    },
    {
-    "lon": -51.2656,
-    "lat": -29.5435,
+    "lon": -50.7897,
+    "lat": -27.6669,
     "n": 1,
-    "frp": 8.0,
-    "ultimo": "2026-11-29T16:58Z",
+    "frp": 11.4,
+    "ultimo": "2026-12-01T17:04Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 20 km de Novo Hamburgo · RS"
+    "lugar": "Santa Catarina · Brasil"
    },
    {
     "lon": -53.7529,
@@ -210,26 +133,15 @@
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -52.1202,
-    "lat": -30.5464,
+    "lon": -52.5494,
+    "lat": -30.4412,
     "n": 1,
-    "frp": 4.4,
-    "ultimo": "2026-11-28T17:15Z",
+    "frp": 4.0,
+    "ultimo": "2026-12-01T04:40Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.88,
-    "lat": -30.4206,
-    "n": 1,
-    "frp": 4.2,
-    "ultimo": "2026-11-28T17:15Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
+    "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -51.8449,
@@ -285,10 +197,18 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 17 km de Caxias do Sul · RS"
+   },
+   {
+    "lon": -51.5471,
+    "lat": -29.4082,
+    "n": 1,
+    "frp": 2.7,
+    "ultimo": "2026-11-30T16:39Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Barão · Rio Grande do Sul · Brasil"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }
