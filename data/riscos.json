@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T06:54Z",
+ "atualizado": "2026-12-03T11:35Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 1,
+  "focos": 2,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 1,
+  "pequenas": 2,
   "grupos": [
    {
     "lon": -61.5581,
@@ -32,6 +32,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 29 km de Manicoré · AM"
+   },
+   {
+    "lon": -59.57,
+    "lat": -4.5656,
+    "n": 1,
+    "frp": 2.4,
+    "ultimo": "2026-12-02T16:52Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 20 km de Borba · AM"
    }
   ]
  }
