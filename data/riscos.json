@@ -1,38 +1,92 @@
 {
- "atualizado": "2026-12-03T11:35Z",
+ "atualizado": "2026-12-04T17:57Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-01",
+  "data": "2026-12-03",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0187,
-  "p90": 0.0039,
-  "areas": []
+  "max": 0.0698,
+  "p90": 0.0177,
+  "areas": [
+   {
+    "lon": -61.1792,
+    "lat": -5.8374,
+    "p": 0.0698,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "a 14 km de Manicoré · AM"
+   },
+   {
+    "lon": -61.5208,
+    "lat": -5.2708,
+    "p": 0.0675,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -61.0875,
+    "lat": -5.6791,
+    "p": 0.0665,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "a 28 km de Manicoré · AM"
+   },
+   {
+    "lon": -61.5625,
+    "lat": -5.2958,
+    "p": 0.063,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7125,
+    "lat": -4.8541,
+    "p": 0.0623,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7458,
+    "lat": -4.8958,
+    "p": 0.0603,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7708,
+    "lat": -4.8874,
+    "p": 0.0603,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.9208,
+    "lat": -5.6791,
+    "p": 0.0579,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   }
+  ]
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 2,
+  "focos": 1,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 2,
+  "pequenas": 1,
   "grupos": [
-   {
-    "lon": -61.5581,
-    "lat": -5.8232,
-    "n": 1,
-    "frp": 4.0,
-    "ultimo": "2026-12-01T17:11Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 29 km de Manicoré · AM"
-   },
    {
     "lon": -59.57,
     "lat": -4.5656,
