@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T17:57Z",
+ "atualizado": "2026-12-05T17:58Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,20 +17,20 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 627,
-  "duplicados_removidos": 154,
-  "focos_risco": 431,
-  "pequenas": 155,
+  "focos": 320,
+  "duplicados_removidos": 67,
+  "focos_risco": 216,
+  "pequenas": 80,
   "grupos": [
    {
-    "lon": 32.3775,
-    "lat": -24.5469,
-    "n": 35,
-    "frp": 152.7,
+    "lon": 32.3826,
+    "lat": -24.5492,
+    "n": 13,
+    "frp": 70.2,
     "ultimo": "2026-12-03T12:21Z",
     "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 5,
+    "dois_satelites": 0,
     "lugar": "Magude · Maputo · Moçambique"
    },
    {
@@ -45,70 +45,15 @@
     "lugar": "Mawayela · Inhambane · Moçambique"
    },
    {
-    "lon": 33.7961,
-    "lat": -24.3947,
-    "n": 11,
-    "frp": 86.1,
-    "ultimo": "2026-12-04T12:01Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 3,
-    "lugar": "Chibuto · Gaza · Moçambique"
-   },
-   {
-    "lon": 32.0509,
-    "lat": -25.802,
-    "n": 11,
-    "frp": 50.8,
-    "ultimo": "2026-12-02T22:56Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Naamacha · Maputo · Moçambique"
-   },
-   {
-    "lon": 32.6083,
-    "lat": -23.9142,
-    "n": 11,
-    "frp": 43.8,
-    "ultimo": "2026-12-04T12:01Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Mabalane · Moçambique"
-   },
-   {
-    "lon": 32.5154,
-    "lat": -25.4296,
-    "n": 10,
-    "frp": 171.8,
-    "ultimo": "2026-12-02T12:38Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 4,
-    "lugar": "a 30 km de Manhiça · Moçambique"
-   },
-   {
-    "lon": 34.2766,
-    "lat": -24.3939,
-    "n": 10,
-    "frp": 80.5,
-    "ultimo": "2026-12-02T10:57Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Mocumbi · Inhambane · Moçambique"
-   },
-   {
-    "lon": 34.7447,
-    "lat": -24.2567,
+    "lon": 33.7986,
+    "lat": -24.3973,
     "n": 9,
-    "frp": 76.9,
+    "frp": 67.1,
     "ultimo": "2026-12-04T12:01Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Mocumbi · Inhambane · Moçambique"
+    "dois_satelites": 2,
+    "lugar": "Chibuto · Gaza · Moçambique"
    },
    {
     "lon": 34.1747,
@@ -122,39 +67,6 @@
     "lugar": "Mawayela · Inhambane · Moçambique"
    },
    {
-    "lon": 32.0638,
-    "lat": -25.2599,
-    "n": 9,
-    "frp": 19.1,
-    "ultimo": "2026-12-02T22:12Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Moamba · Maputo · Moçambique"
-   },
-   {
-    "lon": 33.082,
-    "lat": -24.661,
-    "n": 8,
-    "frp": 375.5,
-    "ultimo": "2026-12-02T12:38Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 18 km de Chókwè · Moçambique"
-   },
-   {
-    "lon": 34.5697,
-    "lat": -23.6818,
-    "n": 8,
-    "frp": 59.4,
-    "ultimo": "2026-12-04T12:01Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Funhalouro · Inhambane · Moçambique"
-   },
-   {
     "lon": 34.3679,
     "lat": -24.3744,
     "n": 8,
@@ -166,37 +78,15 @@
     "lugar": "Mocumbi · Inhambane · Moçambique"
    },
    {
-    "lon": 33.513,
-    "lat": -25.0337,
-    "n": 8,
-    "frp": 50.3,
-    "ultimo": "2026-12-03T11:21Z",
+    "lon": 34.5674,
+    "lat": -23.6818,
+    "n": 7,
+    "frp": 53.1,
+    "ultimo": "2026-12-04T12:01Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 13 km de Xai-Xai · Moçambique"
-   },
-   {
-    "lon": 31.0231,
-    "lat": -26.5856,
-    "n": 7,
-    "frp": 576.1,
-    "ultimo": "2026-12-02T10:57Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 3,
-    "lugar": "Inkhundla Mangcongco · Manzini · Essuatíni"
-   },
-   {
-    "lon": 33.1715,
-    "lat": -24.7585,
-    "n": 7,
-    "frp": 55.0,
-    "ultimo": "2026-12-03T12:21Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Chókwè · Gaza · Moçambique"
+    "dois_satelites": 1,
+    "lugar": "Funhalouro · Inhambane · Moçambique"
    },
    {
     "lon": 33.7964,
@@ -243,6 +133,17 @@
     "lugar": "Panda · Inhambane · Moçambique"
    },
    {
+    "lon": 33.1707,
+    "lat": -24.7547,
+    "n": 6,
+    "frp": 54.2,
+    "ultimo": "2026-12-03T12:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Chókwè · Gaza · Moçambique"
+   },
+   {
     "lon": 34.2793,
     "lat": -24.3415,
     "n": 6,
@@ -252,6 +153,17 @@
     "categoria": "risco",
     "dois_satelites": 2,
     "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 32.6084,
+    "lat": -23.9155,
+    "n": 6,
+    "frp": 27.4,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Mabalane · Moçambique"
    },
    {
     "lon": 34.2026,
@@ -265,33 +177,121 @@
     "lugar": "Mawayela · Inhambane · Moçambique"
    },
    {
-    "lon": 32.7197,
-    "lat": -25.0946,
-    "n": 5,
-    "frp": 91.6,
-    "ultimo": "2026-12-02T12:38Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 11 km de Magude · Moçambique"
-   },
-   {
-    "lon": 34.2185,
-    "lat": -24.1162,
-    "n": 5,
-    "frp": 84.7,
-    "ultimo": "2026-12-03T11:21Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Mawayela · Inhambane · Moçambique"
-   },
-   {
     "lon": 34.3455,
     "lat": -24.0181,
     "n": 5,
     "frp": 67.2,
     "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 32.9136,
+    "lat": -25.1495,
+    "n": 5,
+    "frp": 42.8,
+    "ultimo": "2026-12-03T23:35Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "a 23 km de Macia · Moçambique"
+   },
+   {
+    "lon": 33.0358,
+    "lat": -25.2117,
+    "n": 5,
+    "frp": 29.7,
+    "ultimo": "2026-12-03T22:35Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 21 km de Macia · Moçambique"
+   },
+   {
+    "lon": 34.8156,
+    "lat": -23.5828,
+    "n": 4,
+    "frp": 51.4,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Morrumbene · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.2161,
+    "lat": -23.6942,
+    "n": 4,
+    "frp": 36.5,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Funhalouro · Inhambane · Moçambique"
+   },
+   {
+    "lon": 33.8901,
+    "lat": -24.4426,
+    "n": 4,
+    "frp": 33.8,
+    "ultimo": "2026-12-03T11:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Manjacaze · Gaza · Moçambique"
+   },
+   {
+    "lon": 34.5179,
+    "lat": -23.9843,
+    "n": 4,
+    "frp": 32.8,
+    "ultimo": "2026-12-03T11:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 33.5035,
+    "lat": -25.0353,
+    "n": 4,
+    "frp": 32.6,
+    "ultimo": "2026-12-03T11:21Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 14 km de Xai-Xai · Moçambique"
+   },
+   {
+    "lon": 34.6648,
+    "lat": -24.1968,
+    "n": 4,
+    "frp": 31.3,
+    "ultimo": "2026-12-04T11:04Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.1585,
+    "lat": -24.0825,
+    "n": 4,
+    "frp": 28.5,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Mawayela · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.7704,
+    "lat": -24.2027,
+    "n": 4,
+    "frp": 27.9,
+    "ultimo": "2026-12-03T11:21Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 1,
@@ -320,48 +320,15 @@
     "lugar": "a 21 km de Manhiça · Moçambique"
    },
    {
-    "lon": 32.5866,
-    "lat": -25.5748,
+    "lon": 34.7557,
+    "lat": -24.2686,
     "n": 2,
-    "frp": 14.3,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 30 km de Manhiça · Moçambique"
-   },
-   {
-    "lon": 34.4113,
-    "lat": -24.4456,
-    "n": 2,
-    "frp": 13.9,
-    "ultimo": "2026-12-03T11:21Z",
+    "frp": 12.0,
+    "ultimo": "2026-12-03T12:21Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Mocumbi · Inhambane · Moçambique"
-   },
-   {
-    "lon": 34.6462,
-    "lat": -24.223,
-    "n": 2,
-    "frp": 13.9,
-    "ultimo": "2026-12-02T10:57Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Panda · Inhambane · Moçambique"
-   },
-   {
-    "lon": 35.037,
-    "lat": -24.2233,
-    "n": 2,
-    "frp": 13.4,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Jangamo · Inhambane · Moçambique"
    },
    {
     "lon": 34.9643,
@@ -375,72 +342,6 @@
     "lugar": "Inharrime · Inhambane · Moçambique"
    },
    {
-    "lon": 32.477,
-    "lat": -26.3202,
-    "n": 2,
-    "frp": 11.3,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Matutuíne · Maputo · Moçambique"
-   },
-   {
-    "lon": 33.4269,
-    "lat": -24.7248,
-    "n": 2,
-    "frp": 11.0,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 11 km de Chibuto · Moçambique"
-   },
-   {
-    "lon": 34.9287,
-    "lat": -23.5526,
-    "n": 2,
-    "frp": 11.0,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Morrumbene · Inhambane · Moçambique"
-   },
-   {
-    "lon": 33.4571,
-    "lat": -24.8014,
-    "n": 2,
-    "frp": 10.8,
-    "ultimo": "2026-12-03T11:21Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 14 km de Chibuto · Moçambique"
-   },
-   {
-    "lon": 32.5886,
-    "lat": -25.1978,
-    "n": 2,
-    "frp": 10.5,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 21 km de Magude · Moçambique"
-   },
-   {
-    "lon": 32.8705,
-    "lat": -25.151,
-    "n": 2,
-    "frp": 10.4,
-    "ultimo": "2026-12-02T11:42Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 27 km de Magude · Moçambique"
-   },
-   {
     "lon": 32.0644,
     "lat": -23.7556,
     "n": 2,
@@ -452,15 +353,114 @@
     "lugar": "a 18 km de Massingir · Moçambique"
    },
    {
-    "lon": 34.3293,
-    "lat": -24.4982,
+    "lon": 34.9682,
+    "lat": -24.1983,
     "n": 2,
-    "frp": 10.1,
-    "ultimo": "2026-12-02T11:42Z",
+    "frp": 9.7,
+    "ultimo": "2026-12-03T11:21Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Manjacaze · Gaza · Moçambique"
+    "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.6735,
+    "lat": -23.6882,
+    "n": 2,
+    "frp": 8.9,
+    "ultimo": "2026-12-03T11:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Funhalouro · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.986,
+    "lat": -24.1023,
+    "n": 2,
+    "frp": 8.8,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.3087,
+    "lat": -23.735,
+    "n": 2,
+    "frp": 8.7,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Mawayela · Inhambane · Moçambique"
+   },
+   {
+    "lon": 35.0492,
+    "lat": -23.5199,
+    "n": 2,
+    "frp": 8.6,
+    "ultimo": "2026-12-03T11:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Morrumbene · Inhambane · Moçambique"
+   },
+   {
+    "lon": 33.0621,
+    "lat": -24.7403,
+    "n": 2,
+    "frp": 8.5,
+    "ultimo": "2026-12-03T22:35Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 25 km de Chókwè · Moçambique"
+   },
+   {
+    "lon": 35.1217,
+    "lat": -24.4783,
+    "n": 2,
+    "frp": 8.3,
+    "ultimo": "2026-12-04T11:04Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Inharrime · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.9671,
+    "lat": -24.1535,
+    "n": 2,
+    "frp": 8.0,
+    "ultimo": "2026-12-04T12:01Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
+    "lon": 32.3495,
+    "lat": -25.1915,
+    "n": 2,
+    "frp": 8.0,
+    "ultimo": "2026-12-03T12:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Moamba · Maputo · Moçambique"
+   },
+   {
+    "lon": 34.578,
+    "lat": -23.6376,
+    "n": 2,
+    "frp": 7.2,
+    "ultimo": "2026-12-03T12:21Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Funhalouro · Inhambane · Moçambique"
    }
   ]
  }
