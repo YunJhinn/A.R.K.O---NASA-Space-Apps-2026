@@ -1,43 +1,26 @@
 {
- "atualizado": "2026-12-05T17:58Z",
+ "atualizado": "2026-12-06T17:52Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-03",
+  "data": "2026-12-05",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0579,
-  "p90": 0.0089,
-  "areas": [
-   {
-    "lon": -57.3208,
-    "lat": -6.3541,
-    "p": 0.0579,
-    "km2": 0.8,
-    "nivel": "Baixo",
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -57.2792,
-    "lat": -6.3124,
-    "p": 0.0552,
-    "km2": 0.8,
-    "nivel": "Baixo",
-    "lugar": "Pará · Brasil"
-   }
-  ]
+  "max": 0.0372,
+  "p90": 0.0117,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 156,
-  "duplicados_removidos": 23,
-  "focos_risco": 113,
-  "pequenas": 37,
+  "focos": 37,
+  "duplicados_removidos": 6,
+  "focos_risco": 28,
+  "pequenas": 9,
   "grupos": [
    {
     "lon": -54.803,
@@ -51,72 +34,6 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.5936,
-    "lat": -3.5597,
-    "n": 12,
-    "frp": 284.6,
-    "ultimo": "2026-12-04T17:11Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.4484,
-    "lat": -3.6333,
-    "n": 9,
-    "frp": 54.9,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -56.0795,
-    "lat": -3.9667,
-    "n": 7,
-    "frp": 34.6,
-    "ultimo": "2026-12-04T17:11Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -56.0285,
-    "lat": -4.0212,
-    "n": 6,
-    "frp": 62.8,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 29 km de Itaituba · PA"
-   },
-   {
-    "lon": -55.5244,
-    "lat": -4.0058,
-    "n": 5,
-    "frp": 111.5,
-    "ultimo": "2026-12-04T17:56Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
-    "lon": -56.1669,
-    "lat": -3.9267,
-    "n": 5,
-    "frp": 38.1,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
     "lon": -55.6404,
     "lat": -6.2194,
     "n": 5,
@@ -128,125 +45,26 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.1225,
-    "lat": -3.5237,
-    "n": 5,
-    "frp": 11.6,
-    "ultimo": "2026-12-03T05:33Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -54.3281,
-    "lat": -3.5539,
-    "n": 5,
-    "frp": 6.9,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -56.1248,
-    "lat": -4.0558,
-    "n": 4,
-    "frp": 143.7,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 30 km de Itaituba · PA"
-   },
-   {
-    "lon": -55.9459,
-    "lat": -5.2506,
-    "n": 4,
-    "frp": 37.0,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 3,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -55.8819,
-    "lat": -3.9075,
-    "n": 4,
-    "frp": 20.7,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.421,
-    "lat": -3.6138,
-    "n": 4,
-    "frp": 10.5,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.2729,
-    "lat": -3.5847,
-    "n": 4,
-    "frp": 4.6,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.3635,
-    "lat": -3.6095,
-    "n": 4,
-    "frp": 4.4,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.1955,
-    "lat": -3.5826,
+    "lon": -54.5951,
+    "lat": -3.558,
     "n": 3,
-    "frp": 11.2,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -54.297,
-    "lat": -3.5285,
-    "n": 3,
-    "frp": 5.7,
-    "ultimo": "2026-12-03T04:53Z",
+    "frp": 14.4,
+    "ultimo": "2026-12-04T17:11Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -55.1656,
-    "lat": -4.2328,
+    "lon": -55.5249,
+    "lat": -3.9949,
     "n": 2,
-    "frp": 25.1,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 29.2,
+    "ultimo": "2026-12-04T17:56Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
+    "lugar": "Aveiro · Pará · Brasil"
    },
    {
     "lon": -55.5635,
@@ -260,191 +78,103 @@
     "lugar": "a 30 km de Aveiro · PA"
    },
    {
-    "lon": -55.0034,
-    "lat": -4.2899,
-    "n": 2,
-    "frp": 15.7,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 24 km de Rurópolis · PA"
-   },
-   {
-    "lon": -55.4906,
-    "lat": -4.5357,
-    "n": 2,
-    "frp": 15.7,
-    "ultimo": "2026-12-03T16:34Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -55.035,
-    "lat": -4.4253,
-    "n": 2,
-    "frp": 10.3,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -55.8357,
-    "lat": -4.877,
-    "n": 2,
-    "frp": 7.9,
-    "ultimo": "2026-12-03T17:30Z",
+    "lon": -55.5671,
+    "lat": -3.6116,
+    "n": 1,
+    "frp": 4.9,
+    "ultimo": "2026-12-05T17:36Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 23 km de Trairão · PA"
+    "lugar": "a 27 km de Aveiro · PA"
    },
    {
-    "lon": -54.0708,
-    "lat": -3.5985,
-    "n": 2,
-    "frp": 7.8,
-    "ultimo": "2026-12-03T16:34Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -55.6349,
-    "lat": -3.9718,
-    "n": 2,
-    "frp": 7.1,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
-    "lon": -54.5706,
-    "lat": -3.6381,
-    "n": 2,
-    "frp": 4.1,
-    "ultimo": "2026-12-03T04:53Z",
+    "lon": -54.426,
+    "lat": -3.8005,
+    "n": 1,
+    "frp": 4.8,
+    "ultimo": "2026-12-04T17:11Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -54.2141,
-    "lat": -3.5386,
-    "n": 2,
-    "frp": 2.1,
-    "ultimo": "2026-12-03T04:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -55.3376,
-    "lat": -4.2762,
+    "lon": -56.0748,
+    "lat": -3.9498,
     "n": 1,
-    "frp": 9.4,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 3.3,
+    "ultimo": "2026-12-04T17:11Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.3459,
-    "lat": -4.3116,
+    "lon": -58.0464,
+    "lat": -3.5101,
     "n": 1,
-    "frp": 8.5,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 3.3,
+    "ultimo": "2026-12-05T17:36Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
+    "lugar": "Amazonas · Brasil"
    },
    {
-    "lon": -55.4438,
-    "lat": -3.8581,
+    "lon": -54.2196,
+    "lat": -4.0168,
     "n": 1,
-    "frp": 7.6,
-    "ultimo": "2026-12-03T16:34Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
-    "lon": -56.189,
-    "lat": -4.2521,
-    "n": 1,
-    "frp": 6.5,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 23 km de Itaituba · PA"
-   },
-   {
-    "lon": -55.249,
-    "lat": -4.4239,
-    "n": 1,
-    "frp": 6.2,
-    "ultimo": "2026-12-03T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.826,
-    "lat": -3.6559,
-    "n": 1,
-    "frp": 5.9,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 3.1,
+    "ultimo": "2026-12-04T17:11Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -55.8612,
-    "lat": -4.845,
+    "lon": -55.3234,
+    "lat": -3.6545,
     "n": 1,
-    "frp": 5.7,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 3.1,
+    "ultimo": "2026-12-04T17:11Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 18 km de Trairão · PA"
+    "lugar": "Aveiro · PA"
    },
    {
-    "lon": -54.978,
-    "lat": -4.5675,
+    "lon": -54.9173,
+    "lat": -4.1191,
     "n": 1,
-    "frp": 5.4,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 1.5,
+    "ultimo": "2026-12-05T04:57Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
+    "dois_satelites": 0,
+    "lugar": "Rurópolis · PA"
+   },
+   {
+    "lon": -55.9432,
+    "lat": -5.3255,
+    "n": 1,
+    "frp": 1.3,
+    "ultimo": "2026-12-05T04:57Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.8669,
-    "lat": -4.1579,
+    "lon": -56.1171,
+    "lat": -5.1223,
     "n": 1,
-    "frp": 5.4,
-    "ultimo": "2026-12-03T17:30Z",
+    "frp": 0.9,
+    "ultimo": "2026-12-05T04:57Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 18 km de Miritituba · PA"
+    "lugar": "Pará · Brasil"
    }
   ]
  }
