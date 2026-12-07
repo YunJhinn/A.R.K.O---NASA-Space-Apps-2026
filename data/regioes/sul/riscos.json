@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T17:52Z",
+ "atualizado": "2026-12-07T22:51Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 45,
-  "duplicados_removidos": 22,
-  "focos_risco": 22,
-  "pequenas": 20,
+  "focos": 51,
+  "duplicados_removidos": 17,
+  "focos_risco": 18,
+  "pequenas": 28,
   "grupos": [
    {
     "lon": -53.0229,
@@ -34,17 +34,6 @@
     "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.4742,
-    "lat": -30.4356,
-    "n": 5,
-    "frp": 18.4,
-    "ultimo": "2026-12-05T05:03Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 4,
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
     "lon": -52.7432,
     "lat": -30.3907,
     "n": 5,
@@ -56,15 +45,15 @@
     "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.1771,
-    "lat": -29.8148,
+    "lon": -53.4736,
+    "lat": -30.4368,
     "n": 3,
-    "frp": 3.8,
-    "ultimo": "2026-12-06T04:46Z",
+    "frp": 3.9,
+    "ultimo": "2026-12-05T05:03Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "São Leopoldo · RS"
+    "dois_satelites": 2,
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -51.6123,
@@ -89,6 +78,17 @@
     "lugar": "Canoas · RS"
    },
    {
+    "lon": -50.7425,
+    "lat": -27.6654,
+    "n": 1,
+    "frp": 19.9,
+    "ultimo": "2026-12-07T16:52Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Santa Catarina · Brasil"
+   },
+   {
     "lon": -51.9546,
     "lat": -30.3709,
     "n": 2,
@@ -98,6 +98,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "São Jerônimo · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.3299,
+    "lat": -29.223,
+    "n": 2,
+    "frp": 8.4,
+    "ultimo": "2026-12-07T17:47Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 16 km de Caxias do Sul · RS"
    },
    {
     "lon": -51.1763,
@@ -120,6 +131,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 11 km de Montenegro · RS"
+   },
+   {
+    "lon": -51.1768,
+    "lat": -29.8155,
+    "n": 2,
+    "frp": 3.5,
+    "ultimo": "2026-12-06T04:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "São Leopoldo · RS"
    },
    {
     "lon": -51.104,
@@ -188,6 +210,17 @@
     "lugar": "a 19 km de Novo Hamburgo · RS"
    },
    {
+    "lon": -51.667,
+    "lat": -29.7615,
+    "n": 1,
+    "frp": 4.9,
+    "ultimo": "2026-12-07T17:47Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 20 km de Triunfo · RS"
+   },
+   {
     "lon": -52.0831,
     "lat": -30.5702,
     "n": 1,
@@ -210,48 +243,15 @@
     "lugar": "a 19 km de Caxias do Sul · RS"
    },
    {
-    "lon": -50.6681,
-    "lat": -27.4932,
+    "lon": -50.3052,
+    "lat": -28.8288,
     "n": 1,
-    "frp": 4.1,
-    "ultimo": "2026-12-05T16:45Z",
+    "frp": 4.2,
+    "ultimo": "2026-12-06T17:11Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -53.02,
-    "lat": -29.6669,
-    "n": 1,
-    "frp": 3.5,
-    "ultimo": "2026-12-05T16:45Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Novo Cabrais · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -49.7744,
-    "lat": -28.7541,
-    "n": 1,
-    "frp": 3.3,
-    "ultimo": "2026-12-05T16:45Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.9166,
-    "lat": -30.4184,
-    "n": 1,
-    "frp": 3.3,
-    "ultimo": "2026-12-05T16:45Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
+    "lugar": "Bom Jesus · Rio Grande do Sul · Brasil"
    }
   ]
  }

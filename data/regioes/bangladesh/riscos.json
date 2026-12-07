@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T17:52Z",
+ "atualizado": "2026-12-07T22:51Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,98 +17,76 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 176,
-  "duplicados_removidos": 10,
-  "focos_risco": 67,
-  "pequenas": 92,
+  "focos": 175,
+  "duplicados_removidos": 6,
+  "focos_risco": 68,
+  "pequenas": 85,
   "grupos": [
    {
-    "lon": 88.2624,
-    "lat": 25.2771,
-    "n": 9,
-    "frp": 31.4,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Médio",
+    "lon": 88.4149,
+    "lat": 25.5325,
+    "n": 12,
+    "frp": 69.4,
+    "ultimo": "2026-12-07T07:56Z",
+    "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Gazole · Bengala Ocidental · Índia"
+    "dois_satelites": 2,
+    "lugar": "Kushmundi · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.6616,
-    "lat": 25.3493,
-    "n": 8,
-    "frp": 27.0,
-    "ultimo": "2026-12-06T07:16Z",
+    "lon": 88.6612,
+    "lat": 25.3465,
+    "n": 9,
+    "frp": 32.0,
+    "ultimo": "2026-12-07T06:58Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Tapan · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.2923,
-    "lat": 25.3359,
-    "n": 6,
-    "frp": 18.5,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Harirampur · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.9046,
-    "lat": 23.7225,
-    "n": 5,
-    "frp": 16.8,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 29 km de Narsingdi · Bangladesh"
-   },
-   {
-    "lon": 88.3102,
-    "lat": 25.2681,
-    "n": 5,
-    "frp": 16.0,
-    "ultimo": "2026-12-06T07:16Z",
+    "lon": 88.2554,
+    "lat": 25.2713,
+    "n": 7,
+    "frp": 29.0,
+    "ultimo": "2026-12-07T06:58Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Gazole · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.4237,
-    "lat": 25.5336,
-    "n": 4,
-    "frp": 29.1,
-    "ultimo": "2026-12-06T08:13Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Kushmundi · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.2694,
-    "lat": 24.2046,
-    "n": 4,
-    "frp": 17.4,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 91.2752,
-    "lat": 24.2435,
-    "n": 4,
-    "frp": 16.9,
-    "ultimo": "2026-12-06T07:16Z",
+    "lon": 90.9047,
+    "lat": 23.7175,
+    "n": 6,
+    "frp": 14.9,
+    "ultimo": "2026-12-07T06:58Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
+    "lugar": "a 29 km de Narsingdi · Bangladesh"
+   },
+   {
+    "lon": 89.3125,
+    "lat": 24.4445,
+    "n": 5,
+    "frp": 30.4,
+    "ultimo": "2026-12-07T06:58Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "তাড়াশ উপজেলা · রাজশাহী বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 88.6061,
+    "lat": 25.3288,
+    "n": 5,
+    "frp": 29.4,
+    "ultimo": "2026-12-07T07:56Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Tapan · Bengala Ocidental · Índia"
    },
    {
     "lon": 87.909,
@@ -122,48 +100,59 @@
     "lugar": "Raina - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 91.312,
-    "lat": 24.166,
+    "lon": 88.304,
+    "lat": 25.3558,
     "n": 3,
-    "frp": 23.6,
-    "ultimo": "2026-12-04T07:09Z",
+    "frp": 12.2,
+    "ultimo": "2026-12-07T07:56Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
+    "lugar": "Harirampur · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.3591,
-    "lat": 25.2929,
+    "lon": 88.649,
+    "lat": 25.3772,
     "n": 3,
-    "frp": 19.9,
-    "ultimo": "2026-12-05T07:37Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Gazole · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.6333,
-    "lat": 25.3179,
-    "n": 3,
-    "frp": 12.1,
-    "ultimo": "2026-12-06T07:16Z",
+    "frp": 10.9,
+    "ultimo": "2026-12-07T07:56Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Tapan · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.2738,
-    "lat": 25.236,
+    "lon": 88.6964,
+    "lat": 25.3123,
     "n": 3,
-    "frp": 7.6,
+    "frp": 9.2,
+    "ultimo": "2026-12-07T06:58Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Balurghat · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 89.7301,
+    "lat": 23.793,
+    "n": 3,
+    "frp": 8.8,
+    "ultimo": "2026-12-07T07:56Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 10 km de Rajbari · Bangladesh"
+   },
+   {
+    "lon": 88.2819,
+    "lat": 25.3272,
+    "n": 3,
+    "frp": 8.8,
     "ultimo": "2026-12-06T07:16Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Gazole · Bengala Ocidental · Índia"
+    "lugar": "Harirampur · Bengala Ocidental · Índia"
    },
    {
     "lon": 88.1493,
@@ -177,26 +166,15 @@
     "lugar": "Memari - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.1005,
-    "lat": 24.3645,
-    "n": 3,
-    "frp": 1.7,
-    "ultimo": "2026-12-05T19:19Z",
-    "nivel": "Médio",
+    "lon": 89.4877,
+    "lat": 23.918,
+    "n": 2,
+    "frp": 15.7,
+    "ultimo": "2026-12-07T06:58Z",
+    "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Sagardighi · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.6036,
-    "lat": 25.3278,
-    "n": 2,
-    "frp": 11.4,
-    "ultimo": "2026-12-05T07:37Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Tapan · Bengala Ocidental · Índia"
+    "lugar": "a 23 km de Rajbari · Bangladesh"
    },
    {
     "lon": 89.6706,
@@ -221,48 +199,70 @@
     "lugar": "Sipajhar · Assam · Índia"
    },
    {
-    "lon": 89.3115,
-    "lat": 24.4498,
+    "lon": 90.657,
+    "lat": 23.5442,
     "n": 2,
-    "frp": 10.4,
-    "ultimo": "2026-12-05T06:52Z",
+    "frp": 10.2,
+    "ultimo": "2026-12-07T06:58Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "তাড়াশ উপজেলা · রাজশাহী বিভাগ · Bangladeche"
+    "dois_satelites": 1,
+    "lugar": "a 13 km de Munshiganj · Bangladesh"
    },
    {
-    "lon": 89.4855,
-    "lat": 23.9295,
+    "lon": 88.3793,
+    "lat": 25.5274,
     "n": 2,
-    "frp": 10.3,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 24 km de Rajbari · Bangladesh"
-   },
-   {
-    "lon": 92.5202,
-    "lat": 24.8327,
-    "n": 2,
-    "frp": 8.4,
-    "ultimo": "2026-12-04T06:14Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Badarpur · Assam · Índia"
-   },
-   {
-    "lon": 88.386,
-    "lat": 25.5416,
-    "n": 2,
-    "frp": 6.7,
-    "ultimo": "2026-12-06T07:16Z",
+    "frp": 9.8,
+    "ultimo": "2026-12-07T07:56Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Kushmundi · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 88.64,
+    "lat": 25.312,
+    "n": 2,
+    "frp": 9.4,
+    "ultimo": "2026-12-06T07:16Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Tapan · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 88.3387,
+    "lat": 25.2848,
+    "n": 2,
+    "frp": 8.9,
+    "ultimo": "2026-12-06T07:16Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Gazole · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 90.6133,
+    "lat": 23.6219,
+    "n": 2,
+    "frp": 8.1,
+    "ultimo": "2026-12-07T06:58Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 12 km de Narayanganj · Bangladesh"
+   },
+   {
+    "lon": 91.2876,
+    "lat": 24.1718,
+    "n": 2,
+    "frp": 7.1,
+    "ultimo": "2026-12-07T07:56Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
    },
    {
     "lon": 88.2141,
@@ -274,6 +274,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Memari - II · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.264,
+    "lat": 24.2014,
+    "n": 2,
+    "frp": 6.7,
+    "ultimo": "2026-12-06T07:16Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
    },
    {
     "lon": 90.6501,
@@ -298,6 +309,17 @@
     "lugar": "Gangarampur · Bengala Ocidental · Índia"
    },
    {
+    "lon": 88.0698,
+    "lat": 24.368,
+    "n": 2,
+    "frp": 6.1,
+    "ultimo": "2026-12-07T06:58Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sagardighi · Bengala Ocidental · Índia"
+   },
+   {
     "lon": 89.4549,
     "lat": 23.9562,
     "n": 2,
@@ -309,48 +331,15 @@
     "lugar": "a 29 km de Rajbari · Bangladesh"
    },
    {
-    "lon": 88.2015,
-    "lat": 23.1987,
+    "lon": 87.9725,
+    "lat": 23.1437,
     "n": 2,
-    "frp": 5.2,
-    "ultimo": "2026-12-06T07:16Z",
+    "frp": 5.9,
+    "ultimo": "2026-12-07T07:54Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Memari - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.215,
-    "lat": 25.2971,
-    "n": 2,
-    "frp": 5.0,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Gazole · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.3883,
-    "lat": 25.4455,
-    "n": 2,
-    "frp": 5.0,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Bansihari · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.9623,
-    "lat": 23.7744,
-    "n": 2,
-    "frp": 4.4,
-    "ultimo": "2026-12-06T07:16Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 29 km de Narsingdi · Bangladesh"
+    "lugar": "Jamalpur · Bengala Ocidental · Índia"
    }
   ]
  }
