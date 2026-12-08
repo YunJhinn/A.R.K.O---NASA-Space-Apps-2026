@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-07T22:51Z",
+ "atualizado": "2026-12-08T21:21Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,17 +17,17 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 4,
+  "focos": 5,
   "duplicados_removidos": 0,
-  "focos_risco": 3,
+  "focos_risco": 4,
   "pequenas": 1,
   "grupos": [
    {
-    "lon": 84.9088,
-    "lat": 28.3621,
-    "n": 3,
-    "frp": 33.5,
-    "ultimo": "2026-12-07T06:58Z",
+    "lon": 84.909,
+    "lat": 28.3607,
+    "n": 4,
+    "frp": 38.9,
+    "ultimo": "2026-12-08T07:37Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
