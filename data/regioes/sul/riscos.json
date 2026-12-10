@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:21Z",
+ "atualizado": "2026-12-10T00:05Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,16 +11,17 @@
   },
   "max": 0.0122,
   "p90": 0.0043,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 51,
-  "duplicados_removidos": 12,
-  "focos_risco": 20,
-  "pequenas": 25,
+  "focos": 43,
+  "duplicados_removidos": 7,
+  "focos_risco": 16,
+  "pequenas": 23,
   "grupos": [
    {
     "lon": -50.7585,
@@ -43,17 +44,6 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -53.0255,
-    "lat": -30.5504,
-    "n": 4,
-    "frp": 6.1,
-    "ultimo": "2026-12-06T04:46Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -51.3218,
@@ -142,28 +132,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 16 km de Caxias do Sul · RS"
-   },
-   {
-    "lon": -51.177,
-    "lat": -29.7773,
-    "n": 2,
-    "frp": 4.0,
-    "ultimo": "2026-12-08T04:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "São Leopoldo · RS"
-   },
-   {
-    "lon": -51.1764,
-    "lat": -29.8149,
-    "n": 2,
-    "frp": 3.2,
-    "ultimo": "2026-12-08T04:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "São Leopoldo · RS"
    },
    {
     "lon": -51.0784,
@@ -263,7 +231,32 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Santa Catarina · Brasil"
+   },
+   {
+    "lon": -50.8178,
+    "lat": -28.2995,
+    "n": 1,
+    "frp": 4.2,
+    "ultimo": "2026-12-08T17:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Vacaria · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.6504,
+    "lat": -27.4817,
+    "n": 1,
+    "frp": 4.1,
+    "ultimo": "2026-12-08T17:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Redentora · Rio Grande do Sul · Brasil"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:21Z",
+ "atualizado": "2026-12-10T00:05Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,49 +11,72 @@
   },
   "max": 0.0372,
   "p90": 0.0117,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 15,
+  "focos": 25,
   "duplicados_removidos": 1,
-  "focos_risco": 3,
-  "pequenas": 8,
+  "focos_risco": 15,
+  "pequenas": 7,
   "grupos": [
    {
-    "lon": -54.2276,
-    "lat": -4.0151,
+    "lon": -54.5543,
+    "lat": -3.6796,
+    "n": 7,
+    "frp": 209.6,
+    "ultimo": "2026-12-09T17:17Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Placas · Pará · Brasil"
+   },
+   {
+    "lon": -55.5567,
+    "lat": -4.0202,
+    "n": 3,
+    "frp": 36.7,
+    "ultimo": "2026-12-09T17:17Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Aveiro · Pará · Brasil"
+   },
+   {
+    "lon": -55.6298,
+    "lat": -3.8716,
     "n": 2,
-    "frp": 23.0,
-    "ultimo": "2026-12-06T17:17Z",
+    "frp": 32.1,
+    "ultimo": "2026-12-09T18:02Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Aveiro · Pará · Brasil"
+   },
+   {
+    "lon": -54.4843,
+    "lat": -3.8033,
+    "n": 2,
+    "frp": 19.8,
+    "ultimo": "2026-12-09T16:20Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -55.6673,
-    "lat": -3.571,
+    "lon": -54.7167,
+    "lat": -3.6617,
     "n": 1,
-    "frp": 17.8,
-    "ultimo": "2026-12-06T17:17Z",
+    "frp": 16.0,
+    "ultimo": "2026-12-09T17:17Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
-    "lon": -54.7984,
-    "lat": -3.5148,
-    "n": 2,
-    "frp": 14.9,
-    "ultimo": "2026-12-06T17:17Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
+    "lugar": "Placas · Pará · Brasil"
    },
    {
     "lon": -56.0476,
@@ -67,15 +90,15 @@
     "lugar": "a 10 km de Itaituba · PA"
    },
    {
-    "lon": -54.4703,
-    "lat": -3.9531,
+    "lon": -55.52,
+    "lat": -3.9077,
     "n": 2,
-    "frp": 11.6,
-    "ultimo": "2026-12-06T17:17Z",
+    "frp": 11.1,
+    "ultimo": "2026-12-09T17:17Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
+    "dois_satelites": 0,
+    "lugar": "Aveiro · Pará · Brasil"
    },
    {
     "lon": -54.344,
@@ -89,49 +112,52 @@
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -54.5968,
-    "lat": -3.6411,
-    "n": 1,
-    "frp": 12.3,
-    "ultimo": "2026-12-06T17:17Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.5938,
-    "lat": -3.5682,
-    "n": 1,
-    "frp": 10.4,
-    "ultimo": "2026-12-06T16:34Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.5586,
-    "lat": -3.674,
+    "lon": -54.6072,
+    "lat": -3.5387,
     "n": 1,
     "frp": 8.5,
-    "ultimo": "2026-12-06T17:17Z",
+    "ultimo": "2026-12-09T16:20Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Placas · Pará · Brasil"
+   },
+   {
+    "lon": -54.4259,
+    "lat": -3.5552,
+    "n": 1,
+    "frp": 4.2,
+    "ultimo": "2026-12-09T17:17Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -54.4392,
-    "lat": -3.9668,
+    "lon": -55.5105,
+    "lat": -3.8775,
     "n": 1,
-    "frp": 7.3,
-    "ultimo": "2026-12-06T17:17Z",
+    "frp": 2.5,
+    "ultimo": "2026-12-09T17:17Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
+    "lugar": "Aveiro · Pará · Brasil"
+   },
+   {
+    "lon": -55.6179,
+    "lat": -6.2254,
+    "n": 1,
+    "frp": 0.9,
+    "ultimo": "2026-12-09T05:25Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }

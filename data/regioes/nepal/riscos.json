@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T21:21Z",
+ "atualizado": "2026-12-10T00:05Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,7 +11,8 @@
   },
   "max": 0.0171,
   "p90": 0.0085,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
@@ -19,31 +20,23 @@
   "janela_h": 48,
   "focos": 5,
   "duplicados_removidos": 0,
-  "focos_risco": 4,
-  "pequenas": 1,
+  "focos_risco": 5,
+  "pequenas": 0,
   "grupos": [
    {
-    "lon": 84.909,
+    "lon": 84.9073,
     "lat": 28.3607,
-    "n": 4,
-    "frp": 38.9,
-    "ultimo": "2026-12-08T07:37Z",
+    "n": 5,
+    "frp": 59.4,
+    "ultimo": "2026-12-09T08:02Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "गोरखा · Gandaki Pradesh · Nepal"
-   },
-   {
-    "lon": 84.8735,
-    "lat": 28.0731,
-    "n": 1,
-    "frp": 2.5,
-    "ultimo": "2026-12-06T07:18Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 18 km de Dhading Besi · Nepal"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 403"
  }
 }
