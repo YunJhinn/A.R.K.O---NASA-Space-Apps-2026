@@ -1,33 +1,32 @@
 {
- "atualizado": "2026-12-11T02:37Z",
+ "atualizado": "2026-12-12T02:28Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-05",
+  "data": "2026-12-10",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0171,
-  "p90": 0.0085,
-  "areas": [],
-  "desatualizado": true
+  "max": 0.0076,
+  "p90": 0.0061,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 2,
+  "focos": 1,
   "duplicados_removidos": 0,
-  "focos_risco": 2,
+  "focos_risco": 1,
   "pequenas": 0,
   "grupos": [
    {
-    "lon": 84.9049,
-    "lat": 28.3586,
-    "n": 2,
-    "frp": 25.9,
+    "lon": 84.9003,
+    "lat": 28.3607,
+    "n": 1,
+    "frp": 20.6,
     "ultimo": "2026-12-09T08:02Z",
     "nivel": "Baixo",
     "categoria": "risco",
@@ -35,8 +34,5 @@
     "lugar": "गोरखा · Gandaki Pradesh · Nepal"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }

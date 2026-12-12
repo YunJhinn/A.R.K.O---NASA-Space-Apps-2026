@@ -1,262 +1,49 @@
 {
- "atualizado": "2026-12-11T02:37Z",
+ "atualizado": "2026-12-12T02:28Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-05",
+  "data": "2026-12-10",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0122,
-  "p90": 0.0043,
-  "areas": [],
-  "desatualizado": true
+  "max": 0.0413,
+  "p90": 0.0145,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 35,
-  "duplicados_removidos": 6,
-  "focos_risco": 15,
-  "pequenas": 17,
+  "focos": 2,
+  "duplicados_removidos": 0,
+  "focos_risco": 0,
+  "pequenas": 2,
   "grupos": [
    {
-    "lon": -50.7585,
-    "lat": -27.9885,
-    "n": 4,
-    "frp": 282.6,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 2,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.6993,
-    "lat": -27.6398,
-    "n": 4,
-    "frp": 137.5,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.3218,
-    "lat": -27.6179,
-    "n": 3,
-    "frp": 66.6,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.7302,
-    "lat": -27.677,
-    "n": 2,
-    "frp": 15.2,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -49.6942,
-    "lat": -27.7388,
+    "lon": -53.5754,
+    "lat": -30.4539,
     "n": 1,
-    "frp": 38.8,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Bom Retiro · Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.3404,
-    "lat": -27.65,
-    "n": 1,
-    "frp": 19.4,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -52.611,
-    "lat": -27.5647,
-    "n": 2,
-    "frp": 14.5,
-    "ultimo": "2026-12-08T16:32Z",
+    "frp": 1.7,
+    "ultimo": "2026-12-11T18:13Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.3682,
-    "lat": -30.4732,
-    "n": 2,
-    "frp": 13.9,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 21 km de Barra do Ribeiro · RS"
-   },
-   {
-    "lon": -50.6613,
-    "lat": -27.5569,
-    "n": 2,
-    "frp": 11.6,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.0784,
-    "lat": -27.7575,
+    "lon": -51.1771,
+    "lat": -29.8137,
     "n": 1,
-    "frp": 9.1,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Anita Garibaldi · Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.9282,
-    "lat": -29.169,
-    "n": 1,
-    "frp": 7.9,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Encantado · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -50.9241,
-    "lat": -27.9456,
-    "n": 1,
-    "frp": 6.8,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -49.9422,
-    "lat": -27.8108,
-    "n": 1,
-    "frp": 6.2,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.0027,
-    "lat": -27.7161,
-    "n": 1,
-    "frp": 6.1,
-    "ultimo": "2026-12-08T16:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Anita Garibaldi · Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.9282,
-    "lat": -27.6146,
-    "n": 1,
-    "frp": 5.9,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.9667,
-    "lat": -27.999,
-    "n": 1,
-    "frp": 5.8,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Vacaria · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -50.9745,
-    "lat": -27.8683,
-    "n": 1,
-    "frp": 4.4,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.8178,
-    "lat": -28.2995,
-    "n": 1,
-    "frp": 4.2,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Vacaria · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.6504,
-    "lat": -27.4817,
-    "n": 1,
-    "frp": 4.1,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Redentora · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -50.9272,
-    "lat": -28.1685,
-    "n": 1,
-    "frp": 3.2,
-    "ultimo": "2026-12-08T17:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Vacaria · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.1783,
-    "lat": -29.7768,
-    "n": 1,
-    "frp": 2.1,
-    "ultimo": "2026-12-08T04:08Z",
+    "frp": 0.6,
+    "ultimo": "2026-12-11T04:53Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "São Leopoldo · RS"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }

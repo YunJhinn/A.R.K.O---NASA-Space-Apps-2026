@@ -1,27 +1,26 @@
 {
- "atualizado": "2026-12-11T02:37Z",
+ "atualizado": "2026-12-12T02:28Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-05",
+  "data": "2026-12-10",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0109,
-  "p90": 0.0053,
-  "areas": [],
-  "desatualizado": true
+  "max": 0.0062,
+  "p90": 0.0021,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 13,
+  "focos": 14,
   "duplicados_removidos": 2,
   "focos_risco": 6,
-  "pequenas": 7,
+  "pequenas": 8,
   "grupos": [
    {
     "lon": -60.3776,
@@ -90,6 +89,17 @@
     "lugar": "a 29 km de Novo Aripuanã · AM"
    },
    {
+    "lon": -59.551,
+    "lat": -4.4847,
+    "n": 1,
+    "frp": 6.0,
+    "ultimo": "2026-12-11T17:24Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 11 km de Borba · AM"
+   },
+   {
     "lon": -60.1367,
     "lat": -5.3083,
     "n": 1,
@@ -134,8 +144,5 @@
     "lugar": "a 19 km de Borba · AM"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }

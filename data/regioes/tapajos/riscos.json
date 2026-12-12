@@ -1,27 +1,26 @@
 {
- "atualizado": "2026-12-11T02:37Z",
+ "atualizado": "2026-12-12T02:28Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-05",
+  "data": "2026-12-10",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0372,
-  "p90": 0.0117,
-  "areas": [],
-  "desatualizado": true
+  "max": 0.0117,
+  "p90": 0.0034,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 89,
+  "focos": 102,
   "duplicados_removidos": 3,
-  "focos_risco": 46,
-  "pequenas": 34,
+  "focos_risco": 53,
+  "pequenas": 39,
   "grupos": [
    {
     "lon": -54.5552,
@@ -30,6 +29,17 @@
     "frp": 222.4,
     "ultimo": "2026-12-10T04:21Z",
     "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Placas · Pará · Brasil"
+   },
+   {
+    "lon": -54.3834,
+    "lat": -4.0663,
+    "n": 7,
+    "frp": 62.1,
+    "ultimo": "2026-12-11T04:44Z",
+    "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
@@ -46,11 +56,11 @@
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -54.3822,
-    "lat": -4.0656,
-    "n": 5,
-    "frp": 59.1,
-    "ultimo": "2026-12-10T17:41Z",
+    "lon": -54.4684,
+    "lat": -4.0561,
+    "n": 4,
+    "frp": 34.7,
+    "ultimo": "2026-12-11T16:41Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
@@ -112,22 +122,22 @@
     "lugar": "Aveiro · Pará · Brasil"
    },
    {
-    "lon": -54.4669,
-    "lat": -4.0556,
+    "lon": -54.4843,
+    "lat": -3.8033,
     "n": 2,
-    "frp": 29.8,
-    "ultimo": "2026-12-10T17:00Z",
+    "frp": 19.8,
+    "ultimo": "2026-12-09T16:20Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Placas · Pará · Brasil"
    },
    {
-    "lon": -54.4843,
-    "lat": -3.8033,
+    "lon": -54.4811,
+    "lat": -3.7382,
     "n": 2,
-    "frp": 19.8,
-    "ultimo": "2026-12-09T16:20Z",
+    "frp": 18.4,
+    "ultimo": "2026-12-11T17:24Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
@@ -165,6 +175,17 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "a 8 km de Aveiro · PA"
+   },
+   {
+    "lon": -54.8327,
+    "lat": -4.1569,
+    "n": 1,
+    "frp": 20.4,
+    "ultimo": "2026-12-11T17:24Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 11 km de Rurópolis · PA"
    },
    {
     "lon": -54.9315,
@@ -266,6 +287,17 @@
     "lugar": "Amazonas · Brasil"
    },
    {
+    "lon": -57.9501,
+    "lat": -3.755,
+    "n": 2,
+    "frp": 5.6,
+    "ultimo": "2026-12-11T17:24Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Amazonas · Brasil"
+   },
+   {
     "lon": -56.1194,
     "lat": -5.1259,
     "n": 2,
@@ -330,21 +362,7 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Amazonas · Brasil"
-   },
-   {
-    "lon": -54.6072,
-    "lat": -3.5387,
-    "n": 1,
-    "frp": 8.5,
-    "ultimo": "2026-12-09T16:20Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
    }
   ]
- },
- "erros": {
-  "deslizamento": "HTTP response code: 403"
  }
 }
