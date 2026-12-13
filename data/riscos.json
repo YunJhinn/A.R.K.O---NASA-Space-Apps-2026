@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T02:28Z",
+ "atualizado": "2026-12-13T01:10Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,28 +17,17 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 14,
+  "focos": 16,
   "duplicados_removidos": 2,
-  "focos_risco": 6,
-  "pequenas": 8,
+  "focos_risco": 4,
+  "pequenas": 11,
   "grupos": [
    {
-    "lon": -60.3776,
-    "lat": -5.1444,
+    "lon": -59.7014,
+    "lat": -4.3616,
     "n": 3,
-    "frp": 5.8,
-    "ultimo": "2026-12-10T05:03Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Novo Aripuanã · AM"
-   },
-   {
-    "lon": -59.7046,
-    "lat": -4.3562,
-    "n": 2,
-    "frp": 104.9,
-    "ultimo": "2026-12-10T17:41Z",
+    "frp": 108.8,
+    "ultimo": "2026-12-12T18:02Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 1,
@@ -54,6 +43,17 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.3802,
+    "lat": -5.143,
+    "n": 2,
+    "frp": 3.5,
+    "ultimo": "2026-12-10T05:03Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Novo Aripuanã · AM"
    },
    {
     "lon": -61.2567,
@@ -89,6 +89,17 @@
     "lugar": "a 29 km de Novo Aripuanã · AM"
    },
    {
+    "lon": -60.8471,
+    "lat": -4.171,
+    "n": 1,
+    "frp": 6.0,
+    "ultimo": "2026-12-12T18:02Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Amazonas · Brasil"
+   },
+   {
     "lon": -59.551,
     "lat": -4.4847,
     "n": 1,
@@ -98,6 +109,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 11 km de Borba · AM"
+   },
+   {
+    "lon": -59.528,
+    "lat": -4.2692,
+    "n": 1,
+    "frp": 6.0,
+    "ultimo": "2026-12-12T17:04Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 15 km de Borba · AM"
    },
    {
     "lon": -60.1367,
@@ -111,11 +133,11 @@
     "lugar": "Amazonas · Brasil"
    },
    {
-    "lon": -60.0738,
-    "lat": -5.2099,
+    "lon": -59.3858,
+    "lat": -4.0324,
     "n": 1,
-    "frp": 4.4,
-    "ultimo": "2026-12-09T18:02Z",
+    "frp": 5.2,
+    "ultimo": "2026-12-12T18:02Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
