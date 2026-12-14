@@ -1,82 +1,27 @@
 {
- "atualizado": "2026-12-13T01:10Z",
+ "atualizado": "2026-12-14T00:54Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-10",
+  "data": "2026-12-12",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
   "max": 0.0085,
-  "p90": 0.0037,
+  "p90": 0.0036,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 104,
+  "focos": 53,
   "duplicados_removidos": 4,
-  "focos_risco": 18,
-  "pequenas": 68,
+  "focos_risco": 0,
+  "pequenas": 46,
   "grupos": [
-   {
-    "lon": 88.6588,
-    "lat": 25.3635,
-    "n": 5,
-    "frp": 18.1,
-    "ultimo": "2026-12-12T07:03Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Tapan · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.3881,
-    "lat": 23.7123,
-    "n": 4,
-    "frp": 11.7,
-    "ultimo": "2026-12-12T19:32Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 11 km de Daca · Bangladesh"
-   },
-   {
-    "lon": 90.9198,
-    "lat": 23.7951,
-    "n": 3,
-    "frp": 14.3,
-    "ultimo": "2026-12-12T07:03Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 25 km de Narsingdi · Bangladesh"
-   },
-   {
-    "lon": 88.4017,
-    "lat": 25.5167,
-    "n": 3,
-    "frp": 9.4,
-    "ultimo": "2026-12-10T06:58Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Kushmundi · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.918,
-    "lat": 23.7047,
-    "n": 3,
-    "frp": 8.1,
-    "ultimo": "2026-12-10T07:41Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "মুরাদনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
-   },
    {
     "lon": 88.9234,
     "lat": 24.4643,
@@ -89,48 +34,15 @@
     "lugar": "নাটোর · রাজশাহী বিভাগ · Bangladeche"
    },
    {
-    "lon": 92.6125,
-    "lat": 25.5763,
+    "lon": 90.3782,
+    "lat": 23.7167,
     "n": 2,
-    "frp": 9.8,
-    "ultimo": "2026-12-10T06:58Z",
+    "frp": 10.0,
+    "ultimo": "2026-12-12T19:32Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Donka · Assam · Índia"
-   },
-   {
-    "lon": 90.037,
-    "lat": 23.6161,
-    "n": 2,
-    "frp": 9.3,
-    "ultimo": "2026-12-10T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 20 km de Faridpur · Bangladesh"
-   },
-   {
-    "lon": 88.628,
-    "lat": 25.4006,
-    "n": 2,
-    "frp": 8.7,
-    "ultimo": "2026-12-10T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Gangarampur · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.6919,
-    "lat": 25.379,
-    "n": 2,
-    "frp": 7.8,
-    "ultimo": "2026-12-11T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Kumarganj · Bengala Ocidental · Índia"
+    "lugar": "a 11 km de Daca · Bangladesh"
    },
    {
     "lon": 89.6696,
@@ -142,17 +54,6 @@
     "categoria": "pequena",
     "dois_satelites": 1,
     "lugar": "a 17 km de Faridpur · Bangladesh"
-   },
-   {
-    "lon": 91.1922,
-    "lat": 25.5604,
-    "n": 2,
-    "frp": 6.9,
-    "ultimo": "2026-12-10T07:41Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
     "lon": 89.5571,
@@ -177,21 +78,87 @@
     "lugar": "Karandighi · Bengala Ocidental · Índia"
    },
    {
-    "lon": 91.7234,
-    "lat": 25.2509,
+    "lon": 88.6543,
+    "lat": 25.3615,
     "n": 2,
-    "frp": 6.3,
-    "ultimo": "2026-12-10T06:58Z",
+    "frp": 6.4,
+    "ultimo": "2026-12-12T07:03Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Shella Bholaganj · Meghalaya · Índia"
+    "lugar": "Tapan · Bengala Ocidental · Índia"
    },
    {
-    "lon": 89.4858,
-    "lat": 23.6746,
+    "lon": 91.0082,
+    "lat": 24.0387,
     "n": 2,
-    "frp": 5.6,
+    "frp": 1.1,
+    "ultimo": "2026-12-12T19:32Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Bhairab · Bangladesh"
+   },
+   {
+    "lon": 92.6122,
+    "lat": 25.8642,
+    "n": 1,
+    "frp": 10.1,
+    "ultimo": "2026-12-11T06:39Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Donka · Assam · Índia"
+   },
+   {
+    "lon": 87.8904,
+    "lat": 23.1694,
+    "n": 1,
+    "frp": 9.7,
+    "ultimo": "2026-12-12T07:03Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Raina - I · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 88.9324,
+    "lat": 24.2694,
+    "n": 1,
+    "frp": 6.9,
+    "ultimo": "2026-12-11T07:22Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "বাগাতিপাড়া উপজেলা · রাজশাহী বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 90.2362,
+    "lat": 23.4851,
+    "n": 1,
+    "frp": 6.0,
+    "ultimo": "2026-12-11T07:22Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "লৌহজং উপজেলা · Daca · Bangladeche"
+   },
+   {
+    "lon": 90.9273,
+    "lat": 23.7828,
+    "n": 1,
+    "frp": 5.8,
+    "ultimo": "2026-12-12T07:03Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 26 km de Narsingdi · Bangladesh"
+   },
+   {
+    "lon": 89.4826,
+    "lat": 23.6834,
+    "n": 1,
+    "frp": 4.5,
     "ultimo": "2026-12-12T07:03Z",
     "nivel": "Baixo",
     "categoria": "pequena",
@@ -199,48 +166,26 @@
     "lugar": "a 18 km de Rajbari · Bangladesh"
    },
    {
-    "lon": 90.8975,
-    "lat": 23.7317,
-    "n": 2,
-    "frp": 5.3,
-    "ultimo": "2026-12-10T07:41Z",
+    "lon": 87.8764,
+    "lat": 24.3603,
+    "n": 1,
+    "frp": 4.3,
+    "ultimo": "2026-12-12T07:03Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 28 km de Narsingdi · Bangladesh"
+    "lugar": "Murarai - II · Bengala Ocidental · Índia"
    },
    {
-    "lon": 92.1221,
-    "lat": 25.3571,
-    "n": 2,
-    "frp": 5.3,
-    "ultimo": "2026-12-10T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Amlarem · Meghalaya · Índia"
-   },
-   {
-    "lon": 88.0429,
-    "lat": 24.3777,
-    "n": 2,
-    "frp": 4.8,
+    "lon": 88.4346,
+    "lat": 25.5558,
+    "n": 1,
+    "frp": 4.0,
     "ultimo": "2026-12-11T07:22Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Sagardighi · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.2553,
-    "lat": 25.364,
-    "n": 2,
-    "frp": 4.5,
-    "ultimo": "2026-12-10T07:41Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mawkyrwat · Meghalaya · Índia"
+    "dois_satelites": 1,
+    "lugar": "Kushmundi · Bengala Ocidental · Índia"
    }
   ]
  }
