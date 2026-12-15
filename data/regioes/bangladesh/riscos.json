@@ -1,191 +1,201 @@
 {
- "atualizado": "2026-12-14T00:54Z",
+ "atualizado": "2026-12-15T06:38Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-12",
+  "data": "2026-12-14",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0085,
-  "p90": 0.0036,
-  "areas": []
+  "max": 0.0559,
+  "p90": 0.0161,
+  "areas": [
+   {
+    "lon": 92.6375,
+    "lat": 25.0042,
+    "p": 0.0559,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.7542,
+    "lat": 25.0042,
+    "p": 0.0559,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Silchar · Assam · Índia"
+   },
+   {
+    "lon": 92.6625,
+    "lat": 25.0126,
+    "p": 0.0559,
+    "km2": 0.8,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.6125,
+    "lat": 25.0209,
+    "p": 0.0559,
+    "km2": 2.3,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.6458,
+    "lat": 25.0209,
+    "p": 0.0559,
+    "km2": 0.8,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.6708,
+    "lat": 25.0209,
+    "p": 0.0559,
+    "km2": 3.1,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.5208,
+    "lat": 25.0292,
+    "p": 0.0559,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   },
+   {
+    "lon": 92.5625,
+    "lat": 25.0292,
+    "p": 0.0559,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Katigora · Assam · Índia"
+   }
+  ]
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 53,
-  "duplicados_removidos": 4,
+  "focos": 10,
+  "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 46,
+  "pequenas": 10,
   "grupos": [
    {
-    "lon": 88.9234,
-    "lat": 24.4643,
-    "n": 2,
-    "frp": 10.3,
-    "ultimo": "2026-12-11T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "নাটোর · রাজশাহী বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 90.3782,
-    "lat": 23.7167,
-    "n": 2,
-    "frp": 10.0,
-    "ultimo": "2026-12-12T19:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 11 km de Daca · Bangladesh"
-   },
-   {
-    "lon": 89.6696,
-    "lat": 23.6022,
-    "n": 2,
-    "frp": 7.4,
-    "ultimo": "2026-12-12T07:03Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "a 17 km de Faridpur · Bangladesh"
-   },
-   {
-    "lon": 89.5571,
-    "lat": 23.5934,
-    "n": 2,
-    "frp": 6.8,
-    "ultimo": "2026-12-12T07:03Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 20 km de Rajbari · Bangladesh"
-   },
-   {
-    "lon": 87.9715,
-    "lat": 25.9153,
-    "n": 2,
-    "frp": 6.7,
-    "ultimo": "2026-12-11T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Karandighi · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 88.6543,
-    "lat": 25.3615,
-    "n": 2,
-    "frp": 6.4,
-    "ultimo": "2026-12-12T07:03Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Tapan · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.0082,
-    "lat": 24.0387,
-    "n": 2,
-    "frp": 1.1,
-    "ultimo": "2026-12-12T19:32Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Bhairab · Bangladesh"
-   },
-   {
-    "lon": 92.6122,
-    "lat": 25.8642,
+    "lon": 92.0843,
+    "lat": 25.9327,
     "n": 1,
-    "frp": 10.1,
-    "ultimo": "2026-12-11T06:39Z",
+    "frp": 3.7,
+    "ultimo": "2026-12-14T07:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Donka · Assam · Índia"
+    "lugar": "Umsning · Meghalaya · Índia"
    },
    {
-    "lon": 87.8904,
-    "lat": 23.1694,
+    "lon": 88.0277,
+    "lat": 26.3836,
     "n": 1,
-    "frp": 9.7,
-    "ultimo": "2026-12-12T07:03Z",
+    "frp": 3.4,
+    "ultimo": "2026-12-13T07:43Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Raina - I · Bengala Ocidental · Índia"
+    "lugar": "झापा जिल्ला · कोशी प्रदेश · Nepal"
    },
    {
-    "lon": 88.9324,
-    "lat": 24.2694,
+    "lon": 90.0872,
+    "lat": 25.9893,
     "n": 1,
-    "frp": 6.9,
-    "ultimo": "2026-12-11T07:22Z",
+    "frp": 1.8,
+    "ultimo": "2026-12-14T06:26Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "বাগাতিপাড়া উপজেলা · রাজশাহী বিভাগ · Bangladeche"
+    "lugar": "South Salmara · Assam · Índia"
    },
    {
-    "lon": 90.2362,
-    "lat": 23.4851,
+    "lon": 88.1541,
+    "lat": 23.529,
     "n": 1,
-    "frp": 6.0,
-    "ultimo": "2026-12-11T07:22Z",
+    "frp": 1.7,
+    "ultimo": "2026-12-14T07:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "লৌহজং উপজেলা · Daca · Bangladeche"
+    "lugar": "Katwa - II · Bengala Ocidental · Índia"
    },
    {
-    "lon": 90.9273,
-    "lat": 23.7828,
+    "lon": 87.8859,
+    "lat": 23.2901,
     "n": 1,
-    "frp": 5.8,
-    "ultimo": "2026-12-12T07:03Z",
+    "frp": 1.6,
+    "ultimo": "2026-12-14T07:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 26 km de Narsingdi · Bangladesh"
+    "lugar": "Burdwan - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 89.4826,
-    "lat": 23.6834,
+    "lon": 88.0753,
+    "lat": 23.5608,
     "n": 1,
-    "frp": 4.5,
-    "ultimo": "2026-12-12T07:03Z",
+    "frp": 1.6,
+    "ultimo": "2026-12-14T07:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 18 km de Rajbari · Bangladesh"
+    "lugar": "Katwa - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 87.8764,
-    "lat": 24.3603,
+    "lon": 88.0614,
+    "lat": 23.4668,
     "n": 1,
-    "frp": 4.3,
-    "ultimo": "2026-12-12T07:03Z",
+    "frp": 1.6,
+    "ultimo": "2026-12-14T07:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Murarai - II · Bengala Ocidental · Índia"
+    "lugar": "Katwa - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.4346,
-    "lat": 25.5558,
+    "lon": 90.5268,
+    "lat": 23.6841,
     "n": 1,
-    "frp": 4.0,
-    "ultimo": "2026-12-11T07:22Z",
+    "frp": 0.8,
+    "ultimo": "2026-12-14T19:51Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Kushmundi · Bengala Ocidental · Índia"
+    "dois_satelites": 0,
+    "lugar": "Narayanganj · Bangladesh"
+   },
+   {
+    "lon": 89.216,
+    "lat": 25.1813,
+    "n": 1,
+    "frp": 0.6,
+    "ultimo": "2026-12-14T19:49Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "শাখাহার ইউনিয়ন · রংপুর বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 88.0991,
+    "lat": 24.3692,
+    "n": 1,
+    "frp": 0.4,
+    "ultimo": "2026-12-14T19:49Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sagardighi · Bengala Ocidental · Índia"
    }
   ]
  }
