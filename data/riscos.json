@@ -1,38 +1,27 @@
 {
- "atualizado": "2026-12-16T04:19Z",
+ "atualizado": "2026-12-16T19:27Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-14",
+  "data": "2026-12-15",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0053,
-  "p90": 0.003,
+  "max": 0.0298,
+  "p90": 0.0047,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 32,
+  "focos": 21,
   "duplicados_removidos": 2,
-  "focos_risco": 14,
-  "pequenas": 12,
+  "focos_risco": 8,
+  "pequenas": 9,
   "grupos": [
-   {
-    "lon": -61.0726,
-    "lat": -4.4904,
-    "n": 6,
-    "frp": 36.5,
-    "ultimo": "2026-12-14T05:29Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Amazonas · Brasil"
-   },
    {
     "lon": -59.2084,
     "lat": -3.9458,
@@ -100,28 +89,6 @@
     "lugar": "Amazonas · Brasil"
    },
    {
-    "lon": -59.6034,
-    "lat": -4.406,
-    "n": 2,
-    "frp": 11.4,
-    "ultimo": "2026-12-13T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Borba · AM"
-   },
-   {
-    "lon": -59.5368,
-    "lat": -4.3216,
-    "n": 2,
-    "frp": 10.1,
-    "ultimo": "2026-12-13T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 10 km de Borba · AM"
-   },
-   {
     "lon": -59.2835,
     "lat": -4.0245,
     "n": 2,
@@ -133,11 +100,11 @@
     "lugar": "a 26 km de Nova Olinda do Norte · AM"
    },
    {
-    "lon": -59.9151,
-    "lat": -4.5647,
+    "lon": -61.0727,
+    "lat": -4.4869,
     "n": 2,
-    "frp": 8.2,
-    "ultimo": "2026-12-13T17:43Z",
+    "frp": 3.6,
+    "ultimo": "2026-12-14T05:29Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
@@ -164,17 +131,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Autazes · Amazonas · Brasil"
-   },
-   {
-    "lon": -59.5146,
-    "lat": -4.414,
-    "n": 1,
-    "frp": 4.9,
-    "ultimo": "2026-12-13T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 9 km de Borba · AM"
    },
    {
     "lon": -58.952,
