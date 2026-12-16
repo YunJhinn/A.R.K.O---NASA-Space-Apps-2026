@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:38Z",
+ "atualizado": "2026-12-16T04:19Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -82,11 +82,66 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 10,
-  "duplicados_removidos": 0,
-  "focos_risco": 0,
-  "pequenas": 10,
+  "focos": 22,
+  "duplicados_removidos": 1,
+  "focos_risco": 3,
+  "pequenas": 17,
   "grupos": [
+   {
+    "lon": 90.5275,
+    "lat": 23.6891,
+    "n": 3,
+    "frp": 2.0,
+    "ultimo": "2026-12-15T20:16Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 8 km de Narayanganj · Bangladesh"
+   },
+   {
+    "lon": 89.784,
+    "lat": 25.1532,
+    "n": 2,
+    "frp": 4.6,
+    "ultimo": "2026-12-15T07:48Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "বকশীগঞ্জ উপজেলা · ময়মনসিংহ বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 91.2353,
+    "lat": 25.5417,
+    "n": 2,
+    "frp": 2.4,
+    "ultimo": "2026-12-15T19:32Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 92.6111,
+    "lat": 26.1438,
+    "n": 1,
+    "frp": 4.9,
+    "ultimo": "2026-12-15T07:48Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Kampur · Assam · Índia"
+   },
+   {
+    "lon": 88.3892,
+    "lat": 25.4996,
+    "n": 1,
+    "frp": 3.8,
+    "ultimo": "2026-12-15T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Kushmundi · Bengala Ocidental · Índia"
+   },
    {
     "lon": 92.0843,
     "lat": 25.9327,
@@ -99,6 +154,17 @@
     "lugar": "Umsning · Meghalaya · Índia"
    },
    {
+    "lon": 90.3842,
+    "lat": 26.0144,
+    "n": 1,
+    "frp": 3.5,
+    "ultimo": "2026-12-15T07:48Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Lakhipur · Assam · Índia"
+   },
+   {
     "lon": 88.0277,
     "lat": 26.3836,
     "n": 1,
@@ -108,6 +174,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "झापा जिल्ला · कोशी प्रदेश · Nepal"
+   },
+   {
+    "lon": 92.5206,
+    "lat": 25.4362,
+    "n": 1,
+    "frp": 3.0,
+    "ultimo": "2026-12-15T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Saipung · Meghalaya · Índia"
    },
    {
     "lon": 90.0872,
@@ -165,37 +242,26 @@
     "lugar": "Katwa - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 90.5268,
-    "lat": 23.6841,
+    "lon": 92.1839,
+    "lat": 25.4777,
     "n": 1,
-    "frp": 0.8,
-    "ultimo": "2026-12-14T19:51Z",
+    "frp": 1.1,
+    "ultimo": "2026-12-15T19:32Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Narayanganj · Bangladesh"
+    "lugar": "Thadlaskein · Meghalaya · Índia"
    },
    {
-    "lon": 89.216,
-    "lat": 25.1813,
+    "lon": 90.3884,
+    "lat": 23.7122,
     "n": 1,
-    "frp": 0.6,
-    "ultimo": "2026-12-14T19:49Z",
+    "frp": 0.9,
+    "ultimo": "2026-12-15T19:32Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "শাখাহার ইউনিয়ন · রংপুর বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 88.0991,
-    "lat": 24.3692,
-    "n": 1,
-    "frp": 0.4,
-    "ultimo": "2026-12-14T19:49Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Sagardighi · Bengala Ocidental · Índia"
+    "lugar": "a 11 km de Daca · Bangladesh"
    }
   ]
  }

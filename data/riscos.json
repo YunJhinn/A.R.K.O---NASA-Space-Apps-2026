@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:38Z",
+ "atualizado": "2026-12-16T04:19Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 23,
+  "focos": 32,
   "duplicados_removidos": 2,
-  "focos_risco": 8,
-  "pequenas": 11,
+  "focos_risco": 14,
+  "pequenas": 12,
   "grupos": [
    {
     "lon": -61.0726,
@@ -34,6 +34,28 @@
     "lugar": "Amazonas · Brasil"
    },
    {
+    "lon": -59.2084,
+    "lat": -3.9458,
+    "n": 3,
+    "frp": 20.2,
+    "ultimo": "2026-12-15T17:06Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 15 km de Nova Olinda do Norte · AM"
+   },
+   {
+    "lon": -59.1222,
+    "lat": -4.0291,
+    "n": 2,
+    "frp": 61.8,
+    "ultimo": "2026-12-15T17:06Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 16 km de Nova Olinda do Norte · AM"
+   },
+   {
     "lon": -59.7084,
     "lat": -4.3585,
     "n": 2,
@@ -43,6 +65,28 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "a 14 km de Borba · AM"
+   },
+   {
+    "lon": -59.3387,
+    "lat": -4.0912,
+    "n": 1,
+    "frp": 29.8,
+    "ultimo": "2026-12-15T17:06Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -59.1577,
+    "lat": -3.9741,
+    "n": 2,
+    "frp": 12.6,
+    "ultimo": "2026-12-15T17:06Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 12 km de Nova Olinda do Norte · AM"
    },
    {
     "lon": -59.902,
@@ -78,6 +122,17 @@
     "lugar": "a 10 km de Borba · AM"
    },
    {
+    "lon": -59.2835,
+    "lat": -4.0245,
+    "n": 2,
+    "frp": 8.4,
+    "ultimo": "2026-12-15T05:10Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 26 km de Nova Olinda do Norte · AM"
+   },
+   {
     "lon": -59.9151,
     "lat": -4.5647,
     "n": 2,
@@ -111,28 +166,6 @@
     "lugar": "Autazes · Amazonas · Brasil"
    },
    {
-    "lon": -59.2792,
-    "lat": -4.0239,
-    "n": 1,
-    "frp": 5.9,
-    "ultimo": "2026-12-14T17:24Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 26 km de Nova Olinda do Norte · AM"
-   },
-   {
-    "lon": -59.1534,
-    "lat": -3.9808,
-    "n": 1,
-    "frp": 5.1,
-    "ultimo": "2026-12-14T18:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 12 km de Nova Olinda do Norte · AM"
-   },
-   {
     "lon": -59.5146,
     "lat": -4.414,
     "n": 1,
@@ -164,6 +197,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -59.0862,
+    "lat": -3.9516,
+    "n": 1,
+    "frp": 3.1,
+    "ultimo": "2026-12-15T05:10Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Nova Olinda do Norte · AM"
    }
   ]
  }

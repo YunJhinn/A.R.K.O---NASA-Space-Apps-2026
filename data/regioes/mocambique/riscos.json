@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:38Z",
+ "atualizado": "2026-12-16T04:19Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 72,
-  "duplicados_removidos": 5,
-  "focos_risco": 29,
-  "pequenas": 37,
+  "focos": 91,
+  "duplicados_removidos": 7,
+  "focos_risco": 36,
+  "pequenas": 49,
   "grupos": [
    {
     "lon": 34.4452,
@@ -56,6 +56,17 @@
     "lugar": "a 11 km de Xai-Xai · Moçambique"
    },
    {
+    "lon": 31.6298,
+    "lat": -25.3744,
+    "n": 3,
+    "frp": 55.7,
+    "ultimo": "2026-12-15T11:53Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Nkomazi · Mepumalanga · África do Sul"
+   },
+   {
     "lon": 33.8394,
     "lat": -24.4735,
     "n": 3,
@@ -65,6 +76,17 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "Manjacaze · Gaza · Moçambique"
+   },
+   {
+    "lon": 32.119,
+    "lat": -25.3405,
+    "n": 3,
+    "frp": 3.2,
+    "ultimo": "2026-12-15T23:07Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Moamba · Maputo · Moçambique"
    },
    {
     "lon": 34.1077,
@@ -109,6 +131,17 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
+    "lon": 35.1375,
+    "lat": -24.5667,
+    "n": 1,
+    "frp": 26.9,
+    "ultimo": "2026-12-15T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Inharrime · Inhambane · Moçambique"
    },
    {
     "lon": 35.1636,
@@ -210,6 +243,28 @@
     "lugar": "Mocumbi · Inhambane · Moçambique"
    },
    {
+    "lon": 33.9441,
+    "lat": -24.8116,
+    "n": 1,
+    "frp": 9.3,
+    "ultimo": "2026-12-15T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Chongoene · Gaza · Moçambique"
+   },
+   {
+    "lon": 31.5882,
+    "lat": -25.3507,
+    "n": 1,
+    "frp": 8.7,
+    "ultimo": "2026-12-15T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Nkomazi · Mepumalanga · África do Sul"
+   },
+   {
     "lon": 34.5891,
     "lat": -23.9063,
     "n": 1,
@@ -252,28 +307,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Panda · Inhambane · Moçambique"
-   },
-   {
-    "lon": 34.7844,
-    "lat": -24.5199,
-    "n": 1,
-    "frp": 6.7,
-    "ultimo": "2026-12-13T11:36Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mocumbi · Inhambane · Moçambique"
-   },
-   {
-    "lon": 32.3321,
-    "lat": -25.1036,
-    "n": 1,
-    "frp": 6.7,
-    "ultimo": "2026-12-13T11:34Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Moamba · Maputo · Moçambique"
    }
   ]
  }
