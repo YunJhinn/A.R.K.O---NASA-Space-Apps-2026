@@ -1,93 +1,91 @@
 {
- "atualizado": "2026-12-17T15:48Z",
+ "atualizado": "2026-12-18T15:45Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0161,
-  "p90": 0.005,
-  "areas": []
+  "max": 0.0936,
+  "p90": 0.0104,
+  "areas": [
+   {
+    "lon": -60.6292,
+    "lat": -4.8541,
+    "p": 0.0936,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.8208,
+    "lat": -4.8791,
+    "p": 0.0821,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7125,
+    "lat": -4.8541,
+    "p": 0.0804,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.8875,
+    "lat": -5.0708,
+    "p": 0.0764,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7458,
+    "lat": -4.8958,
+    "p": 0.074,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7708,
+    "lat": -4.8874,
+    "p": 0.074,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7875,
+    "lat": -4.9208,
+    "p": 0.0698,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7708,
+    "lat": -4.9208,
+    "p": 0.0698,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   }
+  ]
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 9,
+  "focos": 0,
   "duplicados_removidos": 0,
-  "focos_risco": 6,
-  "pequenas": 3,
-  "grupos": [
-   {
-    "lon": -59.2084,
-    "lat": -3.9458,
-    "n": 3,
-    "frp": 20.2,
-    "ultimo": "2026-12-15T17:06Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 15 km de Nova Olinda do Norte · AM"
-   },
-   {
-    "lon": -59.1222,
-    "lat": -4.0291,
-    "n": 2,
-    "frp": 61.8,
-    "ultimo": "2026-12-15T17:06Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 16 km de Nova Olinda do Norte · AM"
-   },
-   {
-    "lon": -59.3387,
-    "lat": -4.0912,
-    "n": 1,
-    "frp": 29.8,
-    "ultimo": "2026-12-15T17:06Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Amazonas · Brasil"
-   },
-   {
-    "lon": -59.162,
-    "lat": -3.9674,
-    "n": 1,
-    "frp": 7.5,
-    "ultimo": "2026-12-15T17:06Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 12 km de Nova Olinda do Norte · AM"
-   },
-   {
-    "lon": -59.0862,
-    "lat": -3.9516,
-    "n": 1,
-    "frp": 3.1,
-    "ultimo": "2026-12-15T05:10Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Nova Olinda do Norte · AM"
-   },
-   {
-    "lon": -59.2879,
-    "lat": -4.0251,
-    "n": 1,
-    "frp": 2.5,
-    "ultimo": "2026-12-15T05:10Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 27 km de Nova Olinda do Norte · AM"
-   }
-  ]
+  "focos_risco": 0,
+  "pequenas": 0,
+  "grupos": []
  }
 }

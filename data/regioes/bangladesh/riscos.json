@@ -1,45 +1,58 @@
 {
- "atualizado": "2026-12-17T15:48Z",
+ "atualizado": "2026-12-18T15:45Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0559,
-  "p90": 0.0061,
-  "areas": [
-   {
-    "lon": 90.3625,
-    "lat": 26.4126,
-    "p": 0.0559,
-    "km2": 0.8,
-    "nivel": "Baixo",
-    "lugar": "Kokrajhar · Assam · Índia"
-   }
-  ]
+  "max": 0.0085,
+  "p90": 0.0034,
+  "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 47,
-  "duplicados_removidos": 3,
-  "focos_risco": 4,
-  "pequenas": 39,
+  "focos": 61,
+  "duplicados_removidos": 5,
+  "focos_risco": 11,
+  "pequenas": 47,
   "grupos": [
    {
-    "lon": 91.2349,
-    "lat": 25.5423,
+    "lon": 92.6462,
+    "lat": 26.199,
     "n": 4,
-    "frp": 5.9,
-    "ultimo": "2026-12-16T19:12Z",
+    "frp": 27.0,
+    "ultimo": "2026-12-18T07:50Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 2,
+    "dois_satelites": 1,
+    "lugar": "Kampur · Assam · Índia"
+   },
+   {
+    "lon": 91.2347,
+    "lat": 25.5427,
+    "n": 4,
+    "frp": 6.6,
+    "ultimo": "2026-12-17T19:38Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 91.2967,
+    "lat": 25.4073,
+    "n": 3,
+    "frp": 16.2,
+    "ultimo": "2026-12-18T06:52Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
     "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
@@ -54,6 +67,17 @@
     "lugar": "a 17 km de Rajbari · Bangladesh"
    },
    {
+    "lon": 91.1998,
+    "lat": 25.2141,
+    "n": 2,
+    "frp": 7.8,
+    "ultimo": "2026-12-18T07:50Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Ranikor · Meghalaya · Índia"
+   },
+   {
     "lon": 90.0747,
     "lat": 26.2715,
     "n": 2,
@@ -65,37 +89,37 @@
     "lugar": "Bagribari (Pt) · Assam · Índia"
    },
    {
-    "lon": 89.784,
-    "lat": 25.1532,
-    "n": 2,
-    "frp": 4.6,
-    "ultimo": "2026-12-15T07:48Z",
+    "lon": 89.9415,
+    "lat": 25.8996,
+    "n": 1,
+    "frp": 8.7,
+    "ultimo": "2026-12-18T06:52Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "বকশীগঞ্জ উপজেলা · ময়মনসিংহ বিভাগ · Bangladeche"
+    "lugar": "South Salmara · Assam · Índia"
    },
    {
-    "lon": 90.5279,
-    "lat": 23.6916,
-    "n": 2,
-    "frp": 1.1,
-    "ultimo": "2026-12-15T20:16Z",
+    "lon": 92.3966,
+    "lat": 26.2305,
+    "n": 1,
+    "frp": 6.2,
+    "ultimo": "2026-12-18T06:52Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 8 km de Narayanganj · Bangladesh"
+    "lugar": "Marigaon · Assam · Índia"
    },
    {
-    "lon": 92.6111,
-    "lat": 26.1438,
+    "lon": 89.8145,
+    "lat": 24.4733,
     "n": 1,
     "frp": 4.9,
-    "ultimo": "2026-12-15T07:48Z",
+    "ultimo": "2026-12-18T06:52Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Kampur · Assam · Índia"
+    "lugar": "a 12 km de Sirajganj · Bangladesh"
    },
    {
     "lon": 88.1786,
@@ -131,6 +155,17 @@
     "lugar": "Krishnanagar · Bengala Ocidental · Índia"
    },
    {
+    "lon": 92.2817,
+    "lat": 26.2397,
+    "n": 1,
+    "frp": 4.3,
+    "ultimo": "2026-12-18T07:50Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Marigaon · Assam · Índia"
+   },
+   {
     "lon": 89.4407,
     "lat": 26.1088,
     "n": 1,
@@ -164,15 +199,15 @@
     "lugar": "Srijangram · Assam · Índia"
    },
    {
-    "lon": 88.3892,
-    "lat": 25.4996,
+    "lon": 89.4694,
+    "lat": 26.0072,
     "n": 1,
-    "frp": 3.8,
-    "ultimo": "2026-12-15T07:05Z",
+    "frp": 3.9,
+    "ultimo": "2026-12-18T06:52Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Kushmundi · Bengala Ocidental · Índia"
+    "lugar": "Dinhata - I · Bengala Ocidental · Índia"
    },
    {
     "lon": 92.2838,
@@ -184,28 +219,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Thadlaskein · Meghalaya · Índia"
-   },
-   {
-    "lon": 90.3842,
-    "lat": 26.0144,
-    "n": 1,
-    "frp": 3.5,
-    "ultimo": "2026-12-15T07:48Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Lakhipur · Assam · Índia"
-   },
-   {
-    "lon": 87.9624,
-    "lat": 23.1378,
-    "n": 1,
-    "frp": 3.2,
-    "ultimo": "2026-12-16T07:28Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Raina - I · Bengala Ocidental · Índia"
    }
   ]
  }
