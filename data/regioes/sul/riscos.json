@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:45Z",
+ "atualizado": "2026-12-19T14:59Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,11 +17,44 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 29,
-  "duplicados_removidos": 1,
-  "focos_risco": 4,
-  "pequenas": 19,
+  "focos": 59,
+  "duplicados_removidos": 7,
+  "focos_risco": 24,
+  "pequenas": 27,
   "grupos": [
+   {
+    "lon": -49.6806,
+    "lat": -27.8746,
+    "n": 7,
+    "frp": 183.4,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
+   },
+   {
+    "lon": -50.9687,
+    "lat": -29.5524,
+    "n": 4,
+    "frp": 22.6,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 21 km de Novo Hamburgo · RS"
+   },
+   {
+    "lon": -50.9713,
+    "lat": -29.4154,
+    "n": 3,
+    "frp": 11.3,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
    {
     "lon": -49.7903,
     "lat": -27.5143,
@@ -34,6 +67,28 @@
     "lugar": "Santa Catarina · Brasil"
    },
    {
+    "lon": -51.2219,
+    "lat": -27.7015,
+    "n": 2,
+    "frp": 24.8,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
+   },
+   {
+    "lon": -50.5769,
+    "lat": -28.8211,
+    "n": 2,
+    "frp": 16.7,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
     "lon": -50.2433,
     "lat": -27.5919,
     "n": 2,
@@ -43,6 +98,28 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Santa Catarina · Brasil"
+   },
+   {
+    "lon": -50.2135,
+    "lat": -29.0289,
+    "n": 1,
+    "frp": 18.4,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -52.367,
+    "lat": -29.0689,
+    "n": 1,
+    "frp": 18.2,
+    "ultimo": "2026-12-18T16:43Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Fontoura Xavier · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -50.5909,
@@ -78,6 +155,28 @@
     "lugar": "Caxias do Sul · Rio Grande do Sul · Brasil"
    },
    {
+    "lon": -51.6512,
+    "lat": -29.4905,
+    "n": 2,
+    "frp": 6.9,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 29 km de Montenegro · RS"
+   },
+   {
+    "lon": -50.9911,
+    "lat": -30.31,
+    "n": 2,
+    "frp": 6.9,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 26 km de Viamão · RS"
+   },
+   {
     "lon": -51.4857,
     "lat": -29.1694,
     "n": 2,
@@ -89,15 +188,15 @@
     "lugar": "a 30 km de Caxias do Sul · RS"
    },
    {
-    "lon": -51.1774,
-    "lat": -29.7777,
+    "lon": -49.9449,
+    "lat": -29.2452,
     "n": 2,
-    "frp": 3.6,
-    "ultimo": "2026-12-17T04:40Z",
+    "frp": 4.5,
+    "ultimo": "2026-12-18T17:41Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "São Leopoldo · RS"
+    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -50.5502,
@@ -111,15 +210,59 @@
     "lugar": "São Francisco de Paula · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.5919,
-    "lat": -29.565,
+    "lon": -51.1718,
+    "lat": -29.3699,
     "n": 1,
-    "frp": 11.5,
-    "ultimo": "2026-12-16T17:21Z",
+    "frp": 12.6,
+    "ultimo": "2026-12-18T16:43Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "a 22 km de Caxias do Sul · RS"
+   },
+   {
+    "lon": -51.4104,
+    "lat": -29.4164,
+    "n": 1,
+    "frp": 11.0,
+    "ultimo": "2026-12-18T17:41Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 19 km de Montenegro · RS"
+    "lugar": "Barão · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -50.4382,
+    "lat": -28.7484,
+    "n": 1,
+    "frp": 7.7,
+    "ultimo": "2026-12-18T16:45Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Bom Jesus · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.3525,
+    "lat": -27.8578,
+    "n": 1,
+    "frp": 7.6,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.1109,
+    "lat": -29.2949,
+    "n": 1,
+    "frp": 6.8,
+    "ultimo": "2026-12-18T17:41Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 15 km de Caxias do Sul · RS"
    },
    {
     "lon": -50.009,
@@ -133,81 +276,15 @@
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.6432,
-    "lat": -29.4939,
-    "n": 1,
-    "frp": 4.3,
-    "ultimo": "2026-12-17T18:02Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 28 km de Montenegro · RS"
-   },
-   {
-    "lon": -51.4838,
-    "lat": -30.5134,
+    "lon": -51.0337,
+    "lat": -27.7945,
     "n": 1,
     "frp": 4.2,
-    "ultimo": "2026-12-17T18:00Z",
+    "ultimo": "2026-12-18T16:45Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -50.0095,
-    "lat": -27.8631,
-    "n": 1,
-    "frp": 4.1,
-    "ultimo": "2026-12-17T17:04Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.6909,
-    "lat": -29.7592,
-    "n": 1,
-    "frp": 4.1,
-    "ultimo": "2026-12-17T18:02Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 20 km de Triunfo · RS"
-   },
-   {
-    "lon": -50.5407,
-    "lat": -27.8473,
-    "n": 1,
-    "frp": 3.5,
-    "ultimo": "2026-12-17T18:02Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -49.9327,
-    "lat": -27.7177,
-    "n": 1,
-    "frp": 3.3,
-    "ultimo": "2026-12-17T18:02Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.4986,
-    "lat": -27.5607,
-    "n": 1,
-    "frp": 2.5,
-    "ultimo": "2026-12-17T17:04Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
+    "lugar": "Anita Garibaldi · Santa Catarina · Brasil"
    }
   ]
  }

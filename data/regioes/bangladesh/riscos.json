@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:45Z",
+ "atualizado": "2026-12-19T14:59Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -17,10 +17,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 61,
-  "duplicados_removidos": 5,
-  "focos_risco": 11,
-  "pequenas": 47,
+  "focos": 75,
+  "duplicados_removidos": 3,
+  "focos_risco": 10,
+  "pequenas": 59,
   "grupos": [
    {
     "lon": 92.6462,
@@ -34,17 +34,6 @@
     "lugar": "Kampur · Assam · Índia"
    },
    {
-    "lon": 91.2347,
-    "lat": 25.5427,
-    "n": 4,
-    "frp": 6.6,
-    "ultimo": "2026-12-17T19:38Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Nongstoin · Meghalaya · Índia"
-   },
-   {
     "lon": 91.2967,
     "lat": 25.4073,
     "n": 3,
@@ -54,6 +43,39 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 91.2349,
+    "lat": 25.5428,
+    "n": 3,
+    "frp": 4.6,
+    "ultimo": "2026-12-18T19:17Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 90.094,
+    "lat": 26.0855,
+    "n": 2,
+    "frp": 9.9,
+    "ultimo": "2026-12-19T06:31Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Bagribari Pt · Assam · Índia"
+   },
+   {
+    "lon": 91.0195,
+    "lat": 26.0166,
+    "n": 2,
+    "frp": 8.6,
+    "ultimo": "2026-12-19T07:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Rangjuli · Assam · Índia"
    },
    {
     "lon": 89.6623,
@@ -89,6 +111,17 @@
     "lugar": "Bagribari (Pt) · Assam · Índia"
    },
    {
+    "lon": 90.6733,
+    "lat": 26.0579,
+    "n": 2,
+    "frp": 4.4,
+    "ultimo": "2026-12-19T07:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Matia · Assam · Índia"
+   },
+   {
     "lon": 89.9415,
     "lat": 25.8996,
     "n": 1,
@@ -100,6 +133,28 @@
     "lugar": "South Salmara · Assam · Índia"
    },
    {
+    "lon": 90.1954,
+    "lat": 25.4425,
+    "n": 1,
+    "frp": 6.8,
+    "ultimo": "2026-12-19T07:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Tura · Meghalaya · Índia"
+   },
+   {
+    "lon": 92.0312,
+    "lat": 26.1847,
+    "n": 1,
+    "frp": 6.4,
+    "ultimo": "2026-12-19T07:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sonapur · Assam · Índia"
+   },
+   {
     "lon": 92.3966,
     "lat": 26.2305,
     "n": 1,
@@ -109,6 +164,39 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Marigaon · Assam · Índia"
+   },
+   {
+    "lon": 92.3581,
+    "lat": 25.5903,
+    "n": 1,
+    "frp": 6.1,
+    "ultimo": "2026-12-19T07:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Laskein · Meghalaya · Índia"
+   },
+   {
+    "lon": 87.9541,
+    "lat": 23.123,
+    "n": 1,
+    "frp": 6.0,
+    "ultimo": "2026-12-19T06:31Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Raina - I · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 92.2237,
+    "lat": 26.1682,
+    "n": 1,
+    "frp": 5.3,
+    "ultimo": "2026-12-19T06:31Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Mayong · Assam · Índia"
    },
    {
     "lon": 89.8145,
@@ -131,94 +219,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Memari - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.1916,
-    "lat": 26.2174,
-    "n": 1,
-    "frp": 4.5,
-    "ultimo": "2026-12-17T07:09Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mayong · Assam · Índia"
-   },
-   {
-    "lon": 88.5417,
-    "lat": 23.3672,
-    "n": 1,
-    "frp": 4.4,
-    "ultimo": "2026-12-17T07:09Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Krishnanagar · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.2817,
-    "lat": 26.2397,
-    "n": 1,
-    "frp": 4.3,
-    "ultimo": "2026-12-18T07:50Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Marigaon · Assam · Índia"
-   },
-   {
-    "lon": 89.4407,
-    "lat": 26.1088,
-    "n": 1,
-    "frp": 4.3,
-    "ultimo": "2026-12-17T07:09Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Dinhata - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.3496,
-    "lat": 23.1429,
-    "n": 1,
-    "frp": 4.0,
-    "ultimo": "2026-12-16T06:46Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "কালকিনি উপজেলা · Daca · Bangladeche"
-   },
-   {
-    "lon": 90.7871,
-    "lat": 26.3207,
-    "n": 1,
-    "frp": 3.9,
-    "ultimo": "2026-12-16T07:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Srijangram · Assam · Índia"
-   },
-   {
-    "lon": 89.4694,
-    "lat": 26.0072,
-    "n": 1,
-    "frp": 3.9,
-    "ultimo": "2026-12-18T06:52Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Dinhata - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.2838,
-    "lat": 25.4607,
-    "n": 1,
-    "frp": 3.7,
-    "ultimo": "2026-12-17T06:29Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Thadlaskein · Meghalaya · Índia"
    }
   ]
  }
