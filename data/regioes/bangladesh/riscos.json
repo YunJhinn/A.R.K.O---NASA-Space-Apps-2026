@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-19T14:59Z",
+ "atualizado": "2026-12-20T15:15Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-17",
+  "data": "2026-12-19",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0085,
-  "p90": 0.0034,
+  "max": 0.0194,
+  "p90": 0.0036,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 75,
+  "focos": 69,
   "duplicados_removidos": 3,
-  "focos_risco": 10,
-  "pequenas": 59,
+  "focos_risco": 9,
+  "pequenas": 47,
   "grupos": [
    {
     "lon": 92.6462,
@@ -34,26 +34,59 @@
     "lugar": "Kampur · Assam · Índia"
    },
    {
-    "lon": 91.2967,
-    "lat": 25.4073,
+    "lon": 92.3888,
+    "lat": 26.2383,
     "n": 3,
-    "frp": 16.2,
-    "ultimo": "2026-12-18T06:52Z",
+    "frp": 21.9,
+    "ultimo": "2026-12-20T06:14Z",
     "nivel": "Médio",
     "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Marigaon · Assam · Índia"
+   },
+   {
+    "lon": 90.0616,
+    "lat": 26.3261,
+    "n": 2,
+    "frp": 19.3,
+    "ultimo": "2026-12-20T07:54Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Bhowraguri · Assam · Índia"
+   },
+   {
+    "lon": 91.2951,
+    "lat": 25.4105,
+    "n": 2,
+    "frp": 13.0,
+    "ultimo": "2026-12-18T06:52Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
-    "lon": 91.2349,
-    "lat": 25.5428,
-    "n": 3,
-    "frp": 4.6,
-    "ultimo": "2026-12-18T19:17Z",
-    "nivel": "Médio",
-    "categoria": "risco",
+    "lon": 90.3796,
+    "lat": 23.3962,
+    "n": 2,
+    "frp": 10.8,
+    "ultimo": "2026-12-20T07:54Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Nongstoin · Meghalaya · Índia"
+    "lugar": "a 22 km de Munshiganj · Bangladesh"
+   },
+   {
+    "lon": 92.2088,
+    "lat": 26.1676,
+    "n": 2,
+    "frp": 10.1,
+    "ultimo": "2026-12-20T06:14Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Mayong · Assam · Índia"
    },
    {
     "lon": 90.094,
@@ -78,15 +111,15 @@
     "lugar": "Rangjuli · Assam · Índia"
    },
    {
-    "lon": 89.6623,
-    "lat": 23.6074,
+    "lon": 89.5092,
+    "lat": 23.5996,
     "n": 2,
-    "frp": 8.3,
-    "ultimo": "2026-12-17T07:09Z",
+    "frp": 7.8,
+    "ultimo": "2026-12-20T07:54Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 17 km de Rajbari · Bangladesh"
+    "lugar": "a 22 km de Rajbari · Bangladesh"
    },
    {
     "lon": 91.1998,
@@ -100,15 +133,26 @@
     "lugar": "Ranikor · Meghalaya · Índia"
    },
    {
-    "lon": 90.0747,
-    "lat": 26.2715,
+    "lon": 92.1276,
+    "lat": 25.3547,
     "n": 2,
-    "frp": 7.1,
-    "ultimo": "2026-12-17T07:09Z",
+    "frp": 6.2,
+    "ultimo": "2026-12-20T06:14Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Bagribari (Pt) · Assam · Índia"
+    "lugar": "Amlarem · Meghalaya · Índia"
+   },
+   {
+    "lon": 88.923,
+    "lat": 24.4594,
+    "n": 2,
+    "frp": 5.0,
+    "ultimo": "2026-12-20T07:54Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "নাটোর · রাজশাহী বিভাগ · Bangladeche"
    },
    {
     "lon": 90.6733,
@@ -122,6 +166,39 @@
     "lugar": "Matia · Assam · Índia"
    },
    {
+    "lon": 91.2357,
+    "lat": 25.5435,
+    "n": 2,
+    "frp": 2.3,
+    "ultimo": "2026-12-19T19:00Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 90.255,
+    "lat": 26.3947,
+    "n": 2,
+    "frp": 1.6,
+    "ultimo": "2026-12-19T19:55Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Kokrajhar · Assam · Índia"
+   },
+   {
+    "lon": 90.5168,
+    "lat": 23.6954,
+    "n": 2,
+    "frp": 1.3,
+    "ultimo": "2026-12-19T19:57Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 9 km de Narayanganj · Bangladesh"
+   },
+   {
     "lon": 89.9415,
     "lat": 25.8996,
     "n": 1,
@@ -133,92 +210,15 @@
     "lugar": "South Salmara · Assam · Índia"
    },
    {
-    "lon": 90.1954,
-    "lat": 25.4425,
+    "lon": 90.0066,
+    "lat": 26.1975,
     "n": 1,
-    "frp": 6.8,
-    "ultimo": "2026-12-19T07:30Z",
+    "frp": 7.3,
+    "ultimo": "2026-12-20T06:14Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Tura · Meghalaya · Índia"
-   },
-   {
-    "lon": 92.0312,
-    "lat": 26.1847,
-    "n": 1,
-    "frp": 6.4,
-    "ultimo": "2026-12-19T07:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Sonapur · Assam · Índia"
-   },
-   {
-    "lon": 92.3966,
-    "lat": 26.2305,
-    "n": 1,
-    "frp": 6.2,
-    "ultimo": "2026-12-18T06:52Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Marigaon · Assam · Índia"
-   },
-   {
-    "lon": 92.3581,
-    "lat": 25.5903,
-    "n": 1,
-    "frp": 6.1,
-    "ultimo": "2026-12-19T07:30Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Laskein · Meghalaya · Índia"
-   },
-   {
-    "lon": 87.9541,
-    "lat": 23.123,
-    "n": 1,
-    "frp": 6.0,
-    "ultimo": "2026-12-19T06:31Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Raina - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.2237,
-    "lat": 26.1682,
-    "n": 1,
-    "frp": 5.3,
-    "ultimo": "2026-12-19T06:31Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mayong · Assam · Índia"
-   },
-   {
-    "lon": 89.8145,
-    "lat": 24.4733,
-    "n": 1,
-    "frp": 4.9,
-    "ultimo": "2026-12-18T06:52Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 12 km de Sirajganj · Bangladesh"
-   },
-   {
-    "lon": 88.1786,
-    "lat": 23.1956,
-    "n": 1,
-    "frp": 4.8,
-    "ultimo": "2026-12-17T07:09Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Memari - I · Bengala Ocidental · Índia"
+    "lugar": "Dhubri (Pt) · Assam · Índia"
    }
   ]
  }

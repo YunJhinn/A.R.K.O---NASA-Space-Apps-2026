@@ -1,136 +1,70 @@
 {
- "atualizado": "2026-12-19T14:59Z",
+ "atualizado": "2026-12-20T15:15Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-17",
+  "data": "2026-12-19",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0441,
-  "p90": 0.0041,
+  "max": 0.0434,
+  "p90": 0.0056,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 100,
-  "duplicados_removidos": 40,
-  "focos_risco": 69,
-  "pequenas": 25,
+  "focos": 43,
+  "duplicados_removidos": 2,
+  "focos_risco": 21,
+  "pequenas": 17,
   "grupos": [
    {
-    "lon": -54.6478,
-    "lat": -3.6213,
-    "n": 20,
-    "frp": 473.7,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 5,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.1724,
-    "lat": -3.5195,
-    "n": 17,
-    "frp": 82.5,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 8,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -54.5821,
-    "lat": -3.5552,
+    "lon": -54.5808,
+    "lat": -3.5527,
     "n": 9,
-    "frp": 33.8,
-    "ultimo": "2026-12-19T05:33Z",
+    "frp": 31.5,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.6205,
-    "lat": -3.6008,
-    "n": 6,
-    "frp": 24.0,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.5377,
-    "lat": -3.5757,
-    "n": 3,
-    "frp": 6.4,
-    "ultimo": "2026-12-17T05:29Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -55.9658,
-    "lat": -3.7987,
-    "n": 3,
-    "frp": 5.9,
-    "ultimo": "2026-12-17T05:29Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Aveiro · Pará · Brasil"
-   },
-   {
-    "lon": -54.1131,
-    "lat": -3.5308,
-    "n": 3,
-    "frp": 5.2,
-    "ultimo": "2026-12-17T05:29Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Uruará · Pará · Brasil"
-   },
-   {
-    "lon": -54.7829,
-    "lat": -4.3705,
-    "n": 2,
-    "frp": 32.8,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -55.3199,
-    "lat": -6.5304,
-    "n": 2,
-    "frp": 24.3,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Baixo",
-    "categoria": "risco",
-    "dois_satelites": 1,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.5091,
-    "lat": -4.409,
-    "n": 2,
-    "frp": 18.0,
-    "ultimo": "2026-12-17T17:11Z",
-    "nivel": "Baixo",
+    "lon": -55.5757,
+    "lat": -3.6016,
+    "n": 5,
+    "frp": 11.1,
+    "ultimo": "2026-12-20T05:16Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 28 km de Aveiro · PA"
+   },
+   {
+    "lon": -54.6993,
+    "lat": -3.6489,
+    "n": 3,
+    "frp": 2.8,
+    "ultimo": "2026-12-20T05:16Z",
+    "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -54.9912,
+    "lat": -4.1582,
+    "n": 2,
+    "frp": 18.2,
+    "ultimo": "2026-12-19T16:34Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "a 12 km de Rurópolis · PA"
    },
    {
     "lon": -55.5189,
@@ -155,48 +89,26 @@
     "lugar": "Aveiro · Pará · Brasil"
    },
    {
-    "lon": -54.8687,
-    "lat": -4.0801,
+    "lon": -55.6238,
+    "lat": -6.2315,
     "n": 2,
-    "frp": 14.1,
-    "ultimo": "2026-12-17T05:29Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Rurópolis · PA"
-   },
-   {
-    "lon": -55.129,
-    "lat": -4.3097,
-    "n": 2,
-    "frp": 13.6,
-    "ultimo": "2026-12-17T17:11Z",
+    "frp": 8.0,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.5738,
-    "lat": -3.6004,
+    "lon": -54.8935,
+    "lat": -4.1238,
     "n": 2,
-    "frp": 7.8,
-    "ultimo": "2026-12-18T17:49Z",
+    "frp": 6.9,
+    "ultimo": "2026-12-19T17:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 28 km de Aveiro · PA"
-   },
-   {
-    "lon": -54.4526,
-    "lat": -3.6325,
-    "n": 2,
-    "frp": 6.7,
-    "ultimo": "2026-12-17T04:31Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
+    "lugar": "Rurópolis · PA"
    },
    {
     "lon": -55.4213,
@@ -210,48 +122,59 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.4628,
-    "lat": -3.6136,
+    "lon": -55.5507,
+    "lat": -3.7304,
     "n": 2,
-    "frp": 4.8,
-    "ultimo": "2026-12-17T05:29Z",
+    "frp": 3.8,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 16 km de Aveiro · PA"
+    "lugar": "a 29 km de Aveiro · PA"
    },
    {
-    "lon": -54.2948,
-    "lat": -3.5737,
-    "n": 1,
-    "frp": 9.2,
-    "ultimo": "2026-12-17T04:31Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
-   },
-   {
-    "lon": -54.6749,
-    "lat": -3.5218,
-    "n": 1,
-    "frp": 8.2,
-    "ultimo": "2026-12-17T17:11Z",
+    "lon": -55.0126,
+    "lat": -4.2646,
+    "n": 2,
+    "frp": 3.1,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
+    "lugar": "a 22 km de Rurópolis · PA"
    },
    {
-    "lon": -54.9361,
-    "lat": -4.1877,
+    "lon": -54.6587,
+    "lat": -4.2492,
+    "n": 1,
+    "frp": 10.6,
+    "ultimo": "2026-12-19T17:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -55.0743,
+    "lat": -4.1135,
+    "n": 1,
+    "frp": 7.7,
+    "ultimo": "2026-12-19T17:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 18 km de Rurópolis · PA"
+   },
+   {
+    "lon": -54.246,
+    "lat": -4.0873,
     "n": 1,
     "frp": 5.4,
-    "ultimo": "2026-12-17T18:08Z",
+    "ultimo": "2026-12-19T17:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 11 km de Rurópolis · PA"
+    "lugar": "Pará · Brasil"
    },
    {
     "lon": -55.7408,
@@ -265,59 +188,70 @@
     "lugar": "Aveiro · Pará · Brasil"
    },
    {
-    "lon": -55.3638,
-    "lat": -3.8674,
+    "lon": -54.8945,
+    "lat": -4.1743,
     "n": 1,
-    "frp": 5.2,
-    "ultimo": "2026-12-17T04:31Z",
+    "frp": 4.2,
+    "ultimo": "2026-12-19T17:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "a 29 km de Aveiro · PA"
+    "dois_satelites": 0,
+    "lugar": "a 9 km de Rurópolis · PA"
    },
    {
-    "lon": -55.1246,
-    "lat": -6.4649,
+    "lon": -55.7111,
+    "lat": -4.513,
     "n": 1,
-    "frp": 5.1,
-    "ultimo": "2026-12-17T18:08Z",
+    "frp": 3.7,
+    "ultimo": "2026-12-19T17:30Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.5611,
-    "lat": -4.1067,
+    "lon": -54.8415,
+    "lat": -3.942,
     "n": 1,
-    "frp": 4.7,
-    "ultimo": "2026-12-17T17:11Z",
+    "frp": 3.2,
+    "ultimo": "2026-12-19T16:34Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Placas · Pará · Brasil"
+    "lugar": "a 18 km de Rurópolis · PA"
    },
    {
-    "lon": -55.3245,
-    "lat": -4.3633,
+    "lon": -55.8111,
+    "lat": -4.0906,
     "n": 1,
-    "frp": 3.4,
-    "ultimo": "2026-12-17T17:11Z",
+    "frp": 2.6,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
+    "lugar": "a 28 km de Miritituba · PA"
    },
    {
-    "lon": -54.5099,
-    "lat": -3.9103,
+    "lon": -55.4645,
+    "lat": -3.6148,
     "n": 1,
-    "frp": 3.3,
-    "ultimo": "2026-12-17T04:31Z",
+    "frp": 2.1,
+    "ultimo": "2026-12-20T05:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "Placas · Pará · Brasil"
+    "dois_satelites": 0,
+    "lugar": "a 16 km de Aveiro · PA"
+   },
+   {
+    "lon": -55.4156,
+    "lat": -4.0338,
+    "n": 1,
+    "frp": 1.5,
+    "ultimo": "2026-12-18T17:49Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Aveiro · Pará · Brasil"
    }
   ]
  }
