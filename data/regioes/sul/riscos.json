@@ -1,80 +1,80 @@
 {
- "atualizado": "2026-12-23T16:37Z",
+ "atualizado": "2026-12-24T16:29Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.2837,
-  "p90": 0.0169,
+  "max": 0.2771,
+  "p90": 0.0191,
   "areas": [
    {
-    "lon": -53.7292,
-    "lat": -29.5791,
-    "p": 0.2837,
-    "km2": 2604.0,
+    "lon": -53.9458,
+    "lat": -30.5208,
+    "p": 0.2771,
+    "km2": 119.3,
     "nivel": "Alto",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -52.9125,
-    "lat": -29.4708,
-    "p": 0.188,
-    "km2": 314.0,
+    "lon": -53.6042,
+    "lat": -30.4708,
+    "p": 0.2492,
+    "km2": 175.3,
     "nivel": "Médio",
-    "lugar": "Passa Sete · Rio Grande do Sul · Brasil"
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -52.9958,
-    "lat": -29.2124,
-    "p": 0.188,
-    "km2": 51.5,
-    "nivel": "Médio",
-    "lugar": "Arroio do Tigre · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -54.1625,
-    "lat": -29.3458,
-    "p": 0.1765,
-    "km2": 15.6,
+    "lon": -51.7792,
+    "lat": -30.5458,
+    "p": 0.2404,
+    "km2": 1452.4,
     "nivel": "Médio",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.2875,
-    "lat": -29.6458,
-    "p": 0.1434,
-    "km2": 7.4,
+    "lon": -52.7125,
+    "lat": -30.5041,
+    "p": 0.2119,
+    "km2": 90.6,
+    "nivel": "Médio",
+    "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.0458,
+    "lat": -30.5291,
+    "p": 0.1966,
+    "km2": 146.5,
+    "nivel": "Médio",
+    "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.5125,
+    "lat": -30.4708,
+    "p": 0.1902,
+    "km2": 75.9,
+    "nivel": "Médio",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.5792,
+    "lat": -30.5041,
+    "p": 0.1874,
+    "km2": 11.0,
     "nivel": "Médio",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.2792,
-    "lat": -29.2041,
-    "p": 0.1355,
-    "km2": 1.5,
+    "lon": -54.0792,
+    "lat": -30.5624,
+    "p": 0.1827,
+    "km2": 9.6,
     "nivel": "Médio",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -54.1125,
-    "lat": -29.3624,
-    "p": 0.1012,
-    "km2": 0.7,
-    "nivel": "Médio",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.4375,
-    "lat": -29.6541,
-    "p": 0.0997,
-    "km2": 3.0,
-    "nivel": "Baixo",
-    "lugar": "São João do Polêsine · Rio Grande do Sul · Brasil"
+    "lugar": "São Gabriel · Rio Grande do Sul · Brasil"
    }
   ]
  },
@@ -82,17 +82,50 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 2,
-  "duplicados_removidos": 0,
+  "focos": 7,
+  "duplicados_removidos": 1,
   "focos_risco": 0,
-  "pequenas": 2,
+  "pequenas": 5,
   "grupos": [
    {
-    "lon": -50.2215,
-    "lat": -27.7687,
+    "lon": -50.2206,
+    "lat": -27.768,
+    "n": 2,
+    "frp": 8.4,
+    "ultimo": "2026-12-23T17:49Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
+   },
+   {
+    "lon": -51.1768,
+    "lat": -29.7782,
+    "n": 2,
+    "frp": 3.9,
+    "ultimo": "2026-12-24T04:08Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 1,
+    "lugar": "São Leopoldo · RS"
+   },
+   {
+    "lon": -51.1234,
+    "lat": -29.9231,
     "n": 1,
-    "frp": 0.8,
-    "ultimo": "2026-12-23T04:25Z",
+    "frp": 1.2,
+    "ultimo": "2026-12-24T04:08Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Canoas · RS"
+   },
+   {
+    "lon": -50.4282,
+    "lat": -27.524,
+    "n": 1,
+    "frp": 0.7,
+    "ultimo": "2026-12-24T04:08Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,

@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-23T16:37Z",
+ "atualizado": "2026-12-24T16:29Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.01,
-  "p90": 0.0033,
+  "max": 0.0208,
+  "p90": 0.0041,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 86,
+  "focos": 83,
   "duplicados_removidos": 5,
-  "focos_risco": 17,
-  "pequenas": 61,
+  "focos_risco": 13,
+  "pequenas": 60,
   "grupos": [
    {
     "lon": 88.8229,
@@ -34,22 +34,11 @@
     "lugar": "মহেশপুর উপজেলা · Khulna · Bangladeche"
    },
    {
-    "lon": 89.6577,
-    "lat": 23.6073,
-    "n": 4,
-    "frp": 25.7,
-    "ultimo": "2026-12-22T07:16Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 17 km de Rajbari · Bangladesh"
-   },
-   {
-    "lon": 91.2349,
-    "lat": 25.5419,
+    "lon": 91.2347,
+    "lat": 25.5427,
     "n": 3,
-    "frp": 3.5,
-    "ultimo": "2026-12-22T19:44Z",
+    "frp": 4.4,
+    "ultimo": "2026-12-23T19:23Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
@@ -78,6 +67,17 @@
     "lugar": "a 13 km de Rajbari · Bangladesh"
    },
    {
+    "lon": 91.8533,
+    "lat": 26.3156,
+    "n": 2,
+    "frp": 9.5,
+    "ultimo": "2026-12-24T07:35Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sipajhar · Assam · Índia"
+   },
+   {
     "lon": 89.5337,
     "lat": 23.5629,
     "n": 2,
@@ -89,15 +89,37 @@
     "lugar": "a 24 km de Rajbari · Bangladesh"
    },
    {
-    "lon": 88.665,
-    "lat": 23.527,
+    "lon": 92.2622,
+    "lat": 26.2799,
     "n": 2,
-    "frp": 8.9,
-    "ultimo": "2026-12-21T07:35Z",
+    "frp": 7.7,
+    "ultimo": "2026-12-24T07:35Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Chapra · Bengala Ocidental · Índia"
+    "lugar": "Marigaon · Assam · Índia"
+   },
+   {
+    "lon": 92.2112,
+    "lat": 25.3944,
+    "n": 2,
+    "frp": 7.4,
+    "ultimo": "2026-12-24T07:35Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Thadlaskein · Meghalaya · Índia"
+   },
+   {
+    "lon": 89.7459,
+    "lat": 23.8008,
+    "n": 2,
+    "frp": 6.8,
+    "ultimo": "2026-12-24T06:37Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 12 km de Rajbari · Bangladesh"
    },
    {
     "lon": 90.4886,
@@ -111,28 +133,6 @@
     "lugar": "ধোবাউড়া উপজেলা · ময়মনসিংহ বিভাগ · Bangladeche"
    },
    {
-    "lon": 91.0445,
-    "lat": 23.251,
-    "n": 2,
-    "frp": 6.8,
-    "ultimo": "2026-12-21T07:35Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "বরুড়া উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 92.7279,
-    "lat": 25.9243,
-    "n": 2,
-    "frp": 6.4,
-    "ultimo": "2026-12-21T06:52Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Donka · Assam · Índia"
-   },
-   {
     "lon": 91.8067,
     "lat": 26.1907,
     "n": 2,
@@ -144,37 +144,48 @@
     "lugar": "Guwahati · Assam · Índia"
    },
    {
-    "lon": 92.2826,
-    "lat": 25.3025,
+    "lon": 90.3039,
+    "lat": 23.793,
     "n": 2,
-    "frp": 4.1,
-    "ultimo": "2026-12-21T19:19Z",
+    "frp": 3.3,
+    "ultimo": "2026-12-24T07:35Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Khliehriat · Meghalaya · Índia"
+    "lugar": "a 11 km de Daca · Bangladesh"
    },
    {
-    "lon": 90.528,
-    "lat": 23.6927,
+    "lon": 92.6894,
+    "lat": 26.1097,
     "n": 2,
-    "frp": 1.0,
-    "ultimo": "2026-12-22T19:44Z",
+    "frp": 2.8,
+    "ultimo": "2026-12-24T06:37Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Kampur · Assam · Índia"
+   },
+   {
+    "lon": 90.5281,
+    "lat": 23.6924,
+    "n": 2,
+    "frp": 1.4,
+    "ultimo": "2026-12-23T20:23Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 9 km de Narayanganj · Bangladesh"
    },
    {
-    "lon": 89.9403,
-    "lat": 24.4355,
+    "lon": 89.742,
+    "lat": 24.014,
     "n": 1,
-    "frp": 9.9,
-    "ultimo": "2026-12-21T07:35Z",
+    "frp": 12.6,
+    "ultimo": "2026-12-24T06:37Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 21 km de Tangail · Bangladesh"
+    "lugar": "a 30 km de Rajbari · Bangladesh"
    },
    {
     "lon": 92.7637,
@@ -210,37 +221,15 @@
     "lugar": "Donka · Assam · Índia"
    },
    {
-    "lon": 91.975,
-    "lat": 25.4405,
+    "lon": 89.656,
+    "lat": 23.6081,
     "n": 1,
-    "frp": 7.0,
-    "ultimo": "2026-12-21T07:37Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mawkynrew · Meghalaya · Índia"
-   },
-   {
-    "lon": 87.8713,
-    "lat": 23.6054,
-    "n": 1,
-    "frp": 4.6,
-    "ultimo": "2026-12-23T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Nanoor · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.4266,
-    "lat": 25.3354,
-    "n": 1,
-    "frp": 4.5,
+    "frp": 4.9,
     "ultimo": "2026-12-22T07:16Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Khliehriat · Meghalaya · Índia"
+    "lugar": "a 17 km de Rajbari · Bangladesh"
    }
   ]
  }

@@ -1,17 +1,74 @@
 {
- "atualizado": "2026-12-23T16:37Z",
+ "atualizado": "2026-12-24T16:29Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-22",
+  "data": "2026-12-23",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0425,
-  "p90": 0.0079,
-  "areas": []
+  "max": 0.0623,
+  "p90": 0.0108,
+  "areas": [
+   {
+    "lon": -60.7125,
+    "lat": -4.8541,
+    "p": 0.0623,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7458,
+    "lat": -4.8958,
+    "p": 0.0603,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7708,
+    "lat": -4.8874,
+    "p": 0.0603,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -61.1792,
+    "lat": -5.8374,
+    "p": 0.0568,
+    "km2": 1.7,
+    "nivel": "Baixo",
+    "lugar": "a 14 km de Manicoré · AM"
+   },
+   {
+    "lon": -60.7375,
+    "lat": -4.8874,
+    "p": 0.055,
+    "km2": 2.6,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7875,
+    "lat": -4.8958,
+    "p": 0.0504,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   },
+   {
+    "lon": -60.7375,
+    "lat": -4.8541,
+    "p": 0.0504,
+    "km2": 0.9,
+    "nivel": "Baixo",
+    "lugar": "Amazonas · Brasil"
+   }
+  ]
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
