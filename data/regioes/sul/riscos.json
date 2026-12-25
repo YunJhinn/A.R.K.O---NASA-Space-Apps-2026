@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T16:29Z",
+ "atualizado": "2026-12-25T16:35Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -82,11 +82,22 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 7,
+  "focos": 12,
   "duplicados_removidos": 1,
-  "focos_risco": 0,
-  "pequenas": 5,
+  "focos_risco": 3,
+  "pequenas": 7,
   "grupos": [
+   {
+    "lon": -50.5336,
+    "lat": -27.8294,
+    "n": 3,
+    "frp": 87.0,
+    "ultimo": "2026-12-24T17:30Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
+   },
    {
     "lon": -50.2206,
     "lat": -27.768,
@@ -108,6 +119,17 @@
     "categoria": "pequena",
     "dois_satelites": 1,
     "lugar": "São Leopoldo · RS"
+   },
+   {
+    "lon": -50.826,
+    "lat": -27.7113,
+    "n": 1,
+    "frp": 3.4,
+    "ultimo": "2026-12-24T17:30Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
    },
    {
     "lon": -51.1234,
@@ -137,6 +159,17 @@
     "n": 1,
     "frp": 0.6,
     "ultimo": "2026-12-23T04:25Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -52.6329,
+    "lat": -29.3218,
+    "n": 1,
+    "frp": 0.5,
+    "ultimo": "2026-12-25T04:46Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T16:29Z",
+ "atualizado": "2026-12-25T16:35Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -82,9 +82,9 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 28,
+  "focos": 25,
   "duplicados_removidos": 6,
-  "focos_risco": 20,
+  "focos_risco": 17,
   "pequenas": 8,
   "grupos": [
    {
@@ -108,17 +108,6 @@
     "categoria": "risco",
     "dois_satelites": 1,
     "lugar": "Xai-Xai · Moçambique"
-   },
-   {
-    "lon": 33.5346,
-    "lat": -25.0646,
-    "n": 3,
-    "frp": 6.7,
-    "ultimo": "2026-12-23T11:49Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 11 km de Xai-Xai · Moçambique"
    },
    {
     "lon": 33.4167,
@@ -209,6 +198,17 @@
     "lugar": "Albert Luthuli Local Municipality · Mepumalanga · África do Sul"
    },
    {
+    "lon": 33.5518,
+    "lat": -25.0544,
+    "n": 1,
+    "frp": 3.9,
+    "ultimo": "2026-12-23T11:49Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 9 km de Xai-Xai · Moçambique"
+   },
+   {
     "lon": 34.1565,
     "lat": -24.9205,
     "n": 1,
@@ -218,17 +218,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Manjacaze · Gaza · Moçambique"
-   },
-   {
-    "lon": 32.4867,
-    "lat": -25.9584,
-    "n": 1,
-    "frp": 1.6,
-    "ultimo": "2026-12-22T23:20Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 8 km de Maputo · Moçambique"
    },
    {
     "lon": 31.6105,
