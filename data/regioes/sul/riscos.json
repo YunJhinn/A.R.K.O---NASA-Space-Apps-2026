@@ -1,80 +1,80 @@
 {
- "atualizado": "2026-12-25T16:35Z",
+ "atualizado": "2026-12-26T15:41Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-23",
+  "data": "2026-12-25",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.2771,
-  "p90": 0.0191,
+  "max": 0.5329,
+  "p90": 0.0368,
   "areas": [
    {
     "lon": -53.9458,
     "lat": -30.5208,
-    "p": 0.2771,
-    "km2": 119.3,
+    "p": 0.5329,
+    "km2": 120.8,
     "nivel": "Alto",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.6042,
-    "lat": -30.4708,
-    "p": 0.2492,
-    "km2": 175.3,
-    "nivel": "Médio",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.7792,
-    "lat": -30.5458,
-    "p": 0.2404,
-    "km2": 1452.4,
-    "nivel": "Médio",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -52.7125,
     "lat": -30.5041,
-    "p": 0.2119,
-    "km2": 90.6,
-    "nivel": "Médio",
+    "p": 0.4823,
+    "km2": 385.2,
+    "nivel": "Alto",
     "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.0458,
-    "lat": -30.5291,
-    "p": 0.1966,
-    "km2": 146.5,
-    "nivel": "Médio",
-    "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.5125,
-    "lat": -30.4708,
-    "p": 0.1902,
-    "km2": 75.9,
-    "nivel": "Médio",
+    "lon": -53.4458,
+    "lat": -30.5208,
+    "p": 0.4162,
+    "km2": 466.8,
+    "nivel": "Alto",
     "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.5792,
-    "lat": -30.5041,
-    "p": 0.1874,
-    "km2": 11.0,
-    "nivel": "Médio",
+    "lon": -51.8458,
+    "lat": -30.5208,
+    "p": 0.3997,
+    "km2": 2123.6,
+    "nivel": "Alto",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -54.0792,
     "lat": -30.5624,
-    "p": 0.1827,
+    "p": 0.3885,
     "km2": 9.6,
-    "nivel": "Médio",
+    "nivel": "Alto",
     "lugar": "São Gabriel · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -50.2958,
+    "lat": -29.8874,
+    "p": 0.3469,
+    "km2": 488.4,
+    "nivel": "Alto",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.0458,
+    "lat": -30.5291,
+    "p": 0.346,
+    "km2": 182.6,
+    "nivel": "Alto",
+    "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.9208,
+    "lat": -30.5874,
+    "p": 0.294,
+    "km2": 1.5,
+    "nivel": "Alto",
+    "lugar": "Rio Grande do Sul · Brasil"
    }
   ]
  },
@@ -82,10 +82,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 12,
+  "focos": 10,
   "duplicados_removidos": 1,
   "focos_risco": 3,
-  "pequenas": 7,
+  "pequenas": 6,
   "grupos": [
    {
     "lon": -50.5336,
@@ -95,17 +95,6 @@
     "ultimo": "2026-12-24T17:30Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.2206,
-    "lat": -27.768,
-    "n": 2,
-    "frp": 8.4,
-    "ultimo": "2026-12-23T17:49Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Santa Catarina · Brasil"
    },
@@ -132,6 +121,17 @@
     "lugar": "Santa Catarina · Brasil"
    },
    {
+    "lon": -53.688,
+    "lat": -27.8344,
+    "n": 1,
+    "frp": 2.6,
+    "ultimo": "2026-12-25T17:53Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Coronel Bicaco · Rio Grande do Sul · Brasil"
+   },
+   {
     "lon": -51.1234,
     "lat": -29.9231,
     "n": 1,
@@ -152,17 +152,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.205,
-    "lat": -27.8434,
-    "n": 1,
-    "frp": 0.6,
-    "ultimo": "2026-12-23T04:25Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -52.6329,
