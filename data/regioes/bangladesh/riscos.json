@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-26T15:41Z",
+ "atualizado": "2026-12-27T16:10Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
   "max": 0.0394,
-  "p90": 0.0113,
+  "p90": 0.0038,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 127,
+  "focos": 117,
   "duplicados_removidos": 2,
-  "focos_risco": 17,
-  "pequenas": 90,
+  "focos_risco": 20,
+  "pequenas": 81,
   "grupos": [
    {
     "lon": 88.0378,
@@ -34,37 +34,48 @@
     "lugar": "Burdwan - II · Bengala Ocidental · Índia"
    },
    {
-    "lon": 90.3043,
-    "lat": 23.7954,
+    "lon": 91.2796,
+    "lat": 24.1537,
     "n": 4,
-    "frp": 11.2,
-    "ultimo": "2026-12-25T19:44Z",
+    "frp": 14.7,
+    "ultimo": "2026-12-27T06:39Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 88.1479,
+    "lat": 23.5322,
+    "n": 3,
+    "frp": 14.3,
+    "ultimo": "2026-12-27T07:22Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Katwa - II · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.9525,
+    "lat": 25.009,
+    "n": 3,
+    "frp": 8.7,
+    "ultimo": "2026-12-27T07:22Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 90.3035,
+    "lat": 23.7957,
+    "n": 3,
+    "frp": 7.3,
+    "ultimo": "2026-12-26T19:25Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "a 11 km de Daca · Bangladesh"
-   },
-   {
-    "lon": 92.215,
-    "lat": 25.3907,
-    "n": 3,
-    "frp": 11.4,
-    "ultimo": "2026-12-25T06:20Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Thadlaskein · Meghalaya · Índia"
-   },
-   {
-    "lon": 92.6343,
-    "lat": 26.1991,
-    "n": 3,
-    "frp": 11.3,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Kampur · Assam · Índia"
    },
    {
     "lon": 92.6548,
@@ -100,17 +111,6 @@
     "lugar": "Katwa - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.1459,
-    "lat": 23.5342,
-    "n": 2,
-    "frp": 11.5,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Katwa - II · Bengala Ocidental · Índia"
-   },
-   {
     "lon": 92.6837,
     "lat": 26.2045,
     "n": 2,
@@ -133,17 +133,6 @@
     "lugar": "Kokrajhar · Assam · Índia"
    },
    {
-    "lon": 91.8533,
-    "lat": 26.3156,
-    "n": 2,
-    "frp": 9.5,
-    "ultimo": "2026-12-24T07:35Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Sipajhar · Assam · Índia"
-   },
-   {
     "lon": 88.1266,
     "lat": 23.1105,
     "n": 2,
@@ -153,17 +142,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Memari - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.2683,
-    "lat": 24.1511,
-    "n": 2,
-    "frp": 7.4,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
    },
    {
     "lon": 92.3114,
@@ -177,6 +155,17 @@
     "lugar": "Marigaon · Assam · Índia"
    },
    {
+    "lon": 92.6274,
+    "lat": 26.1996,
+    "n": 2,
+    "frp": 7.0,
+    "ultimo": "2026-12-26T06:58Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Kampur · Assam · Índia"
+   },
+   {
     "lon": 92.579,
     "lat": 26.1941,
     "n": 2,
@@ -188,17 +177,6 @@
     "lugar": "Raha · Assam · Índia"
    },
    {
-    "lon": 91.9542,
-    "lat": 25.0089,
-    "n": 2,
-    "frp": 6.0,
-    "ultimo": "2026-12-26T07:41Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
     "lon": 91.271,
     "lat": 26.0104,
     "n": 2,
@@ -208,6 +186,17 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Chhaygaon · Assam · Índia"
+   },
+   {
+    "lon": 91.5977,
+    "lat": 24.6507,
+    "n": 2,
+    "frp": 5.3,
+    "ultimo": "2026-12-27T07:22Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "নবীগঞ্জ উপজেলা · সিলেট বিভাগ · Bangladeche"
    },
    {
     "lon": 88.9353,
@@ -241,6 +230,28 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Marigaon · Assam · Índia"
+   },
+   {
+    "lon": 89.6739,
+    "lat": 23.6023,
+    "n": 2,
+    "frp": 4.7,
+    "ultimo": "2026-12-27T07:22Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 17 km de Faridpur · Bangladesh"
+   },
+   {
+    "lon": 87.9108,
+    "lat": 23.3602,
+    "n": 2,
+    "frp": 4.5,
+    "ultimo": "2026-12-26T07:39Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Bhatar · Bengala Ocidental · Índia"
    }
   ]
  }

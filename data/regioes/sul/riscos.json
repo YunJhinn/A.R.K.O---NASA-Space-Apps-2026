@@ -1,80 +1,80 @@
 {
- "atualizado": "2026-12-26T15:41Z",
+ "atualizado": "2026-12-27T16:10Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-25",
+  "data": "2026-12-26",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.5329,
-  "p90": 0.0368,
+  "max": 0.3069,
+  "p90": 0.0178,
   "areas": [
    {
-    "lon": -53.9458,
-    "lat": -30.5208,
-    "p": 0.5329,
-    "km2": 120.8,
-    "nivel": "Alto",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.7125,
-    "lat": -30.5041,
-    "p": 0.4823,
-    "km2": 385.2,
-    "nivel": "Alto",
-    "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.4458,
-    "lat": -30.5208,
-    "p": 0.4162,
-    "km2": 466.8,
+    "lon": -53.5958,
+    "lat": -30.4708,
+    "p": 0.3069,
+    "km2": 139.2,
     "nivel": "Alto",
     "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -51.8458,
-    "lat": -30.5208,
-    "p": 0.3997,
-    "km2": 2123.6,
-    "nivel": "Alto",
+    "lon": -54.0375,
+    "lat": -30.5041,
+    "p": 0.1773,
+    "km2": 70.0,
+    "nivel": "Médio",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
     "lon": -54.0792,
     "lat": -30.5624,
-    "p": 0.3885,
+    "p": 0.1176,
     "km2": 9.6,
-    "nivel": "Alto",
+    "nivel": "Médio",
     "lugar": "São Gabriel · Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -50.2958,
-    "lat": -29.8874,
-    "p": 0.3469,
-    "km2": 488.4,
-    "nivel": "Alto",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.0458,
-    "lat": -30.5291,
-    "p": 0.346,
-    "km2": 182.6,
-    "nivel": "Alto",
-    "lugar": "Cachoeira do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.9208,
+    "lon": -53.5625,
     "lat": -30.5874,
-    "p": 0.294,
-    "km2": 1.5,
-    "nivel": "Alto",
+    "p": 0.114,
+    "km2": 21.3,
+    "nivel": "Médio",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.4458,
+    "lat": -30.5208,
+    "p": 0.1066,
+    "km2": 5.2,
+    "nivel": "Médio",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -52.7125,
+    "lat": -30.5041,
+    "p": 0.0887,
+    "km2": 2.2,
+    "nivel": "Baixo",
+    "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.9875,
+    "lat": -30.2958,
+    "p": 0.0856,
+    "km2": 3.0,
+    "nivel": "Baixo",
     "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -52.9958,
+    "lat": -29.7208,
+    "p": 0.083,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Novo Cabrais · Rio Grande do Sul · Brasil"
    }
   ]
  },
@@ -82,43 +82,32 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 10,
-  "duplicados_removidos": 1,
-  "focos_risco": 3,
-  "pequenas": 6,
+  "focos": 4,
+  "duplicados_removidos": 0,
+  "focos_risco": 0,
+  "pequenas": 4,
   "grupos": [
    {
-    "lon": -50.5336,
-    "lat": -27.8294,
-    "n": 3,
-    "frp": 87.0,
-    "ultimo": "2026-12-24T17:30Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -51.1768,
-    "lat": -29.7782,
-    "n": 2,
-    "frp": 3.9,
-    "ultimo": "2026-12-24T04:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "São Leopoldo · RS"
-   },
-   {
-    "lon": -50.826,
-    "lat": -27.7113,
+    "lon": -50.0425,
+    "lat": -28.7178,
     "n": 1,
-    "frp": 3.4,
-    "ultimo": "2026-12-24T17:30Z",
+    "frp": 7.4,
+    "ultimo": "2026-12-26T16:52Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
+    "lugar": "São José dos Ausentes · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -52.2717,
+    "lat": -28.4871,
+    "n": 1,
+    "frp": 2.7,
+    "ultimo": "2026-12-27T04:53Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Marau · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -53.688,
@@ -130,28 +119,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Coronel Bicaco · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.1234,
-    "lat": -29.9231,
-    "n": 1,
-    "frp": 1.2,
-    "ultimo": "2026-12-24T04:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Canoas · RS"
-   },
-   {
-    "lon": -50.4282,
-    "lat": -27.524,
-    "n": 1,
-    "frp": 0.7,
-    "ultimo": "2026-12-24T04:08Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Santa Catarina · Brasil"
    },
    {
     "lon": -52.6329,
