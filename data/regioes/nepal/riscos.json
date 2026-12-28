@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-27T16:10Z",
+ "atualizado": "2026-12-28T20:00Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0167,
-  "p90": 0.0085,
+  "max": 0.0174,
+  "p90": 0.0112,
   "areas": []
  },
  "fogo": {

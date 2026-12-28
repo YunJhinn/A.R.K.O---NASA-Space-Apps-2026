@@ -1,80 +1,80 @@
 {
- "atualizado": "2026-12-27T16:10Z",
+ "atualizado": "2026-12-28T20:00Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.3069,
-  "p90": 0.0178,
+  "max": 0.0642,
+  "p90": 0.0126,
   "areas": [
    {
-    "lon": -53.5958,
+    "lon": -53.6042,
     "lat": -30.4708,
-    "p": 0.3069,
-    "km2": 139.2,
-    "nivel": "Alto",
+    "p": 0.0642,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.5625,
+    "lat": -30.5874,
+    "p": 0.0618,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.5625,
+    "lat": -30.5541,
+    "p": 0.0583,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.6208,
+    "lat": -30.5291,
+    "p": 0.058,
+    "km2": 0.7,
+    "nivel": "Baixo",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.9458,
+    "lat": -30.5208,
+    "p": 0.058,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.6042,
+    "lat": -30.5041,
+    "p": 0.058,
+    "km2": 0.7,
+    "nivel": "Baixo",
+    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -53.6625,
+    "lat": -30.5624,
+    "p": 0.0549,
+    "km2": 1.5,
+    "nivel": "Baixo",
     "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -54.0375,
     "lat": -30.5041,
-    "p": 0.1773,
-    "km2": 70.0,
-    "nivel": "Médio",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -54.0792,
-    "lat": -30.5624,
-    "p": 0.1176,
-    "km2": 9.6,
-    "nivel": "Médio",
-    "lugar": "São Gabriel · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.5625,
-    "lat": -30.5874,
-    "p": 0.114,
-    "km2": 21.3,
-    "nivel": "Médio",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.4458,
-    "lat": -30.5208,
-    "p": 0.1066,
-    "km2": 5.2,
-    "nivel": "Médio",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.7125,
-    "lat": -30.5041,
-    "p": 0.0887,
-    "km2": 2.2,
-    "nivel": "Baixo",
-    "lugar": "Encruzilhada do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.9875,
-    "lat": -30.2958,
-    "p": 0.0856,
-    "km2": 3.0,
-    "nivel": "Baixo",
-    "lugar": "Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.9958,
-    "lat": -29.7208,
-    "p": 0.083,
+    "p": 0.0549,
     "km2": 1.5,
     "nivel": "Baixo",
-    "lugar": "Novo Cabrais · Rio Grande do Sul · Brasil"
+    "lugar": "Rio Grande do Sul · Brasil"
    }
   ]
  },
@@ -82,11 +82,22 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 4,
+  "focos": 3,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 4,
+  "pequenas": 3,
   "grupos": [
+   {
+    "lon": -50.5293,
+    "lat": -27.8291,
+    "n": 1,
+    "frp": 9.4,
+    "ultimo": "2026-12-27T17:15Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Santa Catarina · Brasil"
+   },
    {
     "lon": -50.0425,
     "lat": -28.7178,
@@ -108,28 +119,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Marau · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.688,
-    "lat": -27.8344,
-    "n": 1,
-    "frp": 2.6,
-    "ultimo": "2026-12-25T17:53Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Coronel Bicaco · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.6329,
-    "lat": -29.3218,
-    "n": 1,
-    "frp": 0.5,
-    "ultimo": "2026-12-25T04:46Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Rio Grande do Sul · Brasil"
    }
   ]
  }

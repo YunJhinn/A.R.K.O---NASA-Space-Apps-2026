@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-27T16:10Z",
+ "atualizado": "2026-12-28T20:00Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-26",
+  "data": "2026-12-27",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0026,
-  "p90": 0.0005,
+  "max": 0.0066,
+  "p90": 0.0004,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 100,
-  "duplicados_removidos": 32,
-  "focos_risco": 50,
-  "pequenas": 41,
+  "focos": 128,
+  "duplicados_removidos": 34,
+  "focos_risco": 70,
+  "pequenas": 49,
   "grupos": [
    {
     "lon": 33.4904,
@@ -43,6 +43,17 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Marracuene · Maputo · Moçambique"
+   },
+   {
+    "lon": 34.9587,
+    "lat": -24.0198,
+    "n": 4,
+    "frp": 39.1,
+    "ultimo": "2026-12-28T11:10Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Panda · Inhambane · Moçambique"
    },
    {
     "lon": 33.8401,
@@ -78,6 +89,28 @@
     "lugar": "Chibuto · Gaza · Moçambique"
    },
    {
+    "lon": 33.643,
+    "lat": -24.6406,
+    "n": 3,
+    "frp": 26.7,
+    "ultimo": "2026-12-28T11:55Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "a 13 km de Chibuto · Moçambique"
+   },
+   {
+    "lon": 34.961,
+    "lat": -24.0738,
+    "n": 3,
+    "frp": 25.3,
+    "ultimo": "2026-12-28T11:55Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Panda · Inhambane · Moçambique"
+   },
+   {
     "lon": 34.7925,
     "lat": -24.3444,
     "n": 3,
@@ -109,6 +142,17 @@
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Jangamo · Inhambane · Moçambique"
+   },
+   {
+    "lon": 31.9621,
+    "lat": -25.7718,
+    "n": 3,
+    "frp": 16.8,
+    "ultimo": "2026-12-28T11:10Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 1,
+    "lugar": "Naamacha · Maputo · Moçambique"
    },
    {
     "lon": 35.1225,
@@ -177,6 +221,17 @@
     "lugar": "a 26 km de Chókwè · Moçambique"
    },
    {
+    "lon": 34.8308,
+    "lat": -23.783,
+    "n": 2,
+    "frp": 23.2,
+    "ultimo": "2026-12-28T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Pembe · Inhambane · Moçambique"
+   },
+   {
     "lon": 33.3467,
     "lat": -23.8358,
     "n": 2,
@@ -199,6 +254,50 @@
     "lugar": "Inharrime · Inhambane · Moçambique"
    },
    {
+    "lon": 35.0525,
+    "lat": -24.1821,
+    "n": 2,
+    "frp": 15.7,
+    "ultimo": "2026-12-28T11:55Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
+    "lon": 34.8402,
+    "lat": -23.6811,
+    "n": 1,
+    "frp": 40.3,
+    "ultimo": "2026-12-28T11:53Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Pembe · Inhambane · Moçambique"
+   },
+   {
+    "lon": 31.1061,
+    "lat": -24.6792,
+    "n": 1,
+    "frp": 16.9,
+    "ultimo": "2026-12-28T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Bushbuckridge · Mepumalanga · África do Sul"
+   },
+   {
+    "lon": 34.9725,
+    "lat": -23.9325,
+    "n": 1,
+    "frp": 15.3,
+    "ultimo": "2026-12-28T11:53Z",
+    "nivel": "Baixo",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Urrene · Inhambane · Moçambique"
+   },
+   {
     "lon": 32.8937,
     "lat": -25.112,
     "n": 2,
@@ -219,6 +318,17 @@
     "categoria": "pequena",
     "dois_satelites": 1,
     "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
+    "lon": 31.5479,
+    "lat": -25.6411,
+    "n": 2,
+    "frp": 11.7,
+    "ultimo": "2026-12-28T11:55Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Nkomazi · Mepumalanga · África do Sul"
    },
    {
     "lon": 32.3242,
@@ -254,6 +364,17 @@
     "lugar": "Funhalouro · Inhambane · Moçambique"
    },
    {
+    "lon": 35.0181,
+    "lat": -24.0196,
+    "n": 2,
+    "frp": 7.2,
+    "ultimo": "2026-12-28T11:55Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Homoine · Inhambane · Moçambique"
+   },
+   {
     "lon": 32.0659,
     "lat": -26.2668,
     "n": 2,
@@ -276,28 +397,6 @@
     "lugar": "Mocumbi · Inhambane · Moçambique"
    },
    {
-    "lon": 32.6526,
-    "lat": -26.3931,
-    "n": 2,
-    "frp": 2.4,
-    "ultimo": "2026-12-26T22:05Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Matutuíne · Maputo · Moçambique"
-   },
-   {
-    "lon": 32.4872,
-    "lat": -25.957,
-    "n": 2,
-    "frp": 1.6,
-    "ultimo": "2026-12-26T23:01Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 8 km de Maputo · Moçambique"
-   },
-   {
     "lon": 31.1651,
     "lat": -25.117,
     "n": 1,
@@ -309,15 +408,15 @@
     "lugar": "Mbombela · Mepumalanga · África do Sul"
    },
    {
-    "lon": 34.9599,
-    "lat": -24.011,
+    "lon": 31.9039,
+    "lat": -25.4998,
     "n": 1,
-    "frp": 11.0,
-    "ultimo": "2026-12-27T11:29Z",
+    "frp": 11.6,
+    "ultimo": "2026-12-28T11:10Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 1,
-    "lugar": "Panda · Inhambane · Moçambique"
+    "lugar": "Nkomazi · Mepumalanga · África do Sul"
    },
    {
     "lon": 34.9899,
@@ -353,15 +452,15 @@
     "lugar": "a 10 km de Xai-Xai · Moçambique"
    },
    {
-    "lon": 34.8038,
-    "lat": -24.3116,
+    "lon": 34.8287,
+    "lat": -24.2364,
     "n": 1,
     "frp": 7.8,
-    "ultimo": "2026-12-27T12:12Z",
+    "ultimo": "2026-12-28T11:55Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Inharrime · Inhambane · Moçambique"
+    "lugar": "Panda · Inhambane · Moçambique"
    }
   ]
  }
