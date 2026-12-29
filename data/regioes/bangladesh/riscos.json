@@ -1,191 +1,109 @@
 {
- "atualizado": "2026-12-28T20:00Z",
+ "atualizado": "2026-12-29T17:15Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0407,
-  "p90": 0.005,
-  "areas": []
+  "max": 0.0532,
+  "p90": 0.0064,
+  "areas": [
+   {
+    "lon": 90.5375,
+    "lat": 26.4042,
+    "p": 0.0532,
+    "km2": 1.5,
+    "nivel": "Baixo",
+    "lugar": "Bongaigaon · Assam · Índia"
+   },
+   {
+    "lon": 90.5542,
+    "lat": 26.4126,
+    "p": 0.0532,
+    "km2": 0.8,
+    "nivel": "Baixo",
+    "lugar": "Bongaigaon · Assam · Índia"
+   }
+  ]
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 69,
-  "duplicados_removidos": 1,
-  "focos_risco": 8,
-  "pequenas": 48,
+  "focos": 34,
+  "duplicados_removidos": 0,
+  "focos_risco": 0,
+  "pequenas": 28,
   "grupos": [
    {
-    "lon": 88.0378,
-    "lat": 23.22,
-    "n": 4,
-    "frp": 14.9,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Burdwan - II · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.2796,
-    "lat": 24.1537,
-    "n": 4,
-    "frp": 14.7,
-    "ultimo": "2026-12-27T06:39Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "মাধবপুর উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 88.0695,
-    "lat": 23.4785,
+    "lon": 92.3815,
+    "lat": 26.2504,
     "n": 2,
-    "frp": 11.8,
-    "ultimo": "2026-12-26T07:39Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Katwa - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.3699,
-    "lat": 26.33,
-    "n": 2,
-    "frp": 9.9,
-    "ultimo": "2026-12-26T07:41Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Kokrajhar · Assam · Índia"
-   },
-   {
-    "lon": 88.1266,
-    "lat": 23.1105,
-    "n": 2,
-    "frp": 7.8,
-    "ultimo": "2026-12-26T07:39Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Memari - I · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 92.3114,
-    "lat": 26.3064,
-    "n": 2,
-    "frp": 7.2,
-    "ultimo": "2026-12-26T07:41Z",
+    "frp": 11.5,
+    "ultimo": "2026-12-29T07:41Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Marigaon · Assam · Índia"
    },
    {
-    "lon": 92.6274,
-    "lat": 26.1996,
+    "lon": 92.4363,
+    "lat": 25.4031,
+    "n": 2,
+    "frp": 8.9,
+    "ultimo": "2026-12-29T06:44Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Saipung · Meghalaya · Índia"
+   },
+   {
+    "lon": 89.9765,
+    "lat": 25.614,
     "n": 2,
     "frp": 7.0,
-    "ultimo": "2026-12-26T06:58Z",
+    "ultimo": "2026-12-29T06:46Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Kampur · Assam · Índia"
+    "lugar": "Mankachar · Assam · Índia"
    },
    {
-    "lon": 91.9478,
-    "lat": 25.0086,
-    "n": 2,
-    "frp": 6.6,
-    "ultimo": "2026-12-27T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 88.143,
-    "lat": 23.5329,
-    "n": 2,
-    "frp": 5.4,
-    "ultimo": "2026-12-27T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Katwa - II · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 91.5977,
-    "lat": 24.6507,
-    "n": 2,
-    "frp": 5.3,
-    "ultimo": "2026-12-27T07:22Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "নবীগঞ্জ উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 88.9353,
-    "lat": 24.1596,
+    "lon": 92.3329,
+    "lat": 26.1457,
     "n": 2,
     "frp": 5.2,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "লালপুর উপজেলা · রাজশাহী বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 92.1934,
-    "lat": 26.1832,
-    "n": 2,
-    "frp": 4.8,
-    "ultimo": "2026-12-26T06:58Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Mayong · Assam · Índia"
-   },
-   {
-    "lon": 92.3972,
-    "lat": 26.2744,
-    "n": 2,
-    "frp": 4.7,
-    "ultimo": "2026-12-26T06:58Z",
+    "ultimo": "2026-12-29T07:41Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Marigaon · Assam · Índia"
    },
    {
-    "lon": 91.5928,
-    "lat": 24.102,
+    "lon": 91.654,
+    "lat": 25.4902,
     "n": 2,
-    "frp": 4.2,
-    "ultimo": "2026-12-26T07:41Z",
+    "frp": 4.7,
+    "ultimo": "2026-12-29T06:44Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "চুনারুঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
+    "lugar": "Mawsynram · Meghalaya · Índia"
    },
    {
-    "lon": 92.6623,
-    "lat": 26.1238,
+    "lon": 89.6642,
+    "lat": 23.6062,
     "n": 2,
-    "frp": 3.0,
-    "ultimo": "2026-12-26T06:58Z",
+    "frp": 4.4,
+    "ultimo": "2026-12-29T06:44Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Kampur · Assam · Índia"
+    "lugar": "a 17 km de Rajbari · Bangladesh"
    },
    {
     "lon": 88.9277,
@@ -199,15 +117,92 @@
     "lugar": "নাটোর · রাজশাহী বিভাগ · Bangladeche"
    },
    {
-    "lon": 92.2676,
-    "lat": 26.3449,
+    "lon": 92.6873,
+    "lat": 23.6736,
     "n": 1,
-    "frp": 8.6,
-    "ultimo": "2026-12-26T06:58Z",
+    "frp": 8.8,
+    "ultimo": "2026-12-29T06:44Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Bhuragaon · Assam · Índia"
+    "lugar": "Aizawl · Mizoram · Índia"
+   },
+   {
+    "lon": 91.8233,
+    "lat": 26.3188,
+    "n": 1,
+    "frp": 7.8,
+    "ultimo": "2026-12-29T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sipajhar · Assam · Índia"
+   },
+   {
+    "lon": 92.2979,
+    "lat": 26.1996,
+    "n": 1,
+    "frp": 6.9,
+    "ultimo": "2026-12-29T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Marigaon · Assam · Índia"
+   },
+   {
+    "lon": 91.9665,
+    "lat": 26.159,
+    "n": 1,
+    "frp": 6.2,
+    "ultimo": "2026-12-29T06:46Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Sonapur · Assam · Índia"
+   },
+   {
+    "lon": 92.5495,
+    "lat": 25.3452,
+    "n": 1,
+    "frp": 5.7,
+    "ultimo": "2026-12-29T07:41Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Saipung · Meghalaya · Índia"
+   },
+   {
+    "lon": 87.9913,
+    "lat": 23.5215,
+    "n": 1,
+    "frp": 4.0,
+    "ultimo": "2026-12-28T07:03Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Mangolkote · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 89.5325,
+    "lat": 23.5603,
+    "n": 1,
+    "frp": 3.8,
+    "ultimo": "2026-12-29T06:44Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 25 km de Rajbari · Bangladesh"
+   },
+   {
+    "lon": 91.2883,
+    "lat": 24.1433,
+    "n": 1,
+    "frp": 3.3,
+    "ultimo": "2026-12-27T06:39Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "নাসিরনগর উপজেলা · চট্টগ্রাম বিভাগ · Bangladeche"
    }
   ]
  }

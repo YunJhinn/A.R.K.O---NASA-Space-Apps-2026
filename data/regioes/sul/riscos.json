@@ -1,78 +1,78 @@
 {
- "atualizado": "2026-12-28T20:00Z",
+ "atualizado": "2026-12-29T17:15Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-27",
+  "data": "2026-12-28",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0642,
-  "p90": 0.0126,
+  "max": 0.0586,
+  "p90": 0.0158,
   "areas": [
    {
-    "lon": -53.6042,
-    "lat": -30.4708,
-    "p": 0.0642,
-    "km2": 1.5,
-    "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.5625,
-    "lat": -30.5874,
-    "p": 0.0618,
-    "km2": 1.5,
-    "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.5625,
-    "lat": -30.5541,
-    "p": 0.0583,
-    "km2": 1.5,
-    "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.6208,
-    "lat": -30.5291,
-    "p": 0.058,
-    "km2": 0.7,
-    "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -53.9458,
-    "lat": -30.5208,
-    "p": 0.058,
+    "lon": -51.4958,
+    "lat": -28.9958,
+    "p": 0.0586,
     "km2": 1.5,
     "nivel": "Baixo",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.6042,
-    "lat": -30.5041,
-    "p": 0.058,
+    "lon": -51.4792,
+    "lat": -28.9958,
+    "p": 0.0586,
+    "km2": 26.9,
+    "nivel": "Baixo",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.4875,
+    "lat": -28.9208,
+    "p": 0.0586,
+    "km2": 7.5,
+    "nivel": "Baixo",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.4625,
+    "lat": -28.9124,
+    "p": 0.0586,
     "km2": 0.7,
     "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -53.6625,
-    "lat": -30.5624,
-    "p": 0.0549,
+    "lon": -51.4542,
+    "lat": -28.8958,
+    "p": 0.0586,
     "km2": 1.5,
     "nivel": "Baixo",
-    "lugar": "Caçapava do Sul · Rio Grande do Sul · Brasil"
+    "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -54.0375,
-    "lat": -30.5041,
-    "p": 0.0549,
-    "km2": 1.5,
+    "lon": -51.4708,
+    "lat": -28.8874,
+    "p": 0.0586,
+    "km2": 0.7,
+    "nivel": "Baixo",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.4792,
+    "lat": -28.8708,
+    "p": 0.0586,
+    "km2": 13.5,
+    "nivel": "Baixo",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.4958,
+    "lat": -28.9541,
+    "p": 0.0565,
+    "km2": 0.7,
     "nivel": "Baixo",
     "lugar": "Rio Grande do Sul · Brasil"
    }
@@ -82,10 +82,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 3,
+  "focos": 2,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 3,
+  "pequenas": 2,
   "grupos": [
    {
     "lon": -50.5293,
@@ -97,17 +97,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Santa Catarina · Brasil"
-   },
-   {
-    "lon": -50.0425,
-    "lat": -28.7178,
-    "n": 1,
-    "frp": 7.4,
-    "ultimo": "2026-12-26T16:52Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "São José dos Ausentes · Rio Grande do Sul · Brasil"
    },
    {
     "lon": -52.2717,
