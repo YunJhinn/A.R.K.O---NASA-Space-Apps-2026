@@ -1,80 +1,80 @@
 {
- "atualizado": "2026-12-30T19:38Z",
+ "atualizado": "2026-12-31T17:11Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.2813,
-  "p90": 0.0525,
+  "max": 0.343,
+  "p90": 0.0792,
   "areas": [
+   {
+    "lon": -51.4958,
+    "lat": -28.9958,
+    "p": 0.343,
+    "km2": 526.3,
+    "nivel": "Alto",
+    "lugar": "Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.9208,
+    "lat": -27.9124,
+    "p": 0.3209,
+    "km2": 2418.6,
+    "nivel": "Alto",
+    "lugar": "Sananduva · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.2542,
+    "lat": -29.2791,
+    "p": 0.3134,
+    "km2": 2646.0,
+    "nivel": "Alto",
+    "lugar": "a 14 km de Caxias do Sul · RS"
+   },
+   {
+    "lon": -50.0375,
+    "lat": -28.5124,
+    "p": 0.3134,
+    "km2": 1969.4,
+    "nivel": "Alto",
+    "lugar": "São José dos Ausentes · Rio Grande do Sul · Brasil"
+   },
    {
     "lon": -51.6458,
     "lat": -28.9958,
-    "p": 0.2813,
-    "km2": 4974.7,
-    "nivel": "Alto",
-    "lugar": "Cotiporã · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.4958,
-    "lat": -28.9958,
-    "p": 0.2106,
-    "km2": 198.1,
-    "nivel": "Médio",
-    "lugar": "Soledade · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.1042,
-    "lat": -27.9208,
-    "p": 0.2102,
-    "km2": 411.6,
-    "nivel": "Médio",
-    "lugar": "a 165 km de Caxias do Sul · RS"
-   },
-   {
-    "lon": -52.5792,
-    "lat": -28.7208,
-    "p": 0.1974,
-    "km2": 246.6,
-    "nivel": "Médio",
-    "lugar": "Soledade · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -51.9125,
-    "lat": -28.1791,
-    "p": 0.1945,
-    "km2": 117.5,
-    "nivel": "Médio",
-    "lugar": "a 131 km de Caxias do Sul · RS"
-   },
-   {
-    "lon": -52.3542,
-    "lat": -29.0958,
-    "p": 0.1862,
-    "km2": 159.1,
-    "nivel": "Médio",
-    "lugar": "Fontoura Xavier · Rio Grande do Sul · Brasil"
-   },
-   {
-    "lon": -52.5792,
-    "lat": -28.5874,
-    "p": 0.1773,
-    "km2": 15.0,
+    "p": 0.2369,
+    "km2": 762.6,
     "nivel": "Médio",
     "lugar": "Rio Grande do Sul · Brasil"
    },
    {
-    "lon": -52.3958,
-    "lat": -29.0624,
-    "p": 0.1244,
-    "km2": 11.2,
+    "lon": -52.3042,
+    "lat": -28.5874,
+    "p": 0.2331,
+    "km2": 36.8,
     "nivel": "Médio",
-    "lugar": "Fontoura Xavier · Rio Grande do Sul · Brasil"
+    "lugar": "Marau · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.8792,
+    "lat": -28.1374,
+    "p": 0.2164,
+    "km2": 75.4,
+    "nivel": "Médio",
+    "lugar": "Ibiaçá · Rio Grande do Sul · Brasil"
+   },
+   {
+    "lon": -51.0708,
+    "lat": -28.8958,
+    "p": 0.2081,
+    "km2": 1346.3,
+    "nivel": "Médio",
+    "lugar": "Rio Grande do Sul · Brasil"
    }
   ]
  },
@@ -82,10 +82,22 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 0,
+  "focos": 1,
   "duplicados_removidos": 0,
   "focos_risco": 0,
-  "pequenas": 0,
-  "grupos": []
+  "pequenas": 1,
+  "grupos": [
+   {
+    "lon": -51.387,
+    "lat": -28.8845,
+    "n": 1,
+    "frp": 0.8,
+    "ultimo": "2026-12-30T18:00Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Rio Grande do Sul · Brasil"
+   }
+  ]
  }
 }

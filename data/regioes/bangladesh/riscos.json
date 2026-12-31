@@ -1,16 +1,16 @@
 {
- "atualizado": "2026-12-30T19:38Z",
+ "atualizado": "2026-12-31T17:11Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
   "max": 0.0616,
-  "p90": 0.0104,
+  "p90": 0.0099,
   "areas": [
    {
     "lon": 90.9542,
@@ -18,7 +18,7 @@
     "p": 0.0616,
     "km2": 3.8,
     "nivel": "Baixo",
-    "lugar": "a 140 km de Mymensingh · Bangladesh"
+    "lugar": "Kharkutta · Meghalaya · Índia"
    },
    {
     "lon": 90.9292,
@@ -26,7 +26,7 @@
     "p": 0.0616,
     "km2": 3.8,
     "nivel": "Baixo",
-    "lugar": "a 140 km de Mymensingh · Bangladesh"
+    "lugar": "Kharkutta · Meghalaya · Índia"
    },
    {
     "lon": 90.9042,
@@ -34,7 +34,7 @@
     "p": 0.0603,
     "km2": 4.6,
     "nivel": "Baixo",
-    "lugar": "a 137 km de Mymensingh · Bangladesh"
+    "lugar": "Kharkutta · Meghalaya · Índia"
    },
    {
     "lon": 91.0292,
@@ -42,7 +42,7 @@
     "p": 0.0559,
     "km2": 2.3,
     "nivel": "Baixo",
-    "lugar": "a 138 km de Mymensingh · Bangladesh"
+    "lugar": "Boko · Assam · Índia"
    },
    {
     "lon": 90.8625,
@@ -50,23 +50,7 @@
     "p": 0.0559,
     "km2": 0.8,
     "nivel": "Baixo",
-    "lugar": "a 135 km de Mymensingh · Bangladesh"
-   },
-   {
-    "lon": 90.5375,
-    "lat": 26.4042,
-    "p": 0.0559,
-    "km2": 1.5,
-    "nivel": "Baixo",
-    "lugar": "a 175 km de Jamalpur · Bangladesh"
-   },
-   {
-    "lon": 90.5542,
-    "lat": 26.4126,
-    "p": 0.0559,
-    "km2": 0.8,
-    "nivel": "Baixo",
-    "lugar": "a 176 km de Jamalpur · Bangladesh"
+    "lugar": "Kharkutta · Meghalaya · Índia"
    },
    {
     "lon": 90.6125,
@@ -74,7 +58,23 @@
     "p": 0.0553,
     "km2": 0.8,
     "nivel": "Baixo",
-    "lugar": "a 170 km de Jamalpur · Bangladesh"
+    "lugar": "Bongaigaon · Assam · Índia"
+   },
+   {
+    "lon": 90.6375,
+    "lat": 26.2709,
+    "p": 0.0548,
+    "km2": 0.8,
+    "nivel": "Baixo",
+    "lugar": "Srijangram · Assam · Índia"
+   },
+   {
+    "lon": 91.0958,
+    "lat": 25.8542,
+    "p": 0.0545,
+    "km2": 0.8,
+    "nivel": "Baixo",
+    "lugar": "Boko · Assam · Índia"
    }
   ]
  },
@@ -82,10 +82,10 @@
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 79,
-  "duplicados_removidos": 6,
-  "focos_risco": 15,
-  "pequenas": 56,
+  "focos": 118,
+  "duplicados_removidos": 10,
+  "focos_risco": 28,
+  "pequenas": 82,
   "grupos": [
    {
     "lon": 91.5584,
@@ -96,7 +96,7 @@
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 1,
-    "lugar": "a 130 km de Kishoreganj · Bangladesh"
+    "lugar": "Mawsynram · Meghalaya · Índia"
    },
    {
     "lon": 92.5525,
@@ -107,7 +107,29 @@
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "a 206 km de Kishoreganj · Bangladesh"
+    "lugar": "Saipung · Meghalaya · Índia"
+   },
+   {
+    "lon": 87.9833,
+    "lat": 23.4028,
+    "n": 4,
+    "frp": 10.0,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Bhatar · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.5229,
+    "lat": 25.5191,
+    "n": 3,
+    "frp": 30.2,
+    "ultimo": "2026-12-31T07:48Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Mawthadraishan · Meghalaya · Índia"
    },
    {
     "lon": 91.589,
@@ -118,7 +140,40 @@
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 1,
-    "lugar": "a 84 km de Kishoreganj · Bangladesh"
+    "lugar": "নবীগঞ্জ উপজেলা · সিলেট বিভাগ · Bangladeche"
+   },
+   {
+    "lon": 91.243,
+    "lat": 25.538,
+    "n": 3,
+    "frp": 6.8,
+    "ultimo": "2026-12-30T18:51Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Nongstoin · Meghalaya · Índia"
+   },
+   {
+    "lon": 87.9484,
+    "lat": 23.5805,
+    "n": 3,
+    "frp": 5.3,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Mangolkote · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.3916,
+    "lat": 24.3627,
+    "n": 2,
+    "frp": 14.4,
+    "ultimo": "2026-12-31T07:48Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "হবিগঞ্জ · সিলেট বিভাগ · Bangladeche"
    },
    {
     "lon": 92.3815,
@@ -129,7 +184,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 257 km de Kishoreganj · Bangladesh"
+    "lugar": "Marigaon · Assam · Índia"
    },
    {
     "lon": 91.5023,
@@ -140,7 +195,29 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 126 km de Kishoreganj · Bangladesh"
+    "lugar": "Mawkyrwat · Meghalaya · Índia"
+   },
+   {
+    "lon": 89.9941,
+    "lat": 23.6675,
+    "n": 2,
+    "frp": 8.3,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 17 km de Faridpur · Bangladesh"
+   },
+   {
+    "lon": 88.0679,
+    "lat": 23.6572,
+    "n": 2,
+    "frp": 7.0,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Ketugram - II · Bengala Ocidental · Índia"
    },
    {
     "lon": 89.9765,
@@ -151,18 +228,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 77 km de Jamalpur · Bangladesh"
-   },
-   {
-    "lon": 91.2464,
-    "lat": 25.5365,
-    "n": 2,
-    "frp": 5.4,
-    "ultimo": "2026-12-30T06:26Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 1,
-    "lugar": "a 121 km de Mymensingh · Bangladesh"
+    "lugar": "Mankachar · Assam · Índia"
    },
    {
     "lon": 92.3329,
@@ -173,7 +239,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 245 km de Kishoreganj · Bangladesh"
+    "lugar": "Marigaon · Assam · Índia"
    },
    {
     "lon": 91.654,
@@ -184,29 +250,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 146 km de Kishoreganj · Bangladesh"
-   },
-   {
-    "lon": 87.9852,
-    "lat": 23.3874,
-    "n": 2,
-    "frp": 4.3,
-    "ultimo": "2026-12-30T07:24Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 174 km de Rajbari · Bangladesh"
-   },
-   {
-    "lon": 87.9433,
-    "lat": 23.5748,
-    "n": 2,
-    "frp": 3.4,
-    "ultimo": "2026-12-30T07:24Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 174 km de Rajbari · Bangladesh"
+    "lugar": "Mawsynram · Meghalaya · Índia"
    },
    {
     "lon": 92.1887,
@@ -217,7 +261,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 211 km de Kishoreganj · Bangladesh"
+    "lugar": "Donka · Assam · Índia"
    },
    {
     "lon": 92.6873,
@@ -228,7 +272,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 179 km de Bhairab · Bangladesh"
+    "lugar": "Aizawl · Mizoram · Índia"
    },
    {
     "lon": 91.8233,
@@ -239,7 +283,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 224 km de Mymensingh · Bangladesh"
+    "lugar": "Sipajhar · Assam · Índia"
    },
    {
     "lon": 91.2769,
@@ -250,7 +294,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 118 km de Mymensingh · Bangladesh"
+    "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
     "lon": 88.1689,
@@ -261,7 +305,18 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 152 km de Rajbari · Bangladesh"
+    "lugar": "Katwa - II · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 91.8921,
+    "lat": 25.1146,
+    "n": 1,
+    "frp": 6.9,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
    },
    {
     "lon": 92.2979,
@@ -272,18 +327,7 @@
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 247 km de Mymensingh · Bangladesh"
-   },
-   {
-    "lon": 92.4777,
-    "lat": 25.2686,
-    "n": 1,
-    "frp": 6.5,
-    "ultimo": "2026-12-30T06:26Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 194 km de Kishoreganj · Bangladesh"
+    "lugar": "Marigaon · Assam · Índia"
    }
   ]
  }
