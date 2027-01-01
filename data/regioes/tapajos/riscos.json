@@ -1,43 +1,32 @@
 {
- "atualizado": "2026-12-31T17:11Z",
+ "atualizado": "2027-01-01T17:23Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "limiares": {
    "baixo": 0.05,
    "medio": 0.1,
    "alto": 0.25
   },
-  "max": 0.0095,
-  "p90": 0.0031,
+  "max": 0.0354,
+  "p90": 0.0046,
   "areas": []
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 329,
-  "duplicados_removidos": 61,
-  "focos_risco": 294,
-  "pequenas": 29,
+  "focos": 196,
+  "duplicados_removidos": 38,
+  "focos_risco": 168,
+  "pequenas": 23,
   "grupos": [
    {
-    "lon": -54.3059,
-    "lat": -3.5578,
-    "n": 43,
-    "frp": 170.5,
-    "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 6,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.1045,
-    "lat": -3.6249,
-    "n": 33,
-    "frp": 116.3,
+    "lon": -54.105,
+    "lat": -3.6256,
+    "n": 31,
+    "frp": 113.7,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Alto",
     "categoria": "risco",
@@ -45,10 +34,10 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.6665,
-    "lat": -3.6521,
-    "n": 33,
-    "frp": 115.6,
+    "lon": -54.668,
+    "lat": -3.6548,
+    "n": 21,
+    "frp": 80.4,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Alto",
     "categoria": "risco",
@@ -56,47 +45,14 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.6641,
-    "lat": -3.7545,
-    "n": 26,
-    "frp": 83.6,
-    "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.6146,
-    "lat": -3.6236,
-    "n": 25,
-    "frp": 1947.5,
-    "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 6,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.1646,
-    "lat": -4.0498,
-    "n": 22,
-    "frp": 279.9,
-    "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Alto",
-    "categoria": "risco",
-    "dois_satelites": 5,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.1419,
-    "lat": -3.5138,
+    "lon": -54.3107,
+    "lat": -3.5587,
     "n": 13,
-    "frp": 24.0,
-    "ultimo": "2026-12-31T05:10Z",
+    "frp": 28.0,
+    "ultimo": "2027-01-01T04:50Z",
     "nivel": "Alto",
     "categoria": "risco",
-    "dois_satelites": 0,
+    "dois_satelites": 4,
     "lugar": "Pará · Brasil"
    },
    {
@@ -111,10 +67,10 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.3778,
-    "lat": -3.6035,
+    "lon": -54.1604,
+    "lat": -4.0458,
     "n": 11,
-    "frp": 188.0,
+    "frp": 229.1,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Alto",
     "categoria": "risco",
@@ -122,12 +78,23 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.5995,
-    "lat": -3.6547,
-    "n": 11,
-    "frp": 39.0,
+    "lon": -54.6625,
+    "lat": -3.7544,
+    "n": 10,
+    "frp": 26.6,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Alto",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -54.6103,
+    "lat": -3.6206,
+    "n": 8,
+    "frp": 44.4,
+    "ultimo": "2026-12-31T05:10Z",
+    "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
@@ -155,33 +122,11 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.0964,
-    "lat": -4.0493,
+    "lon": -54.3787,
+    "lat": -3.6027,
     "n": 7,
-    "frp": 100.8,
+    "frp": 45.3,
     "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 3,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.6561,
-    "lat": -3.6878,
-    "n": 7,
-    "frp": 11.7,
-    "ultimo": "2026-12-31T05:10Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
-   },
-   {
-    "lon": -54.2542,
-    "lat": -3.5543,
-    "n": 6,
-    "frp": 14.2,
-    "ultimo": "2026-12-30T17:24Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
@@ -210,6 +155,28 @@
     "lugar": "Pará · Brasil"
    },
    {
+    "lon": -54.0952,
+    "lat": -4.048,
+    "n": 4,
+    "frp": 91.6,
+    "ultimo": "2026-12-31T05:10Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 2,
+    "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -54.5942,
+    "lat": -3.6554,
+    "n": 4,
+    "frp": 13.9,
+    "ultimo": "2026-12-31T05:10Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
+   },
+   {
     "lon": -54.5463,
     "lat": -3.5507,
     "n": 4,
@@ -221,10 +188,10 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.6201,
-    "lat": -3.7261,
+    "lon": -54.6231,
+    "lat": -3.7312,
     "n": 4,
-    "frp": 6.4,
+    "frp": 5.5,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Médio",
     "categoria": "risco",
@@ -236,6 +203,17 @@
     "lat": -3.5852,
     "n": 3,
     "frp": 4.5,
+    "ultimo": "2026-12-31T05:10Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -54.6497,
+    "lat": -3.6841,
+    "n": 3,
+    "frp": 2.6,
     "ultimo": "2026-12-31T05:10Z",
     "nivel": "Médio",
     "categoria": "risco",
@@ -320,15 +298,15 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.8915,
-    "lat": -4.1284,
+    "lon": -54.1373,
+    "lat": -3.515,
     "n": 2,
-    "frp": 8.7,
-    "ultimo": "2026-12-30T17:24Z",
+    "frp": 8.9,
+    "ultimo": "2026-12-31T05:10Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Rurópolis · PA"
+    "lugar": "Pará · Brasil"
    },
    {
     "lon": -54.4727,
@@ -353,17 +331,6 @@
     "lugar": "Aveiro · Pará · Brasil"
    },
    {
-    "lon": -54.7078,
-    "lat": -4.0016,
-    "n": 2,
-    "frp": 2.0,
-    "ultimo": "2026-12-29T05:03Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "a 24 km de Rurópolis · PA"
-   },
-   {
     "lon": -55.6275,
     "lat": -6.2332,
     "n": 1,
@@ -386,15 +353,15 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -55.9828,
-    "lat": -4.8172,
+    "lon": -54.8914,
+    "lat": -4.126,
     "n": 1,
-    "frp": 6.5,
-    "ultimo": "2026-12-29T16:45Z",
+    "frp": 7.5,
+    "ultimo": "2026-12-30T17:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 14 km de Trairão · PA"
+    "lugar": "Rurópolis · PA"
    },
    {
     "lon": -54.8584,
@@ -406,17 +373,6 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "a 13 km de Rurópolis · PA"
-   },
-   {
-    "lon": -54.2589,
-    "lat": -3.6526,
-    "n": 1,
-    "frp": 4.9,
-    "ultimo": "2026-12-29T17:43Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Pará · Brasil"
    },
    {
     "lon": -55.1145,
@@ -441,21 +397,43 @@
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.4387,
-    "lat": -3.7023,
+    "lon": -54.3459,
+    "lat": -3.8637,
     "n": 1,
-    "frp": 4.3,
-    "ultimo": "2026-12-29T17:43Z",
+    "frp": 3.9,
+    "ultimo": "2026-12-30T17:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Pará · Brasil"
    },
    {
-    "lon": -54.3459,
-    "lat": -3.8637,
+    "lon": -54.8605,
+    "lat": -4.2513,
     "n": 1,
-    "frp": 3.9,
+    "frp": 3.4,
+    "ultimo": "2026-12-30T17:24Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "a 19 km de Rurópolis · PA"
+   },
+   {
+    "lon": -54.2244,
+    "lat": -3.7035,
+    "n": 1,
+    "frp": 3.3,
+    "ultimo": "2026-12-31T05:10Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Pará · Brasil"
+   },
+   {
+    "lon": -55.6644,
+    "lat": -4.6963,
+    "n": 1,
+    "frp": 3.2,
     "ultimo": "2026-12-30T17:24Z",
     "nivel": "Baixo",
     "categoria": "pequena",
