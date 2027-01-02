@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T17:23Z",
+ "atualizado": "2027-01-02T16:16Z",
  "deslizamento": {
   "fonte": "NASA LHASA 2 (chuva GPM IMERG + solo, neve, relevo)",
   "url": "https://gpm.nasa.gov/landslides/projects.html",
@@ -11,38 +11,28 @@
   },
   "max": 0.02,
   "p90": 0.003,
-  "areas": []
+  "areas": [],
+  "desatualizado": true
  },
  "fogo": {
   "fonte": "NASA FIRMS · VIIRS NOAA-20 e NOAA-21",
   "url": "https://firms.modaps.eosdis.nasa.gov/",
   "janela_h": 48,
-  "focos": 126,
-  "duplicados_removidos": 11,
-  "focos_risco": 42,
-  "pequenas": 75,
+  "focos": 113,
+  "duplicados_removidos": 6,
+  "focos_risco": 30,
+  "pequenas": 72,
   "grupos": [
    {
-    "lon": 91.5598,
-    "lat": 25.3652,
-    "n": 7,
-    "frp": 63.4,
-    "ultimo": "2026-12-30T06:26Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "Mawsynram · Meghalaya · Índia"
-   },
-   {
-    "lon": 92.5527,
-    "lat": 25.359,
-    "n": 4,
-    "frp": 49.8,
-    "ultimo": "2027-01-01T07:28Z",
+    "lon": 88.0187,
+    "lat": 23.6437,
+    "n": 5,
+    "frp": 24.2,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Saipung · Meghalaya · Índia"
+    "lugar": "Ketugram - II · Bengala Ocidental · Índia"
    },
    {
     "lon": 91.6266,
@@ -67,15 +57,15 @@
     "lugar": "Mangolkote · Bengala Ocidental · Índia"
    },
    {
-    "lon": 87.9833,
-    "lat": 23.4028,
+    "lon": 88.0284,
+    "lat": 23.5136,
     "n": 4,
-    "frp": 10.0,
-    "ultimo": "2026-12-31T07:05Z",
+    "frp": 10.2,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Bhatar · Bengala Ocidental · Índia"
+    "lugar": "Mangolkote · Bengala Ocidental · Índia"
    },
    {
     "lon": 91.5229,
@@ -89,48 +79,26 @@
     "lugar": "Mawthadraishan · Meghalaya · Índia"
    },
    {
-    "lon": 91.589,
-    "lat": 24.61,
+    "lon": 92.4186,
+    "lat": 25.3031,
     "n": 3,
-    "frp": 27.4,
-    "ultimo": "2026-12-30T07:24Z",
+    "frp": 11.1,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Médio",
     "categoria": "risco",
-    "dois_satelites": 1,
-    "lugar": "নবীগঞ্জ উপজেলা · সিলেট বিভাগ · Bangladeche"
+    "dois_satelites": 0,
+    "lugar": "Khliehriat · Meghalaya · Índia"
    },
    {
-    "lon": 88.06,
-    "lat": 23.6607,
+    "lon": 88.0591,
+    "lat": 23.6562,
     "n": 3,
-    "frp": 9.5,
-    "ultimo": "2027-01-01T06:46Z",
+    "frp": 10.6,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Médio",
     "categoria": "risco",
     "dois_satelites": 0,
     "lugar": "Ketugram - II · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 87.9484,
-    "lat": 23.5805,
-    "n": 3,
-    "frp": 5.3,
-    "ultimo": "2026-12-31T07:05Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "Mangolkote · Bengala Ocidental · Índia"
-   },
-   {
-    "lon": 90.524,
-    "lat": 23.7032,
-    "n": 3,
-    "frp": 1.4,
-    "ultimo": "2026-12-31T19:32Z",
-    "nivel": "Médio",
-    "categoria": "risco",
-    "dois_satelites": 0,
-    "lugar": "a 10 km de Narayanganj · Bangladesh"
    },
    {
     "lon": 89.8123,
@@ -144,15 +112,26 @@
     "lugar": "a 12 km de Sirajganj · Bangladesh"
    },
    {
-    "lon": 91.2788,
-    "lat": 25.4814,
-    "n": 2,
-    "frp": 15.3,
-    "ultimo": "2027-01-01T06:46Z",
+    "lon": 92.5504,
+    "lat": 25.3498,
+    "n": 1,
+    "frp": 32.3,
+    "ultimo": "2027-01-01T07:28Z",
+    "nivel": "Médio",
+    "categoria": "risco",
+    "dois_satelites": 0,
+    "lugar": "Saipung · Meghalaya · Índia"
+   },
+   {
+    "lon": 92.4048,
+    "lat": 25.9585,
+    "n": 1,
+    "frp": 22.4,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "risco",
     "dois_satelites": 0,
-    "lugar": "Nongstoin · Meghalaya · Índia"
+    "lugar": "Donka · Assam · Índia"
    },
    {
     "lon": 91.3916,
@@ -177,26 +156,26 @@
     "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
-    "lon": 91.5023,
-    "lat": 25.3644,
+    "lon": 92.2954,
+    "lat": 25.4472,
     "n": 2,
-    "frp": 9.4,
-    "ultimo": "2026-12-30T06:26Z",
+    "frp": 9.0,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Mawkyrwat · Meghalaya · Índia"
+    "lugar": "Khliehriat · Meghalaya · Índia"
    },
    {
-    "lon": 89.9941,
-    "lat": 23.6675,
+    "lon": 88.0418,
+    "lat": 23.455,
     "n": 2,
-    "frp": 8.3,
-    "ultimo": "2026-12-31T07:05Z",
+    "frp": 8.1,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "a 17 km de Faridpur · Bangladesh"
+    "lugar": "Manteswar · Bengala Ocidental · Índia"
    },
    {
     "lon": 92.2346,
@@ -210,59 +189,92 @@
     "lugar": "Thadlaskein · Meghalaya · Índia"
    },
    {
-    "lon": 88.1194,
-    "lat": 23.2757,
+    "lon": 87.9567,
+    "lat": 23.0862,
     "n": 2,
-    "frp": 6.8,
-    "ultimo": "2027-01-01T06:46Z",
+    "frp": 7.5,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Memari - II · Bengala Ocidental · Índia"
+    "lugar": "Raina - I · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.0051,
-    "lat": 23.4982,
+    "lon": 87.9644,
+    "lat": 23.7643,
     "n": 2,
-    "frp": 5.9,
-    "ultimo": "2027-01-01T06:46Z",
+    "frp": 6.3,
+    "ultimo": "2027-01-02T07:09Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Ketugram - I · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 87.8856,
+    "lat": 23.5204,
+    "n": 2,
+    "frp": 6.1,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Mangolkote · Bengala Ocidental · Índia"
    },
    {
-    "lon": 88.0397,
-    "lat": 23.5123,
+    "lon": 87.9814,
+    "lat": 23.4183,
     "n": 2,
-    "frp": 4.9,
-    "ultimo": "2027-01-01T07:28Z",
+    "frp": 5.7,
+    "ultimo": "2026-12-31T07:05Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
+    "lugar": "Bhatar · Bengala Ocidental · Índia"
+   },
+   {
+    "lon": 87.9729,
+    "lat": 23.5116,
+    "n": 2,
+    "frp": 5.7,
+    "ultimo": "2027-01-02T07:09Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "Mangolkote · Bengala Ocidental · Índia"
    },
    {
-    "lon": 91.2468,
-    "lat": 25.5358,
+    "lon": 90.5315,
+    "lat": 23.702,
     "n": 2,
-    "frp": 4.7,
-    "ultimo": "2026-12-30T18:51Z",
+    "frp": 1.1,
+    "ultimo": "2026-12-31T19:32Z",
     "nivel": "Baixo",
     "categoria": "pequena",
-    "dois_satelites": 1,
+    "dois_satelites": 0,
+    "lugar": "a 10 km de Narayanganj · Bangladesh"
+   },
+   {
+    "lon": 91.2737,
+    "lat": 25.4315,
+    "n": 1,
+    "frp": 9.9,
+    "ultimo": "2027-01-02T07:09Z",
+    "nivel": "Baixo",
+    "categoria": "pequena",
+    "dois_satelites": 0,
     "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
-    "lon": 92.1887,
-    "lat": 25.8474,
+    "lon": 91.2807,
+    "lat": 25.4912,
     "n": 1,
-    "frp": 10.8,
-    "ultimo": "2026-12-30T06:26Z",
+    "frp": 8.1,
+    "ultimo": "2027-01-01T06:46Z",
     "nivel": "Baixo",
     "categoria": "pequena",
     "dois_satelites": 0,
-    "lugar": "Donka · Assam · Índia"
+    "lugar": "Nongstoin · Meghalaya · Índia"
    },
    {
     "lon": 90.4523,
@@ -276,17 +288,6 @@
     "lugar": "a 25 km de Munshiganj · Bangladesh"
    },
    {
-    "lon": 88.1689,
-    "lat": 23.5434,
-    "n": 1,
-    "frp": 6.9,
-    "ultimo": "2026-12-30T08:05Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Katwa - II · Bengala Ocidental · Índia"
-   },
-   {
     "lon": 91.8921,
     "lat": 25.1146,
     "n": 1,
@@ -296,29 +297,10 @@
     "categoria": "pequena",
     "dois_satelites": 0,
     "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
-   },
-   {
-    "lon": 92.4777,
-    "lat": 25.2686,
-    "n": 1,
-    "frp": 6.5,
-    "ultimo": "2026-12-30T06:26Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "Saipung · Meghalaya · Índia"
-   },
-   {
-    "lon": 92.0467,
-    "lat": 25.0883,
-    "n": 1,
-    "frp": 6.4,
-    "ultimo": "2026-12-31T07:48Z",
-    "nivel": "Baixo",
-    "categoria": "pequena",
-    "dois_satelites": 0,
-    "lugar": "গোয়াইনঘাট উপজেলা · সিলেট বিভাগ · Bangladeche"
    }
   ]
+ },
+ "erros": {
+  "deslizamento": "HTTP response code: 404"
  }
 }
